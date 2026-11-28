@@ -835,3 +835,15 @@ export function carOpen(col, o = {}) {
   const d = person(o.driver || {}); d.scale.setScalar(0.92); d.position.set(-0.25, 0.08, 0.38); g.add(d);
   g.userData = { tail, head, driver: d }; return g;
 }
+
+// ───────── The Last One Standing (episode 29): a crowd made for InstancedMesh: a person split into body, head and hair (white vertex colours, so each
+// instance takes its own colour with setColorAt, and the head stays round when someone sits: scale the body in y, lower the head), and a folding chair
+// (seat at 0.46, back at -x; white seat and back, grey legs). Origin at ground centre, facing +x; the head and hair sit at (0, 0, 0): move them to y 1.43 * s.
+export function crowdGeos() {
+  return {
+    body: new GB().cyl(0.2, 0.46, 1.15, 7, 0xFFFFFF, 0, 0.575, 0).geo(),
+    head: new GB().ball(0.28, 1, 0xFFFFFF, 0, 0, 0).geo(),
+    hair: new GB().ball(0.29, 1, 0xFFFFFF, -0.08, 0.13, 0, 0.92, 0.6, 1.02).geo(),
+    chair: (() => { const b = new GB(), w = 0xFFFFFF; b.box(0.5, 0.06, 0.5, w, 0, 0.46, 0); b.box(0.06, 0.48, 0.5, w, -0.24, 0.74, 0); for (const x of [-0.21, 0.21]) for (const z of [-0.21, 0.21]) b.box(0.05, 0.46, 0.05, 0x8A8F96, x, 0.23, z); return b.geo(); })(),
+  };
+}

@@ -674,7 +674,7 @@
   "window": "evergreen",
   "keyword": null,
   "made": "2026-11-29",
-  "posted": null,
+  "posted": "2026-11-29",
   "format": "turn",
   "open": {
    "words": "question",
@@ -683,6 +683,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgTWjirOQmG/",
+  "length_s": 44.8,
+  "wpm": 158,
+  "lesson": "You didn't find a genius. You found the last one standing. Before you follow a streak: how many others tried?",
+  "pointer": true,
+  "sources": [
+   "How the game works (everyone stands and guesses, the wrong ones sit down, the last one standing wins): Girl Guides of Canada (BC), 'Heads or Tails' (girlguides.ca/web/Documents/BC/camping/Heads%20or%20Tails.pdf); Givergy, 'Head or Tails Fundraising Game' (givergy.com/uk/?p=26076)",
+   "A thousand people, ten tosses, about one left standing (1,000 x 1/2^10 = 0.98): NRICH, University of Cambridge, 'Last One Standing' (nrich.maths.org/7220); the same halving in Warren Buffett's imagined coin-flipping contest, 'The Superinvestors of Graham-and-Doddsville', 1984 (225 million people: about 220,000 after ten flips, 215 after twenty; business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville); own exact sums and simulation, odds.py (the winner of a 1,000-player game has called 10.06 tosses in a row on average)",
+   "A million people just guessing: about a thousand win ten in a row (976.6 expected, 1 in 1,024; own sums, odds.py; one simulated million gave 1,015)",
+   "Ten wins in a row is not proof of skill (behind the trading half, not quoted): Barras, Scaillet and Wermers, 'False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas', Journal of Finance 65(1), 2010: of 2,076 US equity funds 1975-2006 an estimated 0.6% skilled, and many funds show significant alphas by luck alone (terpconnect.umd.edu/~wermers/FDR_published.pdf)"
+  ]
  }
 ]
