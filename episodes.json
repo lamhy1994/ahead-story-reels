@@ -663,5 +663,26 @@
    "Many large stock price changes have no events associated with them (S&P 500 futures, 1982-1999): Ray C. Fair, 'Events That Shook the Market', Journal of Business 75(4), 2002 (fairmodel.econ.yale.edu/rayfair/pdf/2000a.htm)",
    "The traffic on screen: our own car-following model of the same 22 cars and 230 m (optimal-velocity model, Bando et al. 1995, with the velocity-difference term of Jiang, Wu and Zhu 2001): odds.py and template/web/jam.js"
   ]
+ },
+ {
+  "n": 29,
+  "slug": "029-last-one-standing",
+  "title": "The Last One Standing",
+  "event": "Evergreen (no news event): how one person in a crowd of a thousand guesses ten coin tosses in a row, and what that has to do with following a trader on a winning streak.",
+  "story": "the heads-or-tails game: a thousand people guess coin tosses, the wrong half sits down each time, and one person calls about ten in a row",
+  "angle": "following a trader with a winning streak: in a crowd that big, luck alone leaves someone standing; out of a million people just guessing, about a thousand win ten in a row, and they are the ones you see (selection, survivorship)",
+  "window": "evergreen",
+  "keyword": null,
+  "made": "2026-11-29",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "question",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
