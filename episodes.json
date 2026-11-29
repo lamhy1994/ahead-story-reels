@@ -706,7 +706,7 @@
   "window": "evergreen",
   "keyword": null,
   "made": "2026-11-29",
-  "posted": null,
+  "posted": "2026-11-29",
   "format": "turn",
   "open": {
    "words": "whatif",
@@ -715,6 +715,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgUN0r9BSxs/",
+  "length_s": 46.9,
+  "wpm": 160,
+  "lesson": "You were never steering. You were just pressing the button. Before you press: what happens if you don't?",
+  "pointer": true,
+  "sources": [
+   "More than 2,500 of New York City's 3,250 walk buttons were 'mechanical placebos' (city figures), deactivated with the coming of computer-controlled traffic signals: Michael Luo, 'For Exercise in New York Futility, Push Button', The New York Times, 27 Feb 2004 (archived copy: media.alexandriava.gov/docs-archives/localmotion/info/pushbuttonarticle.pdf); 2,500 of 3,250 = at least 76.9%, about three in four (odds.py)",
+   "Busy signals run on a schedule and many buttons do nothing or work only at some hours: The Boston Globe, 24 Jul 2017 (Matthew Rocheleau); WBEZ Curious City, 16 May 2016 (about 400 of about 3,000 Chicago crosswalk signals have active buttons); 99% Invisible, 1 Aug 2016, and WHYY/PlanPhilly, 23 Jul 2015, on placebo buttons and the illusion of control",
+   "1,607 investors who switched from phone-based to online trading in the 1990s traded more actively and more speculatively and lagged the market by more than 3% a year (before going online they beat it by more than 2% a year); the authors' explanation: overconfidence augmented by self-attribution bias and the illusions of knowledge and control: Barber and Odean, 'Online Investors: Do the Slow Die First?', Review of Financial Studies 15(2), 2002 (faculty.haas.berkeley.edu/odean; ideas.repec.org/a/oup/rfinst/v15y2002i2p455-488.html)",
+   "Behind the trading half, not quoted: Fenton-O'Creevy, Nicholson, Soane and Willman, 'Trading on illusions', Journal of Occupational and Organizational Psychology 76(1), 2003: in 107 traders, more illusion of control went with lower manager ratings and lower pay (oro.open.ac.uk/1317)"
+  ]
  }
 ]

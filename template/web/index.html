@@ -202,6 +202,34 @@ html,body{margin:0;padding:0;background:#070B24;overflow:hidden;}
 .dots .f b{font:800 38px/1 'JBM',monospace;color:#FFC84A;margin:0 4px;}
 .dots .f1 b{color:#4FD1C5;}
 .dots .src{margin-top:12px;font:500 19px/1 'Inter',sans-serif;letter-spacing:.04em;color:rgba(255,255,255,.62);}
+/* episode 30 (The Button That Did Nothing): four buttons, the timer dial, the study, the dots from your button */
+.board .btns{margin-top:24px;line-height:0;}
+.board .btns i{display:inline-block;position:relative;width:82px;height:104px;margin:0 14px;border-radius:16px;background:#E2B42A;border:3px solid #F2C230;box-sizing:border-box;}
+.board .btns i::after{content:'';position:absolute;left:50%;top:56px;width:36px;height:36px;margin-left:-18px;border-radius:50%;background:#23262E;border:4px solid #B8BEC8;box-sizing:border-box;}
+.board .btns i.x{background:#4A4E58;border-color:#5A5F6A;}
+.board .btns i.x::before{content:'✕';position:absolute;left:0;right:0;top:6px;text-align:center;font:800 40px/1 'Figtree',sans-serif;color:#FF5A4E;}
+.board .btns i.on{box-shadow:0 0 0 5px #fff,0 0 30px rgba(247,166,0,.9);}
+.board .btns i.on::before{content:'✓';position:absolute;left:0;right:0;top:6px;text-align:center;font:800 40px/1 'Figtree',sans-serif;color:#1C1300;}
+.dial{width:340px;text-align:center;}
+.dial .c{position:relative;width:300px;height:300px;margin:0 auto;border-radius:50%;background:conic-gradient(#2FD27F 0deg 69.5deg,#FF5A4E 69.5deg 360deg);box-shadow:0 14px 40px rgba(5,7,20,.55),0 0 0 7px rgba(8,10,26,.9);}
+.dial .c::before{content:'';position:absolute;inset:40px;border-radius:50%;background:#10131F;}
+.dial .h{position:absolute;left:50%;top:50%;width:12px;height:122px;margin-left:-6px;margin-top:-122px;background:#fff;border-radius:7px;transform-origin:50% 100%;box-shadow:0 0 12px rgba(255,255,255,.6);}
+.dial .hub{position:absolute;left:50%;top:50%;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;background:#F7A600;}
+.dial .l{position:absolute;left:0;right:0;top:50%;margin-top:34px;font:800 34px/1 'JBM',monospace;color:#fff;}
+.dial .k{display:inline-block;margin-top:18px;font:700 24px/1 'Inter',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#1C1300;background:#F7A600;padding:12px 18px 11px;border-radius:999px;}
+.strip.study .ph{margin-top:20px;font:700 34px/1 'Figtree',sans-serif;color:rgba(255,255,255,.75);}
+.strip.study .ph .ar{margin:0 16px;color:#FFD27A;}
+.strip.study .ph .p1{color:#fff;}
+.strip.study .ph .mo{display:inline-block;margin-left:22px;color:#1C1300;background:#F7A600;padding:8px 16px;border-radius:12px;font-weight:800;}
+.strip.study .ph .mo b{font-weight:800;}
+.strip.study .ln{display:block;margin:6px auto 0;}
+.strip.study .ln .mk{stroke:#FFFFFF;stroke-width:9;stroke-linecap:round;}
+.strip.study .ln .th{stroke:#F7A600;stroke-width:9;stroke-linecap:round;}
+.strip.study .ln .gp{stroke:#FF5A4E;stroke-width:6;stroke-dasharray:10 8;}
+.strip.study .ln text{font:700 27px 'Inter',sans-serif;}
+.strip.study .ln .lm{fill:#FFFFFF;} .strip.study .ln .lt{fill:#FFC84A;}
+.strip.study .f b{color:#FF8A80;}
+.fdot{width:16px;height:16px;border-radius:50%;background:#F7A600;box-shadow:0 0 14px rgba(247,166,0,.9);}
 </style>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 </head>
