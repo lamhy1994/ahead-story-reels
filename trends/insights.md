@@ -10,37 +10,38 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 4 | The Day the Founder Left | v1 | 89.9 | 146 | 12.3 | 13.9 | 39.2 | 32% | 1 | 0 | 0 | 199 |
 | 5 | The Bitcoin Dominoes | v1 | 85.8 | 130 | 18.5 | 21.7 | 37.3 | 41% | 2 | 0 | 0 | 195 |
 | 6 | The Bitcoin Vault | v1 | 88.6 | 129 | 31.0 | 35.2 | 31.8 | 54% | 1 | 0 | 0 | 195 |
-| 7 | The Silver Slide | v1 | 89.2 | 1305 | 21.7 | 24.3 | 37.3 | 44% | 13 | 1 | 12 | 179 |
-| 8 | Silver Thursday | v1 | 88.7 | 134 | 18.0 | 20.5 | 37.2 | 41% | 1 | 0 | 0 | 171 |
-| 9 | The Heavy End | v2 | 59.2 | 153 | 15.5 | 26.3 | 38.6 | 40% | 0 | 0 | 0 | 168 |
-| 10 | Where Did the Money Go? | v2 | 58.8 | 122 | 13.2 | 22.7 | 51.3 | 33% | 0 | 0 | 0 | 151 |
-| 11 | The $6 Billion Job Interview | v2 | 58.0 | 117 | 14.0 | 24.2 | 37.4 | 38% | 0 | 0 | 0 | 143 |
-| 12 | Bitcoin's Front Door | v2 | 53.2 | 123 | 15.3 | 28.9 | 44.7 | 39% | 1 | 0 | 0 | 135 |
-| 13 | The Day the Founder Came Back | v2 | 55.7 | 149 | 26.4 | 47.9 | 40.3 | 53% | 0 | 0 | 0 | 127 |
-| 14 | The Doubters' Worst Day | v2 | 55.2 | 153 | 13.2 | 24.1 | 42.2 | 36% | 3 | 0 | 1 | 119 |
-| 15 | The Money on Trial | v2 | 57.7 | 133 | 17.1 | 30.1 | 45.5 | 40% | 1 | 0 | 0 | 111 |
-| 16 | The Safe Place That Sank | v2 | 56.2 | 112 | 14.6 | 26.1 | 35.3 | 40% | 2 | 0 | 0 | 103 |
-| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.8 | 37.3 | 44% | 0 | 0 | 0 | 95 |
-| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.8 | 51.6 | 31% | 0 | 0 | 0 | 87 |
-| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.4 | 42.0 | 41% | 1 | 0 | 0 | 79 |
-| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.8 | 57.7 | 25% | 0 | 0 | 0 | 71 |
-| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.7 | 27.9 | 41% | 0 | 0 | 0 | 63 |
-| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.4 | 38.5 | 35% | 0 | 0 | 0 | 55 |
-| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.7 | 31.7 | 27.9 | 48% | 0 | 0 | 0 | 47 |
-| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.8 | 13.4 | 30.7 | 23% | 1 | 0 | 0 | 39 |
-| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.9 | 27.9 | 41.5 | 40% | 0 | 0 | 0 | 31 |
-| 26 | The Other Line | turn | 47.9 | 1319 | 17.3 | 36.7 | 24.8 | 49% | 22 | 0 | 2 | 25 |
-| 27 | The Long Queue | turn | 47.3 | 136 | 14.0 | 29.8 | 40.3 | 39% | 1 | 0 | 0 | 23 (too new) |
-| 28 | Nothing at the Front | turn | 46.8 | 1270 | 17.9 | 38.8 | 25.4 | 50% | 13 | 0 | 2 | 15 (too new) |
-| 29 | The Last One Standing | turn | 44.8 | 415 | 13.3 | 30.2 | 32.4 | 40% | 7 | 0 | 1 | 7 (too new) |
+| 7 | The Silver Slide | v1 | 89.2 | 1305 | 21.7 | 24.3 | 37.3 | 44% | 13 | 1 | 12 | 187 |
+| 8 | Silver Thursday | v1 | 88.7 | 134 | 18.0 | 20.5 | 37.2 | 41% | 1 | 0 | 0 | 179 |
+| 9 | The Heavy End | v2 | 59.2 | 153 | 15.5 | 26.3 | 38.6 | 40% | 0 | 0 | 0 | 176 |
+| 10 | Where Did the Money Go? | v2 | 58.8 | 122 | 13.2 | 22.7 | 51.3 | 33% | 0 | 0 | 0 | 159 |
+| 11 | The $6 Billion Job Interview | v2 | 58.0 | 117 | 14.0 | 24.2 | 37.4 | 38% | 0 | 0 | 0 | 151 |
+| 12 | Bitcoin's Front Door | v2 | 53.2 | 123 | 15.3 | 28.9 | 44.7 | 39% | 1 | 0 | 0 | 143 |
+| 13 | The Day the Founder Came Back | v2 | 55.7 | 149 | 26.4 | 47.9 | 40.3 | 53% | 0 | 0 | 0 | 135 |
+| 14 | The Doubters' Worst Day | v2 | 55.2 | 153 | 13.2 | 24.1 | 42.2 | 36% | 3 | 0 | 1 | 127 |
+| 15 | The Money on Trial | v2 | 57.7 | 133 | 17.1 | 30.1 | 45.5 | 40% | 1 | 0 | 0 | 119 |
+| 16 | The Safe Place That Sank | v2 | 56.2 | 112 | 14.6 | 26.1 | 35.3 | 40% | 2 | 0 | 0 | 111 |
+| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.8 | 37.3 | 44% | 0 | 0 | 0 | 103 |
+| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.8 | 51.6 | 31% | 0 | 0 | 0 | 95 |
+| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.4 | 42.0 | 41% | 1 | 0 | 0 | 87 |
+| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.8 | 57.7 | 25% | 0 | 0 | 0 | 79 |
+| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.7 | 27.9 | 41% | 0 | 0 | 0 | 71 |
+| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.4 | 38.5 | 35% | 0 | 0 | 0 | 63 |
+| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.7 | 31.7 | 27.9 | 48% | 0 | 0 | 0 | 55 |
+| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.8 | 13.4 | 30.7 | 23% | 1 | 0 | 0 | 47 |
+| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.8 | 27.7 | 41.5 | 40% | 0 | 0 | 0 | 39 |
+| 26 | The Other Line | turn | 47.9 | 1319 | 17.2 | 36.7 | 24.8 | 49% | 22 | 0 | 2 | 33 |
+| 27 | The Long Queue | turn | 47.3 | 136 | 13.9 | 29.6 | 40.3 | 39% | 1 | 0 | 0 | 31 |
+| 28 | Nothing at the Front | turn | 46.8 | 1274 | 17.8 | 38.7 | 25.3 | 50% | 13 | 0 | 2 | 23 (too new) |
+| 29 | The Last One Standing | turn | 44.8 | 1225 | 15.4 | 35.0 | 34.6 | 44% | 17 | 0 | 3 | 15 (too new) |
+| 30 | The Button That Did Nothing | turn | 46.9 | 1247 | 16.4 | 35.6 | 24.8 | 48% | 6 | 1 | 0 | 7 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 1 | 17.3 | 36.7 | 24.8 | 49% | 1319 | 22 | 0 | 2 |
+| turn | 2 | 15.6 | 33.2 | 32.5 | 44% | 1319 | 23 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 15.0 | 26.4 | 40.6 | 38% | 133 | 9 | 0 | 1 |
 
-As of 29 Nov 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 29 Nov 2026 21:51 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -48,12 +49,12 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 4) | 69% | 45% | 31% | 22% | 14% | 17 s | 4.7% |
+| turn (average of 5) | 70% | 46% | 32% | 24% | 15% | 18 s | 4.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 24 The Boss Who Wasn't There (v2, 59 s) | 69% | 23% | 9% | 4% | 1% | 7 s | 11.3% |
-| ep 25 The Crash That Never Came (v2, 57 s) | 58% | 40% | 29% | 22% | 12% | 20 s | 4.1% |
-| ep 26 The Other Line (turn, 48 s) | 75% | 49% | 34% | 25% | 16% | 17 s | 4.6% |
-| ep 27 The Long Queue (turn, 47 s) | 60% | 39% | 27% | 20% | 13% | 18 s | 4.6% |
+| ep 25 The Crash That Never Came (v2, 57 s) | 58% | 40% | 28% | 22% | 11% | 20 s | 4.2% |
+| ep 26 The Other Line (turn, 48 s) | 75% | 49% | 34% | 25% | 15% | 17 s | 4.6% |
+| ep 27 The Long Queue (turn, 47 s) | 60% | 39% | 27% | 20% | 12% | 17 s | 4.6% |
 | ep 28 Nothing at the Front (turn, 47 s) | 75% | 50% | 36% | 27% | 18% | 19 s | 4.2% |
-| ep 29 The Last One Standing (turn, 45 s) | 68% | 40% | 25% | 17% | 11% | 14 s | 5.6% |
+| ep 29 The Last One Standing (turn, 45 s) | 65% | 44% | 31% | 23% | 16% | 18 s | 4.3% |
+| ep 30 The Button That Did Nothing (turn, 47 s) | 75% | 48% | 32% | 23% | 14% | 16 s | 4.9% |
