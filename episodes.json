@@ -695,5 +695,26 @@
    "A million people just guessing: about a thousand win ten in a row (976.6 expected, 1 in 1,024; own sums, odds.py; one simulated million gave 1,015)",
    "Ten wins in a row is not proof of skill (behind the trading half, not quoted): Barras, Scaillet and Wermers, 'False Discoveries in Mutual Fund Performance: Measuring Luck in Estimated Alphas', Journal of Finance 65(1), 2010: of 2,076 US equity funds 1975-2006 an estimated 0.6% skilled, and many funds show significant alphas by luck alone (terpconnect.umd.edu/~wermers/FDR_published.pdf)"
   ]
+ },
+ {
+  "n": 30,
+  "slug": "030-walk-button",
+  "title": "The Button That Did Nothing",
+  "event": "Evergreen (no news event): why the button you press at a pedestrian crossing often does nothing (in New York in 2004, more than 2,500 of 3,250 walk buttons were 'mechanical placebos'), and what that has to do with tapping, refreshing and moving your stop while you trade.",
+  "story": "the crossing button you keep pressing: most walk buttons in New York did nothing, the lights ran on a timer and changed anyway, just after you pressed",
+  "angle": "the illusion of control in trading: the price moves on its own, and when it moves your way right after you act it feels like you moved it; investors who moved their trading online traded more and fell more than 3% a year behind the market (Barber and Odean 2002)",
+  "window": "evergreen",
+  "keyword": null,
+  "made": "2026-11-29",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "whatif",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
