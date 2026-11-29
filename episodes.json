@@ -727,5 +727,26 @@
    "1,607 investors who switched from phone-based to online trading in the 1990s traded more actively and more speculatively and lagged the market by more than 3% a year (before going online they beat it by more than 2% a year); the authors' explanation: overconfidence augmented by self-attribution bias and the illusions of knowledge and control: Barber and Odean, 'Online Investors: Do the Slow Die First?', Review of Financial Studies 15(2), 2002 (faculty.haas.berkeley.edu/odean; ideas.repec.org/a/oup/rfinst/v15y2002i2p455-488.html)",
    "Behind the trading half, not quoted: Fenton-O'Creevy, Nicholson, Soane and Willman, 'Trading on illusions', Journal of Occupational and Organizational Psychology 76(1), 2003: in 107 traders, more illusion of control went with lower manager ratings and lower pay (oro.open.ac.uk/1317)"
   ]
+ },
+ {
+  "n": 31,
+  "slug": "031-crossed-out-price",
+  "title": "The Crossed-Out Price",
+  "event": "Evergreen (no news event): why a sale tag's crossed-out 'was' price makes the new price feel cheap (anchoring: in Tversky and Kahneman's 1974 study a wheel of fortune that stopped on 10 or 65 moved people's guesses to 25 or 45), and what that has to do with calling a price cheap because it is far below its old high.",
+  "story": "the sale tag with a crossed-out 'was' price: the old price you are not paying is what makes the new one feel cheap",
+  "angle": "anchoring on the old high: a price 60% below its high looks like a sale, but every price that fell 90% was down 60% first and then lost three quarters of what was left; the old high says nothing about what it is worth (Tversky and Kahneman 1974; George and Hwang 2004 on the 52-week high as a reference point)",
+  "window": "evergreen",
+  "keyword": null,
+  "made": "2026-11-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "whatif",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
