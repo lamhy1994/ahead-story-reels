@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | What if the crossed-out price is the reason you buy? |  | the whole shop on sale day in sun: shoppers walking in, the screen reads SALE, you at the front lifting a jacket with a big tag; at 1.4 s every rack tag flips from $150 to red SALE -60% and two shoppers rush in; at 1.95 s the camera swoops in to the tag: WAS $200 crossed out, NOW $80 | what if the crossed-out price is why you buy? 'the reason you buy?' pops on the tag |  |
+| 3–6 s | hook | You trade the same way. Here's |  | the camera rises to the screen at the back of the shop, which flips from the sale ad to a price chart that draws itself up to a peak and down; chip 'the same way · when you trade' | what can a sale tag have to do with trading? |  |
+| 6–9 s | lock | why. In one study, a wheel stopped on ten or |  | the camera swoops down to the shop's two prize wheels; they spin and the first stops on 10 ('10' pops over it) | 'here's why' promises the answer: what does a wheel prove? |  |
+| 9–12 s | body1 | sixty-five before a quiz. The sixty-five group guessed |  | the second wheel stops on 65 ('65' pops); the quiz board (what % of UN members are African?) opens and the first bar grows to 25%, the second starts | what did the 65 group guess? |  |
+| 12–15 s | body1 | almost twice as high. The first number |  | the second bar reaches 45%, 'almost 2×' pops; the camera sweeps back to you and a yellow ruler rises beside you | payoff: a random number moved the guess. Then: what is the ruler for? |  |
+| 15–18 s | body1 | becomes the ruler. On a chart, the old high is |  | the ruler's top is marked '$200 = the ruler' and an amber mark slides down to $80 (chip '$200 sets the ruler · $80 looks 60% off'); the camera cranes up to the chart, where a dashed OLD HIGH $100 line draws | payoff: the first number is the ruler. And on a chart? |  |
+| 18–21 s | body1 | the crossed-out price. So sixty percent below |  | a red line crosses out the old high's $100, like the tag; the price falls; the -60% line and bracket draw | payoff: the old high is the crossed-out price. What does 60% below it look like? |  |
+| 21–24 s | body1 | it looks like a sale. But it's down sixty percent |  | a red SALE $40 tag swings onto the price and the shoppers turn to look; the camera drops behind you and looks up at the chart over your shoulder (chip 'down 60% already') | rehook: is down 60% cheap? |  |
+| 24–27 s | rehook | already. That feels like proof. |  | over your shoulder, the music stops for a breath, the sale tag sways; a green '✓ CHEAP' stamp lands on 'proof'; chip 'it feels like proof' | is it proof? |  |
+| 27–30 s | rehook | It isn't. Every price that fell ninety percent was |  | the stamp turns red ('✕ CHEAP?'); the price falls on and the SALE tag rides it down with its $40 crossed out; twelve grey lines fan down from the same high to -90% | payoff: it isn't. Where did all those falls pass? |  |
+| 30–33 s | body2 | down sixty percent first. Then it lost three | 3+ numbers | the -60% line lights up as an amber band with a dot where every line crossed it; the tag reaches $10; the -75% bracket draws | payoff: every 90% fall was 'down 60%' first. How much more did it lose? | the numbers are points on the one fall the viewer is already watching (100 → 40 → 10), each said once; the chip '$40 → $10' and the bracket carry them, so nothing has to be held in the head |
+| 33–36 s | body2 | quarters of what was left. Sixty percent |  | '-75% of what was left' on the chart, chip '$40 → $10'; at 35 s the camera sweeps down to you and your tag and the JACKET -60% tag pops on a board | payoff: three quarters of what was left. So what does -60% tell you? |  |
+| 36–39 s | lesson | off a jacket, or a chart. Neither tells you what |  | the CHART -60% tag pops beside the jacket one; the sky turns to sunset; the shoppers start to leave | the same number on both sides: so what is it worth? |  |
+| 39–42 s | lesson | it's worth. Maybe it was never cheap. Maybe |  | 'what it's worth: ?' appears; dusk; the camera pulls back and the last card opens: 'It was never cheap.' | the felt line lands |  |
+| 42–45 s | lesson | you just saw the old price first. |  | night: the shop empties, you stand at the front with your tag glowing; the card's second line | payoff: you just saw the old price first |  |
+| 45–46 s | end card | (no words) |  | the check line fades in: 'Before you call it cheap: cheap compared to what?' | time to read the check and screenshot it |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45 frames/k`

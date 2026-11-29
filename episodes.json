@@ -738,7 +738,7 @@
   "window": "evergreen",
   "keyword": null,
   "made": "2026-11-30",
-  "posted": null,
+  "posted": "2026-11-30",
   "format": "turn",
   "open": {
    "words": "whatif",
@@ -747,6 +747,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgV76tOJqpR/",
+  "length_s": 47.3,
+  "wpm": 161,
+  "lesson": "It was never cheap. You just saw the old price first. Before you call it cheap: cheap compared to what?",
+  "pointer": false,
+  "sources": [
+   "Anchoring with a wheel of fortune: a number between 0 and 100 spun in front of the subjects; median estimates of the percentage of African countries in the United Nations were 25 and 45 for the groups that got 10 and 65; payoffs for accuracy did not reduce the effect: Tversky and Kahneman, 'Judgment under Uncertainty: Heuristics and Biases', Science 185, 27 Sep 1974 (sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf; PubMed 17835457); 45 / 25 = 1.8, 'almost twice' (odds.py)",
+   "The wheel was rigged to stop only at 10 or 65: Daniel Kahneman, Thinking, Fast and Slow (2011), ch. 11 'Anchors' (LitCharts summary, litcharts.com/lit/thinking-fast-and-slow/part-2-chapter-11)",
+   "Behind the trading half, not quoted: traders appear to use the 52-week high as a reference point and near it 'are reluctant to bid the price of the stock higher even if the information warrants it': George and Hwang, 'The 52-Week High and Momentum Investing', Journal of Finance, 2004 (as quoted by Alpha Architect, 11 Nov 2014)",
+   "Arithmetic (odds.py): $200 -> $80 is 60% off; from a high of 100, -60% is 40 and -90% is 10; 40 -> 10 is -75% of what was left; on 20,000 random paths every one that fell 90% had been 60% below its high first"
+  ]
  }
 ]
