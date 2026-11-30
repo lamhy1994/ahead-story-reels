@@ -1,6 +1,6 @@
 # The daily task's instructions
 
-This is the prompt of the scheduled task "Ahead 每日故事影片（每天 3 支）" (5:50am, 1:50pm and 9:50pm Malaysia time, on Opus 5.5), as set on 30 Nov 2026, 1:40pm. The task list does not show a task's prompt, so this copy is the only place to read it. To change the task: change the text below, update the task with the whole text (never half of it), and commit both in the same piece of work.
+This is the prompt of the scheduled task "Ahead 每日故事影片（每天 3 支）" (5:50am, 1:50pm and 9:50pm Malaysia time, on Opus 5.5), as set on 30 Nov 2026, 1:30pm. The task list does not show a task's prompt, so this copy is the only place to read it. To change the task: change the text below, update the task with the whole text (never half of it), and commit both in the same piece of work.
 
 ---
 
