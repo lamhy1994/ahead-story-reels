@@ -794,5 +794,27 @@
    "Bottleneck queuing: no congestion while demand is below capacity; when demand exceeds capacity a queue forms and grows with the difference: TU Delft OpenCourseWare, 'Chapter 7 Queuing analysis'",
    "Arithmetic (odds.py): 600 cars through one gate at 10 a minute: arriving over an hour nobody waits, leaving at once the last waits about 60 minutes (simulation 59); 364,000 x $488-500 = $177.6-182.0M on screen against $13.5M paid (7.4-7.6%)"
   ]
+ },
+ {
+  "n": 33,
+  "slug": "033-mug-you-wont-sell",
+  "title": "The Mug You Won't Sell",
+  "event": "Evergreen (no news event): why every offer at your garage sale feels like an insult (the endowment effect: students handed a mug asked a median $7.12 to sell it, while buyers and choosers valued the same mug at about $3; Kahneman, Knetsch and Thaler 1990), and what that has to do with holding a trade you'd never open today.",
+  "story": "your garage sale, where every offer for your old things feels like an insult",
+  "angle": "holding a trade you would never open today: once it is yours, the market's price feels like an insult; holding feels like believing in it, but one class handed mugs and another handed chocolate bars kept whatever they got, nine in ten (Knetsch 1989)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-11-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
