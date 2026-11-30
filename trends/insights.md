@@ -17,33 +17,34 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 11 | The $6 Billion Job Interview | v2 | 58.0 | 117 | 14.0 | 24.2 | 37.4 | 38% | 0 | 0 | 0 | 175 |
 | 12 | Bitcoin's Front Door | v2 | 53.2 | 123 | 15.3 | 28.9 | 44.7 | 39% | 1 | 0 | 0 | 167 |
 | 13 | The Day the Founder Came Back | v2 | 55.7 | 149 | 26.4 | 47.9 | 40.3 | 53% | 0 | 0 | 0 | 159 |
-| 14 | The Doubters' Worst Day | v2 | 55.2 | 153 | 13.2 | 24.1 | 42.2 | 36% | 3 | 0 | 1 | 151 |
-| 15 | The Money on Trial | v2 | 57.7 | 133 | 17.1 | 30.1 | 45.5 | 40% | 1 | 0 | 0 | 143 |
-| 16 | The Safe Place That Sank | v2 | 56.2 | 112 | 14.6 | 26.1 | 35.3 | 40% | 2 | 0 | 0 | 135 |
-| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.8 | 37.3 | 44% | 0 | 0 | 0 | 127 |
-| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.8 | 51.6 | 31% | 0 | 0 | 0 | 119 |
-| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.4 | 42.0 | 41% | 1 | 0 | 0 | 111 |
-| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.8 | 57.7 | 25% | 0 | 0 | 0 | 103 |
-| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.7 | 27.9 | 41% | 0 | 0 | 0 | 95 |
-| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.4 | 38.5 | 35% | 0 | 0 | 0 | 87 |
-| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.4 | 27.9 | 48% | 1 | 0 | 0 | 79 |
-| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.4 | 30.7 | 23% | 2 | 0 | 0 | 71 |
-| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.5 | 41.5 | 40% | 1 | 0 | 0 | 63 |
-| 26 | The Other Line | turn | 47.9 | 1322 | 17.2 | 36.6 | 24.9 | 49% | 24 | 0 | 2 | 57 |
-| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.9 | 40.3 | 38% | 2 | 0 | 0 | 55 |
-| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.8 | 38.6 | 25.4 | 50% | 15 | 0 | 2 | 47 |
-| 29 | The Last One Standing | turn | 44.8 | 1268 | 15.2 | 34.5 | 34.9 | 43% | 19 | 0 | 5 | 39 |
-| 30 | The Button That Did Nothing | turn | 46.9 | 1250 | 16.3 | 35.5 | 24.7 | 47% | 7 | 1 | 0 | 31 |
-| 31 | The Crossed-Out Price | turn | 47.3 | 292 | 11.3 | 24.1 | 35.0 | 34% | 3 | 0 | 0 | 15 (too new) |
-| 32 | The Way Out | turn+news | 49.0 | 1207 | 20.2 | 41.2 | 25.4 | 54% | 11 | 0 | 2 | 7 (too new) |
+| 14 | The Doubters' Worst Day | v2 | 55.2 | 153 | 13.2 | 24.2 | 42.2 | 36% | 3 | 0 | 1 | 159 |
+| 15 | The Money on Trial | v2 | 57.7 | 133 | 17.1 | 30.2 | 45.5 | 40% | 1 | 0 | 0 | 151 |
+| 16 | The Safe Place That Sank | v2 | 56.2 | 112 | 14.6 | 26.2 | 35.3 | 40% | 2 | 0 | 0 | 143 |
+| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.8 | 37.3 | 44% | 0 | 0 | 0 | 135 |
+| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.8 | 51.6 | 31% | 0 | 0 | 0 | 127 |
+| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.3 | 42.0 | 41% | 1 | 0 | 0 | 119 |
+| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.8 | 57.7 | 25% | 0 | 0 | 0 | 111 |
+| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.8 | 27.9 | 41% | 0 | 0 | 0 | 103 |
+| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.4 | 38.5 | 35% | 0 | 0 | 0 | 95 |
+| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.5 | 27.9 | 48% | 1 | 0 | 0 | 87 |
+| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.5 | 30.7 | 23% | 2 | 0 | 0 | 79 |
+| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.4 | 41.5 | 40% | 1 | 0 | 0 | 71 |
+| 26 | The Other Line | turn | 47.9 | 1322 | 17.2 | 36.6 | 24.9 | 49% | 24 | 0 | 2 | 65 |
+| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.9 | 40.3 | 38% | 2 | 0 | 0 | 63 |
+| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.8 | 38.5 | 25.4 | 50% | 15 | 0 | 2 | 55 |
+| 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 34.5 | 34.9 | 43% | 19 | 0 | 5 | 47 |
+| 30 | The Button That Did Nothing | turn | 46.9 | 1250 | 16.3 | 35.6 | 24.7 | 47% | 7 | 1 | 0 | 39 |
+| 31 | The Crossed-Out Price | turn | 47.3 | 316 | 11.7 | 24.9 | 35.6 | 35% | 3 | 0 | 0 | 23 (too new) |
+| 32 | The Way Out | turn+news | 49.0 | 1213 | 20.1 | 40.9 | 25.7 | 53% | 11 | 0 | 2 | 15 (too new) |
+| 33 | The Mug You Won't Sell | turn | 47.3 | 1073 | 18.8 | 39.6 | 28.8 | 51% | 7 | 0 | 1 | 7 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 5 | 16.0 | 34.8 | 30.0 | 46% | 1268 | 67 | 1 | 9 |
+| turn | 5 | 16.0 | 34.8 | 30.0 | 46% | 1269 | 67 | 1 | 9 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.4 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 
-As of 30 Nov 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 01 Dec 2026 05:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -51,13 +52,13 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 6) | 69% | 44% | 30% | 21% | 14% | 16 s | 5.0% |
-| turn+news (average of 1) | 75% | 54% | 40% | 32% | 22% | 24 s | 3.5% |
+| turn (average of 7) | 69% | 45% | 31% | 23% | 15% | 17 s | 4.7% |
+| turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 27 The Long Queue (turn, 47 s) | 60% | 38% | 26% | 19% | 12% | 16 s | 4.8% |
 | ep 28 Nothing at the Front (turn, 47 s) | 75% | 50% | 36% | 27% | 18% | 19 s | 4.2% |
 | ep 29 The Last One Standing (turn, 45 s) | 65% | 43% | 31% | 23% | 16% | 18 s | 4.3% |
 | ep 30 The Button That Did Nothing (turn, 47 s) | 75% | 47% | 32% | 23% | 14% | 16 s | 4.9% |
-| ep 31 The Crossed-Out Price (turn, 47 s) | 65% | 34% | 20% | 12% | 6% | 11 s | 6.8% |
-| ep 32 The Way Out (turn+news, 49 s) | 75% | 54% | 40% | 32% | 22% | 24 s | 3.5% |
+| ep 31 The Crossed-Out Price (turn, 47 s) | 64% | 35% | 21% | 13% | 7% | 12 s | 6.5% |
+| ep 32 The Way Out (turn+news, 49 s) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
+| ep 33 The Mug You Won't Sell (turn, 47 s) | 71% | 51% | 38% | 30% | 21% | 23 s | 3.6% |
