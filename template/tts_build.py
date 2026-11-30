@@ -179,7 +179,7 @@ def v3_report(T):
             lk = " ".join(plain(S[i][0]) for i in parts["lock"]).lower(); t0 = Pt["lock"]["s"]
             if not re.search(r"\b(trad(e|es|ing|er|ers)|money|invest(ing|or|ors)?|market|markets|crypto|stocks?|savings)\b", lk): print("WARN: turn format: the lock-in (sentences 2-3) does not jump to trading or money")
             if t0 > 8: print(f"WARN: turn format: the jump to trading starts at {t0:.1f} s; aim for 4-8 s")
-            if not re.search(r"\byou(r|'re|’re|'ll|’ll|'d|’d|'ve|’ve)?\b", plain(S[-1][0]).lower()): print("WARN: turn format: the last sentence does not say you or your (the ending is about the viewer)")
+            if not re.search(r"\byou(r|rs|rself|'re|’re|'ll|’ll|'d|’d|'ve|’ve)?\b", plain(S[-1][0]).lower()): print("WARN: turn format: the last sentence does not say you, your or yours (the ending is about the viewer)")
             if L > 55: print(f"WARN: turn format: {L:.1f} s; these work short (35-50 s)")
     elif arm not in ("K", "O"): bad.append("CTA_ARM must be \"K\" or \"O\" (hooklab.py pick prints it)")
     if not TURN and not c.get("get"): bad.append("CTA has no \"get\" (what the commenter gets, a few words: \"3 questions to ask first\")")

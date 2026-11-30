@@ -806,7 +806,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-11-30",
-  "posted": null,
+  "posted": "2026-11-30",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -815,6 +815,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgXokjSuisA/",
+  "length_s": 47.3,
+  "wpm": 156,
+  "lesson": "It was never worth more. It was just yours. Before you hold: would you open it today?",
+  "pointer": false,
+  "sources": [
+   "Endowment effect with coffee mugs, experiment 6: 77 Simon Fraser students randomly assigned; median valuations $7.12 for sellers (owners), $3.12 for choosers, $2.87 for buyers; 3 trades where 12.5 were expected: Kahneman, Knetsch and Thaler, 'Experimental Tests of the Endowment Effect and the Coase Theorem', Journal of Political Economy 98(6), 1990, p. 1339 (web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_et_al_1990_Experimental_tests.pdf); 7.12 / 2.87 = 2.48 (odds.py)",
+   "Mug or chocolate: University of Victoria classes; 89% of those handed a mug (N = 76) kept it rather than swap for a chocolate bar, 90% of those handed chocolate (N = 87) kept it, a free choice (N = 55) split 56% mug / 44% chocolate: Jack L. Knetsch, 'The Endowment Effect and Evidence of Nonreversible Indifference Curves', American Economic Review 79(5), 1989, p. 1277 (read at cyber.harvard.edu/bridge/LawEconomics/knetch1.txt.htm); the same figures in Kahneman, Knetsch and Thaler 1990, p. 1342; by chance alone (keeping at the free-choice rate) under 1 in a billion (odds.py, exact and simulated)",
+   "Everyday reading: sellers asked 'about double the amount that the buyers were willing to pay'; 'no-one values your stuff as much as you do': SciTechDaily, 'The Endowment Effect: Why You Find It So Hard To Sell Your Used Car', 24 May 2022 (scitechdaily.com/the-endowment-effect-why-you-find-it-so-hard-to-sell-your-used-car/)"
+  ]
  }
 ]
