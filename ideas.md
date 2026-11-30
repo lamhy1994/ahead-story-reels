@@ -65,3 +65,15 @@ Second batch, added 28 Nov 2026. Written from memory and not yet opened at the s
 - After the match everybody knew who would win → "the top was obvious" on an old chart · once you know the ending, memory rewrites what you expected · Fischhoff 1975 (people told how it ended rated that ending as far more likely beforehand: check the figures)
 - The last day ruins the whole holiday → one bad trade at the end ruins a good month · memory keeps the worst moment and the end, not the average · Kahneman, Fredrickson, Schreiber and Redelmeier 1993 (most people chose to repeat the longer cold-water trial because it ended less badly: check 69%)
 - Every job at home takes twice as long as you planned → "I will make it back by Friday" · we plan from the best case and forget how long things took before · Buehler, Griffin and Ross 1994 (students expected 33.9 days for a thesis and took 55.5: check). For the trading half use how long a named index took to regain a named high, sourced; never a forecast
+
+# News-fed turns (SKILL.md §0, "A second channel for material"; 30 Nov 2026)
+The coin and its numbers come from the news of the day; these are pairings to start from. The everyday half must still pass the mapping test and be checked against sources, and its `story` must not be in episodes.json.
+- A fall that feeds itself (forced sales set off more forced sales) → a row of dominoes; parked bikes going over one after another · feedback · find the documented chain of sales for the coin (a phantom jam is taken: episode 28)
+- Everyone leaves by the same door (a thin order book) → the car park after a concert; a cinema with one exit · crowding · how much was offered for sale against how much was bid, from a source
+- New supply arrives all at once (an unlock) → every garden's tomatoes ripening in the same week; a second concert date and the price of a resale ticket · supply · the unlock's size against the supply already trading
+- It holds only while people believe it holds (a peg, a run) → shelves emptied because people heard they would be emptied · belief feeding itself · Merton 1948 on the self-fulfilling prophecy; Diamond and Dybvig 1983
+- A few hands hold most of it → the child who owns the football decides when the game ends · concentration · the share held by the largest wallets, from an explorer or a reliable source
+- A squeeze (those who bet against it must buy it back) → musical chairs; the last taxi in the rain · crowding on one side · the size of the short positions, from a source
+- A rise that feeds itself → a standing ovation that starts with three people (the long restaurant queue is taken: episode 27) · others' choices read as information · Banerjee 1992; tell a rise only after it has an ending
+- The arithmetic of a loss → a shirt marked down 50% and then up 50% is not back at its old price · percentages of different bases · after −95% it takes +1,900% to be back: work it out in odds.py
+

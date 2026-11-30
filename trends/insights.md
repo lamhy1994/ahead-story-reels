@@ -1,6 +1,6 @@
 # Numbers by episode (Instagram owner insights, free)
 
-Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). Averages count Reels at least 24 h old. "At 10 s" is an estimate (hooklab.py).
+Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). turn = from 28 Nov 2026 (an everyday oddity, then trading); turn+news = a turn episode whose trading half is a dated crypto move (from 30 Nov 2026). Averages count Reels at least 24 h old. "At 10 s" is an estimate (hooklab.py).
 
 | ep | title | fmt | len s | plays | avg watch s | watched % | skip % | at 10 s | likes | comments | shares+saves | age h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|

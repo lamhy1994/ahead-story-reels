@@ -45,11 +45,11 @@ from hooklab import r10
 EP = {e["permalink"].rstrip("/").split("/")[-1]: e for e in json.load(open("episodes.json")) if e.get("permalink")}
 rows = list(read().values()); num = lambda r, k: float(r[k]) if ok(r.get(k)) else 0.0
 out = ["# Numbers by episode (Instagram owner insights, free)", "",
-       "Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). Averages count Reels at least 24 h old. \"At 10 s\" is an estimate (hooklab.py).", "",
+       "Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). turn = from 28 Nov 2026 (an everyday oddity, then trading); turn+news = a turn episode whose trading half is a dated crypto move (from 30 Nov 2026). Averages count Reels at least 24 h old. \"At 10 s\" is an estimate (hooklab.py).", "",
        "| ep | title | fmt | len s | plays | avg watch s | watched % | skip % | at 10 s | likes | comments | shares+saves | age h |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
 agg = {}
 for r in sorted(rows, key=lambda r: EP.get(r["shortcode"], {}).get("n", 999)):
-    e = EP.get(r["shortcode"], {}); fmt = e.get("format", "v1" if e.get("n", 99) <= 8 else "v2")
+    e = EP.get(r["shortcode"], {}); fmt = e.get("format", "v1" if e.get("n", 99) <= 8 else "v2") + ("+news" if e.get("news") else "")
     age = (P(r["as_of_utc"]) - P(r["posted_utc"])).total_seconds() / 3600
     w, p, s = float(r["avg_watch_s"]), float(r["watched_pct"]), float(r["skip_pct"]); t10 = r10(s, w, float(e["length_s"])) if e.get("length_s") else 0
     out.append(f"| {e.get('n', '?')} | {e.get('title', r['shortcode'])} | {fmt} | {e.get('length_s', '')} | {r['plays']} | {w:.1f} | {p:.1f} | {s:.1f} | {t10:.0f}% | {num(r, 'likes'):.0f} | {num(r, 'comments'):.0f} | {num(r, 'shares') + num(r, 'saves'):.0f} | {age:.0f}{'' if age >= 24 else ' (too new)'} |")
@@ -71,7 +71,7 @@ def leave(r, e):
     return [100 - s, at(10), at(min(20.0, L)), at(min(30.0, L)), at(L), half, per_s]
 lv = [(EP[r["shortcode"]], leave(r, EP[r["shortcode"]])) for r in rows if EP.get(r["shortcode"], {}).get("length_s") and float(r["plays"]) >= 60]
 if lv:
-    lv.sort(key=lambda x: x[0]["n"]); fm = lambda e: e.get("format", "v1" if e["n"] <= 8 else "v2")
+    lv.sort(key=lambda x: x[0]["n"]); fm = lambda e: e.get("format", "v1" if e["n"] <= 8 else "v2") + ("+news" if e.get("news") else "")
     out += ["", "## Where viewers leave (estimates)", "",
             "Share of plays still watching at each point, read off the fitted curve (not measured). `leak` is the share of the viewers still there who leave each second between 3 and 20 s; `half gone` is when half of those who stayed past 3 s have left. The hook decides the first column; the script and the picture decide the rest.", "",
             "| Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |", "|---|---|---|---|---|---|---|---|"]

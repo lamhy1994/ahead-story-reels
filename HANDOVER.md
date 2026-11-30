@@ -141,3 +141,10 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - **新增两个自动任务**（Keith 同意）：「Ahead 每周增长复盘」周一 11:23am；「Ahead 网站增长」周三、周六 6:20am。两个都照网站 repo 的 `GROWTH.md` 做，不改影片任务。
 - **网站有了自己的计数器**（28 Nov 上线）：每页浏览、Bybit 按钮点击、复制 23956 的次数、来源网站、国家。读法：网站 repo 里 `python3 -I tools/stats.py 7`。/ig/ 来自 Instagram 的访问就看这里。
 
+## 13. 30 Nov：新增新闻素材渠道（币圈大涨大跌）
+- Keith（30 Nov 13:21）：「vixeo 的新闻现在也包括币圈非常大涨幅和暴跌的项目，比如3天内 跌95% 或者 三天内涨500%。 记得 制造影片的逻辑还是不变 只是增加了新闻素材的渠道」。
+- 做法（SKILL.md §0「A second channel for material」）：影片照旧是 turn 格式，开头仍是生活场景、不提钱；新闻只当「交易那一半」的真实案例和那个数字。门槛：3 天内跌约 80% 以上或涨约 300% 以上；两个可靠来源讲清楚发生了什么；通过机制测试；上涨的要等有了结局（从高点回落一半，或过了 7 天）才讲；不碰 Bybit、政治人物相关的币。
+- 每天最多 1 支用新闻（这是 Claude 定的上限，Keith 没指定；他要多可以改），其余照旧用 ideas.md。episodes.json 多一栏 `news`，`trends/insights.md` 里这类影片标成 `turn+news`，方便对比。
+- 找素材的工具：CoinGecko 连接器的 get-top-gainers-losers（24h、7d）、get-coin-market-chart、get-crypto-news。30 Nov 试过，不用 Pro key 也能用。当天榜上的例子：EVAA Protocol 24 小时 +563%、Montra 3 天内约 +350%（只有聚合站消息，不合格）、WLFI 7 天 −69%（和政治人物有关，跳过）。
+- 自动任务的指令 30 Nov 13:40 整份更新（加了这个渠道，其余一字没改）。**指令全文现在存在 repo 的 `TASK_PROMPT.md`**：任务列表读不到指令，以后改任务要连这个文件一起改。
+
