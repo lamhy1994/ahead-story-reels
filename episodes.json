@@ -838,7 +838,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-01",
-  "posted": null,
+  "posted": "2026-12-01",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -847,6 +847,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgYfV7yNPjY/",
+  "length_s": 44.2,
+  "wpm": 161,
+  "lesson": "It was never a pattern. Just the same song twice. Before you trust a pattern: could a coin draw it?",
+  "pointer": true,
+  "sources": [
+   "Spotify's shuffle: users asked 'Why isn't your shuffling random?'; Spotify 'used Fisher-Yates shuffle to generate a perfectly random shuffling of a playlist', users complained about 'a few songs from the same artist right after each other', 'We learned that they don't like perfect randomness', and the new algorithm (dithering) spreads each artist out with a random offset: Spotify Engineering, 'How to shuffle songs?', 28 Feb 2014 (engineering.atspotify.com/2014/02/how-to-shuffle-songs)",
+   "Why random feels broken: 'statistical randomness doesn't always translate into perceived randomness'; five heads in a row 'doesn't feel random': Spotify Engineering (Ludvig Borgne, Chidem Sahiner), 'Shuffle: Making Random Feel More Human', 13 Nov 2025 (engineering.atspotify.com/2025/11/shuffle-making-random-feel-more-human); people 'judge overalternating sequences as maximally random': Falk and Konold, 'Making sense of randomness', Psychological Review 104, 1997 (abstract, srri.umass.edu/publications/falk-1997msr/)",
+   "Our own exact odds (odds.py, checked by simulation): 50 songs by 10 singers (5 each), a fair shuffle puts one singer back to back 98.45% of the time; 100 fair flips hold five heads in a row 81.0% of the time. The charts, the 100 shuffles and the ten 100-flip runs on screen are seeded draws (seeds 7284, 1002, 9004; sources.md)",
+   "Context, not said: random numbers drawn as prices show the patterns chartists look for (Harry Roberts, Journal of Finance, 1959, as described by Larry Swedroe, 11 Mar 2025); analysts showed 'no evidence of ability to make consistently correct selections' between real and random series (Arditti and McCollough, Financial Analysts Journal, 1978, abstract)"
+  ]
  }
 ]

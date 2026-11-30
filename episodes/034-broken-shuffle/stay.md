@@ -1,0 +1,25 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | You hit shuffle, and the same singer plays twice in |  | song tiles fly across the big screen and land as a playlist while eight people dance in the garden (you: amber, ring, tag); at 1.45 s the now-playing bar jumps to the second pink tile, an amber frame joins the two pinks, 'same singer · again' pops and the dancers stop | why does shuffle play the same singer twice? the odd thing is set up |  |
+| 3–6 s | hook | a row. You make the same mistake when you trade. |  | at 4.0 s the playlist vanishes and a candle chart pops in across the screen from left to right as the camera pulls back over the party; chip 'same mistake · when you trade' | the jump: what has shuffle got to do with trading? |  |
+| 6–9 s | lock | Here's why. Shuffle isn't broken. |  | the chart drops away and fifty song tiles fly up into a wall, row by row; the stamp NOT BROKEN lands at 8.3 s | if it isn't broken, why did it repeat? |  |
+| 9–12 s | body1 | Real random comes in clumps. Out of a hundred |  | four clumps (one colour side by side) light up one by one with amber frames and 'clump' tags; at 11.4 s a board of 100 empty dots slides in | how often does a fair shuffle clump? |  |
+| 12–15 s | body1 | fair shuffles, ninety-eight have a repeat. |  | the wall reshuffles fast behind the board while the 100 dots fill amber and two stay grey rings; 'a repeat in 98 of 100' lands at 13.4 s | payoff: 98 in 100. So why did people call it broken? |  |
+| 15–18 s | body1 | People complained, so Spotify made it less |  | the camera drops toward the dancers with the wall still in view: bubbles 'is it broken?' and 'not random!'; from 16.5 s it rises back to the wall, which sorts itself at 17.1-17.9 s so every singer is spread out; the quote 'They don't like perfect randomness' (Spotify engineers, 2014); stamp LESS RANDOM at 17.7 s | the twist: they made it less random to feel random. What does that do to a chart? |  |
+| 18–21 s | body1 | random. Now let a coin draw a price chart. It |  | at 19.1 s the tiles fall away, a gold coin spins in and candles appear left to right as it flips (tag: heads ▲ · tails ▼), each flip a flash | what does a coin's chart look like? |  |
+| 21–24 s | body1 | trends. It breaks out. It looks real. |  | the coin's chart climbs; 'trend ↗' and 'breakout!' pin onto it; chip 'drawn by a coin' | payoff: a coin draws a chart that looks real. Then what about a streak? |  |
+| 24–27 s | body1 | But five green candles in a row feel like |  | the music stops; the camera pushes close on the five green candles, which glow one by one while the rest dim; chip 'five green in a row' | the rehook: does a streak of five prove a trend? |  |
+| 27–30 s | rehook | proof. It isn't. A hundred coin flips |  | tag 'proof?'; at 28.5 s the camera pulls back over the garden at golden hour and a board of ten 100-flip runs slides in | how often does a coin make five in a row? |  |
+| 30–33 s | body2 | do that eight times in ten. On shuffle, |  | the ten rows light up one by one, each run of five marked green; '8 in 10' lands at 30.4 s; at 32.3 s the camera swings back over the party at sunset and the screen splits | payoff: eight in ten. Now back to you |  |
+| 33–36 s | lesson | you'd call it broken. On a chart, you call it a trend. | dense (12 words) | split screen: two pink tiles on the left get the stamp BROKEN? at 33.4 s; the green run on the right gets a highlight at 34.6 s and the stamp TREND? at 35.6 s | the same clump, two names: the ending lands | dense: one line in two mirrored halves; each stamp lands on its half as it is said, so the eye follows the ear |
+| 36–39 s | lesson | Maybe it was never a pattern. Maybe |  | dusk: the string lights glow and the dancers dance again; the screen shows the playlist again; the last card opens at 37.0 s | the felt line starts: was it ever a pattern? |  |
+| 39–42 s | lesson | you just heard the same song twice. |  | the card's second line appears at 38.8 s; an amber frame joins the two pink songs at the top of the playlist at 40.0 s; the check line fades in at 41.6 s | the felt line lands, and the check to keep: could a coin draw it? |  |
+| 42–43 s | end card | (no words) |  | the card holds with its check line while the lights twinkle and the dancers dance | time to read the card and its check (the TAIL hold) |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42 frames/k`
