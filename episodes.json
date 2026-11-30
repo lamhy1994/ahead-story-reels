@@ -826,5 +826,27 @@
    "Mug or chocolate: University of Victoria classes; 89% of those handed a mug (N = 76) kept it rather than swap for a chocolate bar, 90% of those handed chocolate (N = 87) kept it, a free choice (N = 55) split 56% mug / 44% chocolate: Jack L. Knetsch, 'The Endowment Effect and Evidence of Nonreversible Indifference Curves', American Economic Review 79(5), 1989, p. 1277 (read at cyber.harvard.edu/bridge/LawEconomics/knetch1.txt.htm); the same figures in Kahneman, Knetsch and Thaler 1990, p. 1342; by chance alone (keeping at the free-choice rate) under 1 in a billion (odds.py, exact and simulated)",
    "Everyday reading: sellers asked 'about double the amount that the buyers were willing to pay'; 'no-one values your stuff as much as you do': SciTechDaily, 'The Endowment Effect: Why You Find It So Hard To Sell Your Used Car', 24 May 2022 (scitechdaily.com/the-endowment-effect-why-you-find-it-so-hard-to-sell-your-used-car/)"
   ]
+ },
+ {
+  "n": 34,
+  "slug": "034-broken-shuffle",
+  "title": "The Broken Shuffle",
+  "event": "Evergreen (no news event): why shuffle plays the same singer twice in a row and feels broken (a fair shuffle is random, and random comes in clumps: 50 songs by 10 singers, 98 shuffles in 100 put one singer back to back, odds.py; people asked Spotify 'Why isn't your shuffling random?', so in 2014 it replaced a perfectly random shuffle with one that spreads each artist out), and what that has to do with a run of green candles on a price chart.",
+  "story": "your playlist on shuffle plays the same singer twice in a row, and it feels broken",
+  "angle": "a run of green candles feels like a trend: a coin makes the same runs (five heads in a row in 81% of 100-flip runs, odds.py), so a pattern alone proves nothing",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
