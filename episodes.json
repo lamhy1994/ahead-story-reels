@@ -759,5 +759,27 @@
    "Behind the trading half, not quoted: traders appear to use the 52-week high as a reference point and near it 'are reluctant to bid the price of the stock higher even if the information warrants it': George and Hwang, 'The 52-Week High and Momentum Investing', Journal of Finance, 2004 (as quoted by Alpha Architect, 11 Nov 2014)",
    "Arithmetic (odds.py): $200 -> $80 is 60% off; from a high of 100, -60% is 40 and -90% is 10; 40 -> 10 is -75% of what was left; on 20,000 random paths every one that fell 90% had been 60% below its high first"
   ]
+ },
+ {
+  "n": 32,
+  "slug": "032-way-out",
+  "title": "The Way Out",
+  "event": "News-fed turn: why you can't get out of the car park after a concert (cars arrive over about an hour, everyone leaves the minute it ends, through the same gate), and what that has to do with a price: on 20 Nov 2026 the token XMR1 fell from about $500 to about $1 in roughly half an hour while one account sold about 364,000 tokens to 388 buyers for $13.5 million (CoinDesk; Decrypt, citing Bitquery).",
+  "story": "the car park after a concert: you reach your car first and nobody moves, because everyone leaves in the same minute through the same gate",
+  "angle": "a price is made by buyers arriving one at a time and says nothing about the way out: the 364,000 XMR1 tokens sold on 20 Nov 2026 were worth about $180 million at the price on the screen and brought $13.5 million",
+  "window": "14 days",
+  "news": "xmr1: about $500 to about $1 (more than -99%) in about 30 minutes, 20 Nov 2026",
+  "keyword": null,
+  "made": "2026-11-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
