@@ -69,7 +69,7 @@ Second batch, added 28 Nov 2026. Written from memory and not yet opened at the s
 # News-fed turns (SKILL.md §0, "A second channel for material"; 30 Nov 2026)
 The coin and its numbers come from the news of the day; these are pairings to start from. The everyday half must still pass the mapping test and be checked against sources, and its `story` must not be in episodes.json.
 - A fall that feeds itself (forced sales set off more forced sales) → a row of dominoes; parked bikes going over one after another · feedback · find the documented chain of sales for the coin (a phantom jam is taken: episode 28)
-- Everyone leaves by the same door (a thin order book) → the car park after a concert; a cinema with one exit · crowding · how much was offered for sale against how much was bid, from a source
+- (taken: episode 32, the car park after a concert + XMR1 on 20 Nov 2026) Everyone leaves by the same door (a thin order book) → the car park after a concert; a cinema with one exit · crowding · how much was offered for sale against how much was bid, from a source
 - New supply arrives all at once (an unlock) → every garden's tomatoes ripening in the same week; a second concert date and the price of a resale ticket · supply · the unlock's size against the supply already trading
 - It holds only while people believe it holds (a peg, a run) → shelves emptied because people heard they would be emptied · belief feeding itself · Merton 1948 on the self-fulfilling prophecy; Diamond and Dybvig 1983
 - A few hands hold most of it → the child who owns the football decides when the game ends · concentration · the share held by the largest wallets, from an explorer or a reliable source
