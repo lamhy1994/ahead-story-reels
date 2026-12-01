@@ -871,7 +871,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-01",
-  "posted": null,
+  "posted": "2026-12-01",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -880,6 +880,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgZWJaNpL8a/",
+  "length_s": 46.1,
+  "wpm": 161,
+  "lesson": "You're better than most. Every hand thought so too. Before you trade again: add up what your trades cost.",
+  "pointer": true,
+  "sources": [
+   "Most drivers put themselves above the middle: 'In the US sample 93% believed themselves to be more skillful drivers than the median driver and 69% of the Swedish drivers shared this belief' (81 US students, 41 judged skill): Ola Svenson, 'Are we all less risky and more skillful than our fellow drivers?', Acta Psychologica 47 (1981), 143-148 (gwern.net/doc/psychology/1981-svenson.pdf); his explanation: 'lacking information about the others in the group' and 'low memory availability of negative events (e.g., accidents or near accidents)'",
+   "Replication: 1,203 American adults, 91% put themselves above the median driver for skill on the original scale: Koppel, Andersson, Tinghög, Västfjäll and Feldman, 'We are all less risky and more skillful than our fellow drivers: Successful replication and extension of Svenson (1981)', Meta-Psychology 7 (2023) (open.lnu.se/index.php/metapsychology/article/view/2932)",
+   "Trading: 'Of 66,465 households with accounts at a large discount broker during 1991 to 1996, those that trade most earn an annual return of 11.4 percent, while the market returns 17.9 percent'; net of commissions, spread and market impact; 'very little difference in the gross performance' of frequent and infrequent traders; 'It is the cost of trading and the frequency of trading, not portfolio selections, that explain the poor investment performance'; 'Overconfidence can explain high trading levels': Barber and Odean, 'Trading Is Hazardous to Your Wealth', Journal of Finance 55(2), 2000 (faculty.haas.berkeley.edu/odean)",
+   "Our own arithmetic (odds.py): at most 50 in 100 can be above the median, so at least 43 in 100 placed themselves wrongly; 13 of 14 raised hands is 92.9%"
+  ]
  }
 ]
