@@ -892,5 +892,27 @@
    "Trading: 'Of 66,465 households with accounts at a large discount broker during 1991 to 1996, those that trade most earn an annual return of 11.4 percent, while the market returns 17.9 percent'; net of commissions, spread and market impact; 'very little difference in the gross performance' of frequent and infrequent traders; 'It is the cost of trading and the frequency of trading, not portfolio selections, that explain the poor investment performance'; 'Overconfidence can explain high trading levels': Barber and Odean, 'Trading Is Hazardous to Your Wealth', Journal of Finance 55(2), 2000 (faculty.haas.berkeley.edu/odean)",
    "Our own arithmetic (odds.py): at most 50 in 100 can be above the median, so at least 43 in 100 placed themselves wrongly; 13 of 14 raised hands is 92.9%"
   ]
+ },
+ {
+  "n": 36,
+  "slug": "036-shopping-hungry",
+  "title": "Shopping Hungry",
+  "event": "Evergreen (no news event): you go shopping hungry and come home with things you can't even eat (Xu, Schwarz and Wyer 2015, PNAS: hunger makes people acquire more nonfood objects without liking them more; hungry students took 3.93 binder clips against 2.31 for students who had just eaten, about 70% more), and what that has to do with the trade you take right after a loss (Coval and Shumway 2005: Chicago Board of Trade proprietary traders regularly took above-average afternoon risk to recover from morning losses).",
+  "story": "you go shopping hungry for milk and come out with stuff you can't eat",
+  "angle": "trading right after a loss: the loss works like hunger, so the next trade comes sooner and bigger; the odds stay the same while the size doubles (down 100, risk 200 to win it back, miss: down 300)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
