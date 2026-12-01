@@ -859,5 +859,27 @@
    "Our own exact odds (odds.py, checked by simulation): 50 songs by 10 singers (5 each), a fair shuffle puts one singer back to back 98.45% of the time; 100 fair flips hold five heads in a row 81.0% of the time. The charts, the 100 shuffles and the ten 100-flip runs on screen are seeded draws (seeds 7284, 1002, 9004; sources.md)",
    "Context, not said: random numbers drawn as prices show the patterns chartists look for (Harry Roberts, Journal of Finance, 1959, as described by Larry Swedroe, 11 Mar 2025); analysts showed 'no evidence of ability to make consistently correct selections' between real and random series (Arditti and McCollough, Financial Analysts Journal, 1978, abstract)"
   ]
+ },
+ {
+  "n": 35,
+  "slug": "035-better-than-average",
+  "title": "Everyone's Above Average",
+  "event": "Evergreen (no news event): asked who drives better than average, nearly every hand goes up (93% of the American students in Svenson's 1981 study put themselves above the median driver; a 2023 replication with 1,203 Americans found 91%), and what that has to do with trading too often (Barber and Odean 2000: of 66,465 households at a discount broker, 1991-1996, those that traded most earned 11.4% a year net, the market 17.9%; overconfidence can explain the trading).",
+  "story": "asked who drives better than average, you raise your hand, and so does nearly everyone else",
+  "angle": "feeling better than average makes you trade more, and the households that traded most earned the least (11.4% a year against 17.9% for the market; costs, not worse picks)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
