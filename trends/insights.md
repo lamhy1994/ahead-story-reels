@@ -20,34 +20,35 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 14 | The Doubters' Worst Day | v2 | 55.2 | 153 | 13.2 | 24.2 | 42.2 | 36% | 3 | 0 | 1 | 159 |
 | 15 | The Money on Trial | v2 | 57.7 | 133 | 17.1 | 30.2 | 45.5 | 40% | 1 | 0 | 0 | 151 |
 | 16 | The Safe Place That Sank | v2 | 56.2 | 112 | 14.6 | 26.2 | 35.3 | 40% | 2 | 0 | 0 | 143 |
-| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.7 | 37.3 | 44% | 0 | 0 | 0 | 151 |
-| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.5 | 51.6 | 31% | 0 | 0 | 0 | 143 |
-| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.1 | 42.0 | 41% | 1 | 0 | 0 | 135 |
-| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.5 | 57.7 | 25% | 0 | 0 | 0 | 127 |
-| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.5 | 27.9 | 41% | 0 | 0 | 0 | 119 |
-| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.3 | 38.5 | 35% | 0 | 0 | 0 | 111 |
-| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.2 | 27.9 | 48% | 1 | 0 | 0 | 103 |
-| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.2 | 30.7 | 23% | 2 | 0 | 0 | 95 |
-| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.3 | 41.5 | 40% | 1 | 0 | 0 | 87 |
-| 26 | The Other Line | turn | 47.9 | 1322 | 17.2 | 35.9 | 24.9 | 49% | 24 | 0 | 2 | 81 |
-| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.8 | 40.3 | 38% | 2 | 0 | 0 | 79 |
-| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.7 | 37.9 | 25.4 | 50% | 15 | 0 | 2 | 71 |
-| 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 33.9 | 34.9 | 43% | 19 | 0 | 5 | 63 |
-| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 55 |
-| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 39 |
-| 32 | The Way Out | turn+news | 49.0 | 1217 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 31 |
-| 33 | The Mug You Won't Sell | turn | 47.3 | 1235 | 18.6 | 39.3 | 31.6 | 50% | 8 | 0 | 1 | 23 (too new) |
-| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 15 (too new) |
-| 35 | Everyone's Above Average | turn | 46.1 | 245 | 38.2 | 83.0 | 30.9 | 69% | 1 | 0 | 0 | 7 (too new) |
+| 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.7 | 37.3 | 44% | 0 | 0 | 0 | 159 |
+| 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.5 | 51.6 | 31% | 0 | 0 | 0 | 151 |
+| 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.1 | 42.0 | 41% | 1 | 0 | 0 | 143 |
+| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.5 | 57.7 | 25% | 0 | 0 | 0 | 135 |
+| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.5 | 27.9 | 41% | 0 | 0 | 0 | 127 |
+| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.3 | 38.5 | 35% | 0 | 0 | 0 | 119 |
+| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.2 | 27.9 | 48% | 1 | 0 | 0 | 111 |
+| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.2 | 30.7 | 23% | 2 | 0 | 0 | 103 |
+| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.3 | 41.5 | 40% | 1 | 0 | 0 | 95 |
+| 26 | The Other Line | turn | 47.9 | 1322 | 17.2 | 35.9 | 24.9 | 49% | 24 | 0 | 2 | 89 |
+| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.8 | 40.3 | 38% | 2 | 0 | 0 | 87 |
+| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.7 | 37.9 | 25.4 | 50% | 15 | 0 | 2 | 79 |
+| 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 33.9 | 34.9 | 43% | 19 | 0 | 5 | 71 |
+| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 63 |
+| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 47 |
+| 32 | The Way Out | turn+news | 49.0 | 1219 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 39 |
+| 33 | The Mug You Won't Sell | turn | 47.3 | 1236 | 18.6 | 39.3 | 31.6 | 50% | 8 | 0 | 1 | 31 |
+| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 23 (too new) |
+| 35 | Everyone's Above Average | turn | 46.1 | 270 | 35.2 | 76.3 | 33.9 | 66% | 2 | 0 | 0 | 15 (too new) |
+| 36 | Shopping Hungry | turn | 47.6 | 139 | 9.9 | 20.8 | 37.3 | 30% | 1 | 0 | 0 | 7 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 6 | 15.3 | 32.7 | 30.9 | 44% | 1269 | 70 | 1 | 9 |
-| turn+news | 1 | 20.1 | 41.0 | 25.7 | 53% | 1217 | 11 | 0 | 2 |
+| turn | 7 | 15.8 | 33.6 | 31.0 | 45% | 1251 | 78 | 1 | 10 |
+| turn+news | 1 | 20.1 | 41.0 | 25.7 | 53% | 1219 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 
-As of 01 Dec 2026 21:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 02 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -55,13 +56,13 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 9) | 69% | 47% | 34% | 27% | 20% | 20 s | 4.3% |
+| turn (average of 10) | 68% | 45% | 32% | 25% | 18% | 19 s | 4.7% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 30 The Button That Did Nothing (turn, 47 s) | 75% | 47% | 32% | 23% | 14% | 16 s | 4.9% |
 | ep 31 The Crossed-Out Price (turn, 47 s) | 65% | 35% | 21% | 14% | 7% | 12 s | 6.4% |
 | ep 32 The Way Out (turn+news, 49 s) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | ep 33 The Mug You Won't Sell (turn, 47 s) | 68% | 50% | 38% | 30% | 21% | 24 s | 3.4% |
 | ep 34 The Broken Shuffle (turn, 44 s) | 71% | 40% | 24% | 16% | 10% | 12 s | 6.1% |
-| ep 35 Everyone's Above Average (turn, 46 s) | 69% | 69% | 68% | 68% | 67% | 46 s | 0.1% |
+| ep 35 Everyone's Above Average (turn, 46 s) | 66% | 66% | 65% | 65% | 64% | 46 s | 0.1% |
+| ep 36 Shopping Hungry (turn, 48 s) | 63% | 30% | 16% | 9% | 4% | 10 s | 7.7% |
