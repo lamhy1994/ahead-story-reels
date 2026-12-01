@@ -925,5 +925,27 @@
    "Trading after a loss: 'Our traders appear highly loss-averse, regularly assuming above-average afternoon risk to recover from morning losses'; losing traders 'purchase contracts at higher prices and sell contracts at lower prices than those that prevailed previously': Coval and Shumway, 'Do Behavioral Biases Affect Prices?', Journal of Finance 60(1), 1-34, 2005 (abstract: ideas.repec.org/a/bla/jfinan/v60y2005i1p1-34.html; deepblue.lib.umich.edu/handle/2027.42/115930); CFA Institute Digest summary (1 Nov 2005): 1,082 CBOT Treasury-bond futures traders in 1998, above-average afternoon risk 31.2% after morning losses against 27% after morning profits",
    "Our own arithmetic (odds.py): 3.93 / 2.31 = +70.1%; down $100, risk $200 at 1:1, a miss leaves -$300 (3x the first loss); for independent trades the win rate after a loss equals the win rate after a win (2 million simulated trades at 55%: 0.550 and 0.550)"
   ]
+ },
+ {
+  "n": 37,
+  "slug": "037-butter-side-down",
+  "title": "Butter Side Down",
+  "event": "Evergreen (no news event): toast that slides off an ordinary table has time for only about half a turn before it hits the floor, so butter up lands butter down; from a table about 3 m (10 ft) high it would come all the way round (Matthews 1995, European Journal of Physics), and what that has to do with leverage: the drop your margin can take is the height of your table (10x: about 10%; 100x: about 1%), and a trade waiting for a 10% rise on a 1% table hits the floor first about ten times in eleven even when up and down are fifty-fifty (odds.py).",
+  "story": "your toast slides off the table and lands butter side down",
+  "angle": "high leverage: the drop that takes your margin is the room your trade has to turn; at 100x it is about 1%, so a trade waiting for a 10% rise hits the floor first about ten times in eleven even when up and down are fifty-fifty",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
