@@ -847,3 +847,20 @@ export function crowdGeos() {
     chair: (() => { const b = new GB(), w = 0xFFFFFF; b.box(0.5, 0.06, 0.5, w, 0, 0.46, 0); b.box(0.06, 0.48, 0.5, w, -0.24, 0.74, 0); for (const x of [-0.21, 0.21]) for (const z of [-0.21, 0.21]) b.box(0.05, 0.46, 0.05, 0x8A8F96, x, 0.23, z); return b.geo(); })(),
   };
 }
+
+// ───────── café (episode 37, Butter Side Down): a slice of toast (butter up; it slides along its own +x), the butter splat it leaves,
+// a round café table in three parts (TABLE_TOP at y 0, TABLE_LEG 1 unit tall: scale y to the height, TABLE_BASE), a plate, a cup on a saucer,
+// a café chair facing +x (seat at 0.45), and a black cat facing +x (cat.userData.legs swing as it walks)
+export const TABLE_TOP = (() => { const b = new GB(); b.cyl(0.55, 0.55, 0.05, 16, 0xF4EFE6, 0, -0.025, 0); b.cyl(0.57, 0.57, 0.02, 16, 0xC9C2B4, 0, -0.052, 0); return b.geo(); })();
+export const TABLE_LEG = (() => { const b = new GB(); b.cyl(0.045, 0.045, 1, 6, 0x4A4E58, 0, 0.5, 0); return b.geo(); })();
+export const TABLE_BASE = (() => { const b = new GB(); b.cyl(0.26, 0.3, 0.04, 10, 0x4A4E58, 0, 0.02, 0); return b.geo(); })();
+export const PLATE = (() => { const b = new GB(); b.cyl(0.21, 0.17, 0.025, 14, 0xFFFFFF, 0, 0.0125, 0); return b.geo(); })();
+export const CUP_SAUCER = (() => { const b = new GB(); b.cyl(0.12, 0.15, 0.012, 10, 0xFFFFFF, 0, 0.006, 0); b.cyl(0.065, 0.055, 0.11, 8, 0xFAF6EE, 0, 0.065, 0); b.cyl(0.06, 0.06, 0.01, 8, 0x5A341C, 0, 0.115, 0); b.box(0.03, 0.06, 0.012, 0xFAF6EE, 0.08, 0.07, 0); return b.geo(); })();
+export const CAFE_CHAIR = (() => { const b = new GB(), c = 0x3E6B8A; b.box(0.44, 0.05, 0.44, c, 0, 0.45, 0); b.box(0.05, 0.5, 0.44, c, -0.2, 0.72, 0); for (const x of [-0.19, 0.19]) for (const z of [-0.19, 0.19]) b.box(0.035, 0.45, 0.035, 0x2E3A44, x, 0.225, z); return b.geo(); })();
+export const TOAST_G = (() => { const b = new GB(); b.box(0.345, 0.055, 0.32, 0xDDA45A, 0, 0, 0); for (const s of [-1, 1]) { b.box(0.36, 0.057, 0.025, 0xA8692E, 0, 0, s * 0.16); b.box(0.025, 0.057, 0.345, 0xA8692E, s * 0.172, 0, 0); }
+  b.box(0.276, 0.018, 0.252, 0xFFE24A, 0, 0.036, 0); b.box(0.31, 0.004, 0.29, 0xF0D99A, 0, -0.029, 0); return b.geo(); })();
+export const SPLAT_G = (() => { const b = new GB(); b.cyl(0.2, 0.2, 0.004, 9, 0xFFE24A, 0, 0.002, 0); b.cyl(0.07, 0.07, 0.004, 6, 0xFFE24A, 0.2, 0.002, 0.08); b.cyl(0.05, 0.05, 0.004, 6, 0xFFE24A, -0.17, 0.002, -0.12); return b.geo(); })();
+export function blackCat() { const cat = new THREE.Group(); const b = new GB(), k = 0x17171C; b.box(0.56, 0.2, 0.2, k, 0, 0.32, 0); b.ball(0.13, 1, k, 0.33, 0.48, 0); b.cone(0.055, 0.13, 4, k, 0.33, 0.62, 0.07); b.cone(0.055, 0.13, 4, k, 0.33, 0.62, -0.07);
+  b.cyl(0.026, 0.03, 0.3, 5, k, -0.33, 0.48, 0, 0, 0, 0.45); b.cyl(0.024, 0.026, 0.22, 5, k, -0.4, 0.7, 0, 0, 0, -0.3); b.ball(0.035, 0, k, -0.37, 0.81, 0); cat.add(b.mesh());
+  const eye = new THREE.MeshBasicMaterial({ color: 0xFFD23A, toneMapped: false }); for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.025, 6, 4), eye); e.position.set(0.44, 0.5, s * 0.055); cat.add(e); }
+  cat.userData.legs = []; for (const [x, z] of [[0.18, 0.07], [0.18, -0.07], [-0.18, 0.07], [-0.18, -0.07]]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.22, 0.06).translate(0, -0.11, 0), MAT); l.castShadow = l.receiveShadow = true; l.position.set(x, 0.22, z); cat.add(l); cat.userData.legs.push(l); } return cat; }

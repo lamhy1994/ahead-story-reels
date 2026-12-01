@@ -6,7 +6,7 @@ from scipy.signal import resample_poly
 from num2words import num2words
 from faster_whisper import WhisperModel
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking")]   # brake / break sound the same (episode 28)
+HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking"), ("meters", "metres"), ("meter", "metre")]   # brake / break sound the same (episode 28)
 wav = sys.argv[1]; T = json.load(open(sys.argv[2] if len(sys.argv) > 2 else "audio/timing.json"))
 a, sr = sf.read(wav)
 if a.ndim > 1: a = a.mean(axis=1)
@@ -49,6 +49,7 @@ for j, (raw, st) in enumerate(ws):
     for a, b in HOMO:                                                         # same sound, other spelling ("too" heard as "2")
         if norm(raw) == a: heard.append((b, st))
 heard += [(norm(ws[j][0]) + norm(ws[j + 1][0]), ws[j][1]) for j in range(len(ws) - 1)]
+heard += [(norm(num2words(int(norm(ws[j][0])))) + norm(num2words(int(norm(ws[j + 1][0])))), ws[j][1]) for j in range(len(ws) - 1) if norm(ws[j][0]).isdigit() and norm(ws[j + 1][0]).isdigit()]   # "fifty-fifty" is written "50 50" (episode 37)
 for raw, st in ws:                                                           # Whisper may glue words ("AI-the-next") or write "dot com" as ".com"
     if re.search(r"[a-z][-.][a-z]", raw) or raw.startswith("."): heard.extend((norm(x), st) for x in re.split(r"[-.]", raw) if norm(x)); heard.extend([("dot", st), ("dotcom", st)] if ".com" in raw else [])   # a hyphenated caption word ("dot-com") is heard as two ("dot com")
 heard += glued

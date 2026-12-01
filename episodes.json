@@ -946,6 +946,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": null,
+  "length_s": 49.0,
+  "wpm": 158,
+  "lesson": "It wasn't bad luck. You set the table too low. Before you open a trade: how far down is your floor?",
+  "pointer": false,
+  "publish_error": "2 Dec 2026, 06:45 MYT: the video passed every check and was imported by vidIQ, but Instagram's container 18122166350049494 came back ERROR on the first status call; not retried (SKILL.md §8), reported to Keith",
+  "sources": [
+   "Toast from an ordinary table turns about half a turn before the floor, from about 3 m (10 ft) a full turn: Matthews, 'Tumbling toast, Murphy's Law and the fundamental constants', European Journal of Physics 16(4), 172-176, 1995 (ui.adsabs.harvard.edu/abs/1995EJPh...16..172M); Matthews, 'The Science of Murphy's Law', Scientific American, April 1997; Wikipedia, 'Buttered toast phenomenon' ('about one-half of a turn'; 'over 10 feet (3.0 meters)'); Indiana Public Media, A Moment of Science, 'Murphy's Toast', 18 Sep 2019 ('exactly half way over'; 'ten feet high')",
+   "2001 schools test: over 1,000 children, 21,000 drops, butter side down almost two-thirds of the time (BBC Science Focus, by Matthews; NPR preview 9 Mar 2001): not said in the video",
+   "Our own arithmetic (odds.py): leverage L, a drop of about 1/L takes the margin (100x: about 1%); waiting for +10% with the floor at -1% and a price as likely to go up as down, the floor first 10/11 = 90.9% exact (gambler's ruin, steps added), 90.5% with steps multiplied, 91.3% simulated; 10x: 50%; fees, funding and maintenance margin left out"
+  ]
  }
 ]
