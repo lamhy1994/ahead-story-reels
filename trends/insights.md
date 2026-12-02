@@ -23,33 +23,34 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 17 | The Call Nobody Wants | v2 | 57.2 | 132 | 17.6 | 30.7 | 37.3 | 44% | 0 | 0 | 0 | 159 |
 | 18 | The Nervous Lenders | v2 | 58.9 | 235 | 12.1 | 20.5 | 51.6 | 31% | 0 | 0 | 0 | 151 |
 | 19 | The 25-Year Wait | v2 | 57.5 | 125 | 16.8 | 29.1 | 42.0 | 41% | 1 | 0 | 0 | 143 |
-| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.5 | 57.7 | 25% | 0 | 0 | 0 | 151 |
-| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.5 | 27.9 | 41% | 0 | 0 | 0 | 143 |
-| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.3 | 38.5 | 35% | 0 | 0 | 0 | 135 |
-| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.2 | 27.9 | 48% | 1 | 0 | 0 | 127 |
-| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.2 | 30.7 | 23% | 2 | 0 | 0 | 119 |
-| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.3 | 41.5 | 40% | 1 | 0 | 0 | 111 |
-| 26 | The Other Line | turn | 47.9 | 1323 | 17.2 | 35.9 | 24.8 | 49% | 24 | 0 | 2 | 105 |
-| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.8 | 40.3 | 38% | 2 | 0 | 0 | 103 |
-| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.7 | 37.9 | 25.4 | 50% | 15 | 0 | 2 | 95 |
-| 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 33.9 | 34.9 | 43% | 19 | 0 | 5 | 87 |
-| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 79 |
-| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 63 |
-| 32 | The Way Out | turn+news | 49.0 | 1219 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 55 |
-| 33 | The Mug You Won't Sell | turn | 47.3 | 1237 | 18.6 | 39.2 | 31.7 | 50% | 8 | 0 | 1 | 47 |
-| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 39 |
-| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 31 |
-| 36 | Shopping Hungry | turn | 47.6 | 143 | 9.8 | 20.6 | 37.2 | 30% | 1 | 0 | 0 | 23 (too new) |
-| 38 | It Just Rained | turn | 47.6 | 125 | 10.3 | 21.6 | 37.2 | 31% | 0 | 0 | 0 | 7 (too new) |
+| 20 | The Dice Nobody Rolled | v2 | 56.9 | 124 | 9.4 | 16.5 | 57.7 | 25% | 0 | 0 | 0 | 159 |
+| 21 | The Slow Billions | v2 | 54.5 | 139 | 14.4 | 26.5 | 27.9 | 41% | 0 | 0 | 0 | 151 |
+| 22 | The Run After the Heist | v2 | 58.2 | 136 | 12.4 | 21.3 | 38.5 | 35% | 0 | 0 | 0 | 143 |
+| 23 | The 12-Second Trap | v2 | 59.5 | 136 | 18.5 | 31.2 | 27.9 | 48% | 1 | 0 | 0 | 135 |
+| 24 | The Boss Who Wasn't There | v2 | 58.8 | 147 | 7.7 | 13.2 | 30.7 | 23% | 2 | 0 | 0 | 127 |
+| 25 | The Crash That Never Came | v2 | 57.4 | 117 | 15.7 | 27.3 | 41.5 | 40% | 1 | 0 | 0 | 119 |
+| 26 | The Other Line | turn | 47.9 | 1324 | 17.2 | 35.8 | 24.9 | 49% | 24 | 0 | 2 | 113 |
+| 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.8 | 40.3 | 38% | 2 | 0 | 0 | 111 |
+| 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.7 | 37.9 | 25.4 | 50% | 15 | 0 | 2 | 103 |
+| 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 33.9 | 34.9 | 43% | 19 | 0 | 5 | 95 |
+| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 87 |
+| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 71 |
+| 32 | The Way Out | turn+news | 49.0 | 1219 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 63 |
+| 33 | The Mug You Won't Sell | turn | 47.3 | 1237 | 18.6 | 39.2 | 31.7 | 50% | 8 | 0 | 1 | 55 |
+| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 47 |
+| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 39 |
+| 36 | Shopping Hungry | turn | 47.6 | 144 | 9.9 | 20.7 | 36.9 | 30% | 1 | 0 | 0 | 31 |
+| 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 15 (too new) |
+| 39 | The Family-Size Bag | turn | 47.4 | 133 | 12.7 | 26.7 | 45.6 | 35% | 0 | 0 | 0 | 7 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 9 | 17.5 | 37.7 | 31.2 | 46% | 1237 | 80 | 1 | 10 |
+| turn | 10 | 16.8 | 36.0 | 31.8 | 45% | 1237 | 81 | 1 | 10 |
 | turn+news | 1 | 20.1 | 41.0 | 25.7 | 53% | 1219 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 
-As of 02 Dec 2026 21:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 03 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -57,13 +58,13 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 11) | 68% | 44% | 31% | 24% | 17% | 18 s | 4.9% |
+| turn (average of 12) | 67% | 43% | 30% | 23% | 16% | 18 s | 4.9% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 32 The Way Out (turn+news, 49 s) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | ep 33 The Mug You Won't Sell (turn, 47 s) | 68% | 50% | 38% | 30% | 21% | 24 s | 3.4% |
 | ep 34 The Broken Shuffle (turn, 44 s) | 71% | 40% | 24% | 16% | 10% | 12 s | 6.1% |
 | ep 35 Everyone's Above Average (turn, 46 s) | 65% | 65% | 64% | 64% | 64% | 46 s | 0.1% |
-| ep 36 Shopping Hungry (turn, 48 s) | 63% | 30% | 16% | 9% | 4% | 10 s | 7.9% |
-| ep 38 It Just Rained (turn, 48 s) | 63% | 31% | 17% | 10% | 5% | 10 s | 7.4% |
+| ep 36 Shopping Hungry (turn, 48 s) | 63% | 30% | 16% | 9% | 4% | 10 s | 7.8% |
+| ep 38 It Just Rained (turn, 48 s) | 62% | 31% | 17% | 10% | 5% | 10 s | 7.4% |
+| ep 39 The Family-Size Bag (turn, 47 s) | 54% | 35% | 24% | 18% | 11% | 17 s | 4.7% |
