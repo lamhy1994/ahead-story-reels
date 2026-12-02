@@ -50,6 +50,8 @@ for j, (raw, st) in enumerate(ws):
         if norm(raw) == a: heard.append((b, st))
 heard += [(norm(ws[j][0]) + norm(ws[j + 1][0]), ws[j][1]) for j in range(len(ws) - 1)]
 heard += [(norm(num2words(int(norm(ws[j][0])))) + norm(num2words(int(norm(ws[j + 1][0])))), ws[j][1]) for j in range(len(ws) - 1) if norm(ws[j][0]).isdigit() and norm(ws[j + 1][0]).isdigit()]   # "fifty-fifty" is written "50 50" (episode 37)
+w2 = lambda x: norm(num2words(int(norm(x)))) if norm(x).isdigit() else norm(x)
+heard += [(w2(ws[j][0]) + w2(ws[j + 1][0]) + w2(ws[j + 2][0]), ws[j][1]) for j in range(len(ws) - 2)]   # "seven-in-ten" is written "7 in 10" (episode 38)
 for raw, st in ws:                                                           # Whisper may glue words ("AI-the-next") or write "dot com" as ".com"
     if re.search(r"[a-z][-.][a-z]", raw) or raw.startswith("."): heard.extend((norm(x), st) for x in re.split(r"[-.]", raw) if norm(x)); heard.extend([("dot", st), ("dotcom", st)] if ".com" in raw else [])   # a hyphenated caption word ("dot-com") is heard as two ("dot com")
 heard += glued

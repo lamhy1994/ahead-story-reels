@@ -970,7 +970,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-02",
-  "posted": null,
+  "posted": "2026-12-02",
   "format": "turn",
   "open": {
    "words": "wrong",
@@ -979,6 +979,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgb6jK2OnUL/",
+  "length_s": 47.6,
+  "wpm": 159,
+  "lesson": "Your plan was fine. It just rained. Before you drop a plan: was it judged on one trade?",
+  "pointer": false,
+  "sources": [
+   "30% chance of rain = a 30% chance of at least 0.01 in of rain at a point in the forecast period: US National Weather Service, Louisville office, 'Probability of Precipitation' (weather.gov/lmk/pops); NWS Pittsburgh forecast terms (weather.gov/ppg/forecast_terms)",
+   "'if the same forecast scenario occurred ten times, at least 0.01 inches of rain would fall on four days' (for 40%): Penn State METEO 3, 'Assessing Forecast Accuracy' (courses.ems.psu.edu/meteo3/node/2285); Live Science, 8 Dec 2024 (NWS's Matt Jeglum: a 30% POP = rain in three out of 10 model runs)",
+   "A probability forecast cannot be verified on one outcome, you look at many: NOAA Climate.gov ENSO blog, Tom Di Liberto, '30% of the time, it rains every time', 19 Dec 2014",
+   "Outcome bias: Baron and Hershey, 'Outcome bias in decision evaluation', Journal of Personality and Social Psychology 54(4), 569-579, 1988 (the same decisions were rated better when they ended well; 44.3% vs 9.3% of 140 pairs in experiment 1): named in the caption, no number in the video",
+   "Our own sums (odds.py): ten 30% days, about three wet (exactly three 26.7%); judged on one trade, a coin flip passes 50% and a seven-in-ten plan fails 30% (simulated 50.1% and 29.8%); after one loss a 50/50 prior moves only to 37.5/62.5"
+  ]
  }
 ]
