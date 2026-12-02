@@ -1026,5 +1026,27 @@
    "Low prices look like room to grow: Birru and Wang, 'Nominal price illusion', Journal of Financial Economics 119(3), 578-598, 2016 (investors 'overestimate the room to grow for low-priced stocks relative to high-priced stocks'); CFA Institute digest, 1 Nov 2016",
    "Our own sums (odds.py): 1 cent x 1,000,000,000,000 coins = $10,000,000,000; the same coins at $1 = $1,000,000,000,000, a hundred times; a $100 coin with 100,000,000 coins is the same bag and needs the same x100 to reach $10,000 (assumes the number of coins stays the same; no coin named)"
   ]
+ },
+ {
+  "n": 40,
+  "slug": "040-twin-chart",
+  "title": "The Twin Chart",
+  "event": "Evergreen (no news event): two of the 23 people on a football pitch probably share a birthday, because 23 people make 253 pairs and that many long shots make a match more likely than not (50.7% with 365 equally likely birthdays: Science Buddies in Scientific American, Harvey Mudd Math Fun Facts, odds.py); at the 2014 World Cup, 16 of the 32 squads of 23 had a shared birthday (BBC More or Less, 16 Jun 2014; AFP). What that has to do with a crypto chart that looks just like the one before a big pump: a hundred coins on a watchlist make 4,950 pairs of charts, and among a hundred charts drawn from coin flips about thirty pairs come out over 90% alike, and what came next went the same way only half the time (odds.py).",
+  "story": "two people on the football pitch you're watching probably share a birthday",
+  "angle": "a chart that looks just like the one before a big pump: compare enough charts and twins appear by chance (a hundred coins make 4,950 pairs; about thirty pairs of coin-flip charts come out over 90% alike), and what came next went the same way only half the time",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-03",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
