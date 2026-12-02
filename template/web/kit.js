@@ -864,3 +864,21 @@ export function blackCat() { const cat = new THREE.Group(); const b = new GB(), 
   b.cyl(0.026, 0.03, 0.3, 5, k, -0.33, 0.48, 0, 0, 0, 0.45); b.cyl(0.024, 0.026, 0.22, 5, k, -0.4, 0.7, 0, 0, 0, -0.3); b.ball(0.035, 0, k, -0.37, 0.81, 0); cat.add(b.mesh());
   const eye = new THREE.MeshBasicMaterial({ color: 0xFFD23A, toneMapped: false }); for (const s of [-1, 1]) { const e = new THREE.Mesh(new THREE.SphereGeometry(0.025, 6, 4), eye); e.position.set(0.44, 0.5, s * 0.055); cat.add(e); }
   cat.userData.legs = []; for (const [x, z] of [[0.18, 0.07], [0.18, -0.07], [-0.18, 0.07], [-0.18, -0.07]]) { const l = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.22, 0.06).translate(0, -0.11, 0), MAT); l.castShadow = l.receiveShadow = true; l.position.set(x, 0.22, z); cat.add(l); cat.userData.legs.push(l); } return cat; }
+// ───────── episode 39 (The Family-Size Bag): a crisp packet (no brand), a serving spoon, a giant sack of coins. Geometries for MAT (vertex colours).
+export function crispBagGeo(w, h, d, col, band) {                                 // upright, centred; w x h x d in metres; crimped seals top and bottom, a stripe, a few crisps drawn on the front (+z)
+  const b = new GB(); b.box(w * 0.94, h * 0.8, d * 0.55, col, 0, 0, 0); b.ball(0.5, 1, col, 0, 0, 0, w * 0.97, h * 0.82, d);
+  for (const sy of [1, -1]) { b.box(w, h * 0.1, d * 0.22, col, 0, sy * h * 0.45, 0); for (let i = 0; i < 7; i++) b.box(w * 0.06, h * 0.1, d * 0.24, 0xFFFFFF, -w * 0.42 + i * w * 0.14, sy * h * 0.45, 0); }
+  b.box(w * 0.96, h * 0.22, d * 0.84, band, 0, h * 0.16, 0);
+  for (const [x, y, r] of [[-0.12, -0.16, 0.13], [0.1, -0.22, 0.11], [0.02, -0.08, 0.1]]) b.ball(1, 1, 0xF6C24A, w * x * 2, h * y, d * 0.5, w * r, h * r * 0.7, 0.025);
+  return b.geo();
+}
+export function spoonGeo(s = 1) { const b = new GB(); b.ball(0.07 * s, 1, 0xC9CED6, 0, 0, 0, 1.15, 0.45, 0.9); b.cyl(0.012 * s, 0.016 * s, 0.34 * s, 6, 0xB8BEC8, 0.2 * s, 0.07 * s, 0, 0, 0, -1.25); return b.geo(); }   // bowl at the origin, handle up towards +x; s = Math.cbrt(4) makes it hold four times as much
+export function coinSackGeo(seed = 1039) {                                         // a burlap sack about 11 m tall, tied, open at the top with a heap of copper coins; origin at ground centre
+  const b = new GB(), rr2 = rng(seed);
+  b.ball(4.0, 2, 0xB8956A, 0, 4.1, 0, 1, 1.0, 0.95); b.ball(3.3, 1, 0xA9855C, 0.4, 1.4, 0.3, 1.15, 0.45, 1.1);
+  b.cyl(1.6, 2.6, 1.6, 12, 0xB8956A, 0, 8.3, 0); b.cyl(1.75, 1.75, 0.4, 12, 0x6B4A2E, 0, 8.0, 0); b.cyl(2.3, 1.7, 0.6, 12, 0xC4A276, 0, 9.3, 0);
+  b.cone(2.0, 1.3, 12, 0xC27A42, 0, 10.2, 0);
+  for (let i = 0; i < 70; i++) { const a = rr2() * 6.28, r = Math.sqrt(rr2()) * 1.9, y = 9.62 + 1.25 * (1 - r / 2.0) + rr2() * 0.12; b.cyl(0.27, 0.27, 0.06, 10, rr2() < 0.5 ? 0xD08A4E : 0xB86E3A, Math.cos(a) * r, y, Math.sin(a) * r, (rr2() - 0.5) * 0.9, 0, (rr2() - 0.5) * 0.9); }
+  for (let i = 0; i < 6; i++) { const a = rr2() * 6.28; b.box(0.5, 0.06, 0.5, 0x9A774E, Math.cos(a) * 3.85, 3 + rr2() * 2.5, Math.sin(a) * 3.85, 0, a, 0.4); }
+  return b.geo();
+}
