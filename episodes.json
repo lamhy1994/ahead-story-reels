@@ -992,5 +992,27 @@
    "Outcome bias: Baron and Hershey, 'Outcome bias in decision evaluation', Journal of Personality and Social Psychology 54(4), 569-579, 1988 (the same decisions were rated better when they ended well; 44.3% vs 9.3% of 140 pairs in experiment 1): named in the caption, no number in the video",
    "Our own sums (odds.py): ten 30% days, about three wet (exactly three 26.7%); judged on one trade, a coin flip passes 50% and a seven-in-ten plan fails 30% (simulated 50.1% and 29.8%); after one loss a 50/50 prior moves only to 37.5/62.5"
   ]
+ },
+ {
+  "n": 39,
+  "slug": "039-family-size-bag",
+  "title": "The Family-Size Bag",
+  "event": "Evergreen (no news event): you finish the family-size bag, and not because you were hungry: we take one unit, whatever its size (unit bias: Geier, Rozin and Doros 2006, Psychological Science; with a serving spoon four times bigger, people still took one scoop and ate about twice as much, University of Pennsylvania 2005 and APS Observer 2006; bigger packets of crisps, more eaten, Rolls et al. 2004). What that has to do with one-cent crypto coins looking cheap: a coin is a unit too, and a low price looks like room to grow (investors overestimate the room to grow of low-priced stocks: Birru and Wang 2016, 'Nominal price illusion'), but the size of the bag is the price times every coin: one cent times a trillion coins is ten billion dollars, and for one dollar that bag must grow a hundred times (odds.py).",
+  "story": "you finish the family-size bag of crisps, and you think it was because you were hungry",
+  "angle": "a one-cent coin looks cheap and full of room to grow; the price of one coin hides the size of the whole (price times every coin), which is what has to grow: one cent times a trillion coins is ten billion dollars, and one dollar needs a hundred times that",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
