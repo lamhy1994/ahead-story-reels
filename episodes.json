@@ -958,5 +958,27 @@
    "2001 schools test: over 1,000 children, 21,000 drops, butter side down almost two-thirds of the time (BBC Science Focus, by Matthews; NPR preview 9 Mar 2001): not said in the video",
    "Our own arithmetic (odds.py): leverage L, a drop of about 1/L takes the margin (100x: about 1%); waiting for +10% with the floor at -1% and a price as likely to go up as down, the floor first 10/11 = 90.9% exact (gambler's ruin, steps added), 90.5% with steps multiplied, 91.3% simulated; 10x: 50%; fees, funding and maintenance margin left out"
   ]
+ },
+ {
+  "n": 38,
+  "slug": "038-it-just-rained",
+  "title": "It Just Rained",
+  "event": "Evergreen (no news event): the forecast said 30% chance of rain, you got soaked, and the forecast wasn't wrong: 30% means that if the same forecast came ten times, it would rain on about three of those days (NWS definition; Penn State Meteo 3), and one day cannot grade a probability forecast, you look at many (NOAA Climate.gov, 2014). What that has to do with judging a trading plan by its last trade (outcome bias: Baron and Hershey 1988): a plan that wins seven times in ten still loses three; judged on one trade, a coin flip passes half the time and the seven-in-ten plan fails three times in ten (odds.py).",
+  "story": "the forecast said thirty percent chance of rain and you got soaked, so you think the forecast was wrong",
+  "angle": "judging a trading plan by how its last trade ended: a plan that wins seven in ten still loses three in ten; judged on one trade, a coin flip passes half the time and a good plan fails three times in ten",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
