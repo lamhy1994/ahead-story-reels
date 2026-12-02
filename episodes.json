@@ -1038,7 +1038,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-03",
-  "posted": null,
+  "posted": "2026-12-03",
   "format": "turn",
   "open": {
    "words": "you",
@@ -1047,6 +1047,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgdo56nPs2N/",
+  "length_s": 48.0,
+  "wpm": 157,
+  "lesson": "It was never a signal. You just looked at enough charts. Before you trust a twin chart: how many did you check?",
+  "pointer": true,
+  "sources": [
+   "23 people make 253 comparisons, 'about a 50–50 chance that two of them will have the same birthday' (29 February left out): Science Buddies, 'Using Probability to Understand the Birthday Paradox', Scientific American (scientificamerican.com/article/bring-science-home-probability-birthday-paradox/); 'only 23 people to have at least a 50 percent chance of a match': Harvey Mudd Math Fun Facts, 'Birthday Problem' (math.hmc.edu/funfacts/birthday-problem/); UW CSE 312 notes, Spring 2026; exact 50.73% in odds.py (365 equally likely days)",
+   "2014 World Cup: 'there are indeed 16 teams with at least one shared birthday - 50% of the total' (FIFA squad lists of 10 June): James Fletcher, 'The birthday paradox at the World Cup', BBC News Magazine (More or Less), 16 Jun 2014 (bbc.com/news/magazine-27835311); '16 of the 32 teams at the World Cup have players who share a birthday': AFP, Tokyo, 16 Jun 2014 (Dunya News); on screen only",
+   "Our own simulation (odds.py): 100 coin-flip walks (±1 a day), 60 days, 'alike' = correlation of the price lines above 0.9: mean 30.2 twin pairs over 2,000 draws (median 29); the next 31 days went the same way for 49.6% of 60,374 twin pairs; a hundred coins make 4,950 pairs. The draw on screen: 30 twin pairs, 15 the same way; the overlaid pair 96% alike. The 'before the last pump' chart on the big screen is a drawing"
+  ]
  }
 ]

@@ -882,3 +882,8 @@ export function coinSackGeo(seed = 1039) {                                      
   for (let i = 0; i < 6; i++) { const a = rr2() * 6.28; b.box(0.5, 0.06, 0.5, 0x9A774E, Math.cos(a) * 3.85, 3 + rr2() * 2.5, Math.sin(a) * 3.85, 0, a, 0.4); }
   return b.geo();
 }
+
+// ───────── match day (episode 40, The Twin Chart): a party hat (origin at its rim, 0.64 tall) and a football (radius r, centred).
+// The stadium itself (stands of steps with an instanced crowd, a pitch drawn on a canvas, goals, floodlights, a big screen) is in episodes/040-twin-chart/scene.js.
+export function partyHatGeo(s = 1) { const b = new GB(); b.cone(0.26 * s, 0.62 * s, 10, 0xF7A600, 0, 0.31 * s, 0); b.cyl(0.27 * s, 0.27 * s, 0.06 * s, 10, 0xD8352E, 0, 0.08 * s, 0); b.ball(0.08 * s, 0, 0xFFFFFF, 0, 0.64 * s, 0); return b.geo(); }
+export function footballGeo(r = 0.42) { const b = new GB(); b.ball(r, 1, 0xFFFFFF, 0, 0, 0); for (let i = 0; i < 5; i++) b.ball(r * 0.31, 0, 0x1C1C22, Math.cos(i * 1.26) * r * 0.86, Math.sin(i * 2.1) * r * 0.48, Math.sin(i * 1.26) * r * 0.86); return b.geo(); }
