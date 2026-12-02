@@ -1,6 +1,6 @@
 # Hook lab: which opening keeps people to 10 seconds
 
-As of 02 Dec 2026 13:52 Malaysia time. 28 Reels scored (13 made by the lab, 10 different openings tried out of 2,016).
+As of 02 Dec 2026 21:53 Malaysia time. 28 Reels scored (13 made by the lab, 10 different openings tried out of 2,016).
 
 **Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 45%** (estimated; 68% get past 3 s, measured).
 
@@ -85,7 +85,7 @@ K = "Comment WORD and I'll reply with the cheat sheet" (even episodes). O = the 
 |---|---|---|---|---|---|
 | K | 0 | | | | |
 | O | 0 | | | | |
-| N (turn format: no CTA) | 11 | 1219 | 1 | 0.12 | 12 |
+| N (turn format: no CTA) | 12 | 1219 | 1 | 0.11 | 12 |
 | before (one-word poll) | 25 | 134 | 1 | 0.22 | 13 |
 
 The K and O test is paused: since 2026-11-28 every episode is made in the turn format, which has no CTA (Keith). Compare the N row with the rows above.
@@ -94,7 +94,7 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 
 ## The long road
 
-- Views so far: 13,212 of 100,000,000. Followers: 11 of 100,000.
+- Views so far: 13,341 of 100,000,000. Followers: 11 of 100,000.
 - Typical Reel now: 1237 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 2 of 5.
 - At 3 Reels a day, 100 million views in a year needs about 91,000 views a Reel. So the job is not more Reels: it is Reels that Instagram keeps showing, and that starts with the first 10 seconds.
 
@@ -123,7 +123,7 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 23* | number | card | place | dark | stakes |  | 136 | 72% | 48% |
 | 24* | contrast | card | person | dark | stakes |  | 147 | 69% | 23% |
 | 25* | contrast | card | ? | dark | stakes |  | 117 | 58% | 40% |
-| 26 | you | banner | action | event | turn | N | 1322 | 75% | 49% |
+| 26 | you | banner | action | event | turn | N | 1323 | 75% | 49% |
 | 27 | question | banner | object | event | turn | N | 136 | 60% | 38% |
 | 28 | you | captions | action | event | turn | N | 1277 | 75% | 50% |
 | 29 | question | captions | action | event | turn | N | 1269 | 65% | 43% |
@@ -133,9 +133,9 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 33 | scene | captions | action | event | turn | N | 1237 | 68% | 50% |
 | 34 | scene | captions | action | event | turn | N | 145 | 71% | 40% |
 | 35 | scene | captions | place | event | turn | N | 276 | 65% | 65% |
-| 36 | you | captions | place | event | turn | N | 140 | 63% | 30% |
+| 36 | you | captions | place | event | turn | N | 143 | 63% | 30% |
 | 37 | scene | captions | place | event | turn | N |  | too new | |
-| 38 | wrong | captions | place | event | turn | N |  | too new | |
+| 38 | wrong | captions | place | event | turn | N | 125 | too new | |
 
 \* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.
 
