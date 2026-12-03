@@ -1070,7 +1070,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-03",
-  "posted": null,
+  "posted": "2026-12-03",
   "format": "turn",
   "open": {
    "words": "you",
@@ -1079,6 +1079,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgehOsvA7Kf/",
+  "length_s": 46.0,
+  "wpm": 160,
+  "lesson": "It wasn't bad luck. You ran out of folds. Before you double up: how many losses can you pay for?",
+  "pointer": true,
+  "sources": [
+   "An ordinary sheet folds in half about seven times, every fold doubling the thickness: Christopher S. Baird, 'What stops a piece of paper from being folded more than seven times?', Science Questions with Surprising Answers, West Texas A&M University, 7 Dec 2012, updated 8 Feb 2024 ('a standard piece of printer paper ... can indeed only be folded seven times'; 'Each fold in half makes a paper twice as thick') (wtamu.edu/~cbaird/sq/2012/12/07/what-stops-a-piece-of-paper-from-being-folded-more-than-seven-times/); Ivars Peterson, 'Folding Paper in Half—Twelve Times', Science News, 22 Jan 2004 ('difficult to get beyond about seven or eight folds when you start with, say, a sheet of newspaper'; 'With each fold, the thickness doubles') (sciencenews.org/article/folding-paper-half-twelve-times); Live Science, 'How many times can you fold a piece of paper in half?' (once the stack is thicker than it is long, there is nothing left to fold)",
+   "Not said: the record is 12 folds with tissue paper 4,000 ft (1,219 m) long, by Britney Gallivan (Live Science; Guinness World Records, 22 Oct 2025)",
+   "Our own sums (odds.py): 2^7 = 128 layers; doubling after every loss, seven losses lose 127 and make the next trade 128 (255 on the line to win back 1); a run of seven tails within 200 fair coin flips 54.4% exact (Markov chain), 54.5% simulated; the 200 flips on screen are one fixed draw (seed 11) with one run of exactly seven tails"
+  ]
  }
 ]

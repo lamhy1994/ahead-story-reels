@@ -887,3 +887,14 @@ export function coinSackGeo(seed = 1039) {                                      
 // The stadium itself (stands of steps with an instanced crowd, a pitch drawn on a canvas, goals, floodlights, a big screen) is in episodes/040-twin-chart/scene.js.
 export function partyHatGeo(s = 1) { const b = new GB(); b.cone(0.26 * s, 0.62 * s, 10, 0xF7A600, 0, 0.31 * s, 0); b.cyl(0.27 * s, 0.27 * s, 0.06 * s, 10, 0xD8352E, 0, 0.08 * s, 0); b.ball(0.08 * s, 0, 0xFFFFFF, 0, 0.64 * s, 0); return b.geo(); }
 export function footballGeo(r = 0.42) { const b = new GB(); b.ball(r, 1, 0xFFFFFF, 0, 0, 0); for (let i = 0; i < 5; i++) b.ball(r * 0.31, 0, 0x1C1C22, Math.cos(i * 1.26) * r * 0.86, Math.sin(i * 2.1) * r * 0.48, Math.sin(i * 1.26) * r * 0.86); return b.geo(); }
+// ───────── a classroom (episode 41, The Eighth Fold): a school desk with its chair behind it, added to a GB builder; the student sits on the +z side
+// facing -z (a standing person() sunk to y = -0.36 reads as seated). The room, the board on its canvas and the folding sheets are in episodes/041-eighth-fold/scene.js.
+export function schoolDesk(b, x, z, o = {}) {
+  const top = o.top ?? 0x6F9A93, wood = o.wood ?? 0xC9A06A, metal = o.metal ?? 0x5E6672, chair = o.chair ?? 0x3E6B8A, Y = o.y ?? 0.76, sit = o.sit ?? 0.62;
+  b.box(1.3, 0.05, 0.72, top, x, Y, z); b.box(1.32, 0.045, 0.74, wood, x, Y - 0.035, z);
+  for (const dx of [-0.58, 0.58]) for (const dz of [-0.3, 0.3]) b.box(0.05, Y, 0.05, metal, x + dx, Y / 2, z + dz);
+  b.box(1.2, 0.18, 0.04, metal, x, Y - 0.15, z - 0.3);
+  const cz = z + sit; b.box(0.48, 0.05, 0.44, chair, x, 0.46, cz); b.box(0.48, 0.42, 0.05, chair, x, 0.76, cz + 0.22);
+  for (const dx of [-0.2, 0.2]) for (const dz of [-0.18, 0.18]) b.box(0.035, 0.45, 0.035, metal, x + dx, 0.225, cz + dz);
+  return b;
+}

@@ -1,0 +1,25 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | Fold a sheet of paper in half seven times, and you're stuck. | dense (12 words) | you fold the sheet again and again (the flap swings over on every fold), classmates fold at their desks, the tag counts fold 1 to 7, the seventh lands with a thud at 1.6 s and the camera pushes in on the little block | why does it stop at seven? the banner promises the reason | dense: one quick sentence said over a picture that counts the folds with it, so words and picture tell the same thing; kept |
+| 3–6 s | hook | You hit the same wall when you trade. Here's |  | the eighth fold lifts and springs back (red tag: fold 8 · stuck), then the camera rises over the class to the board FOLD IT 8 TIMES?, which flips into a chart of your trades on 'wall' | what does folding paper have to do with my trades? it makes no sense yet |  |
+| 6–9 s | lock | why. Every fold doubles the layers. |  | back on your desk the block opens into one sheet, then 2, 4, 8, 16 sheets stack up and climb over the desk, the counter doubling with them | how high does it go? | weakest row on the first sheet: the stack was a flat pile until 16 layers, so the sheets now spread apart while there are few and the stack climbs from the first doubling |
+| 9–12 s | body1 | Seven folds make 128 layers, |  | the stack doubles to 16, 32, 64, 128 and climbs past the window into a tower taller than the room; the camera pulls back; the counter lands on 128 | payoff: 128 layers is why it stops; next, the trading side |  |
+| 12–15 s | body1 | a block too thick to bend. Now lose a trade, |  | the tower snaps back into the little block, which tries to bend and can't (too thick to bend); the camera flies over the class to a table by the board; the first coin drops, then turns red | what happens to the next trade after a loss? |  |
+| 15–18 s | body1 | and double the next one to win it back. Lose again? | dense (11 words) | a stack of 2 rises beside the red coin (tag 2), the loss counter appears, the 2 turns red on 'again' | will doubling win it back? | dense: one action per clause (lose, double, win back, lose again), each shown as it is said; kept |
+| 18–21 s | body1 | Double again. Seven losses later, |  | stacks of 4, 8, 16, 32 and 64 rise and turn red one after another; the counter runs to 7 | how big is the next one? |  |
+| 21–24 s | body1 | your trade is 128 times the first. |  | the 128 stack rises to full height and glows amber; the tower of 128 paper layers appears beside it, just as tall; tags 128 × the first and 128 layers; the ledger: 127 lost, 128 this trade, 1 to win back | payoff: the same 128 on both sides, and the cost made concrete |  |
+| 24–27 s | body1 | But seven losses in a row? That never |  | the camera cranes up over the class; the seven red stacks pulse one by one in a row; amber chip: seven losses in a row? | is seven in a row really that rare? (the rehook) |  |
+| 27–30 s | rehook | happens. It does. Flip a coin 200 times, |  | a big coin spins up between the stacks; the card of 200 flips appears and fills dot by dot, green heads and red tails | how often does seven in a row happen? |  |
+| 30–33 s | body2 | and seven tails in a row is more likely than |  | the run of seven tails lights up in the grid; the bar fills to 54% past the 50% mark | payoff: more likely than not |  |
+| 33–36 s | body2 | not. Paper stops you at the seventh fold. |  | back on your desk the block tries the eighth fold once more and won't (fold 8 · no; chip: the paper says no) | so what stops the trades? |  |
+| 36–39 s | lesson | Nobody stops you at the seventh loss. |  | the camera rises: a ghostly stack of 256 climbs past the back wall and out of the room (next trade: 256; chip: nothing says no); the board is chalk again | the felt line is coming: nothing stops the doubling |  |
+| 39–42 s | lesson | Maybe it wasn't bad luck. Maybe you just ran out |  | back to the class in golden light, you with your little block; the last card: It wasn't bad luck. then You ran out of folds. | the closing line lands |  |
+| 42–45 s | lesson | of folds. | quiet (2 words) | the check line fades in under the card (Before you double up: how many losses can you pay for?); the light keeps warming | the check the viewer can use | quiet: the last card needs reading time (TAIL 2.9 s), and the check line arrives in this row; kept |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5 frames/k`
