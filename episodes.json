@@ -1090,5 +1090,27 @@
    "Not said: the record is 12 folds with tissue paper 4,000 ft (1,219 m) long, by Britney Gallivan (Live Science; Guinness World Records, 22 Oct 2025)",
    "Our own sums (odds.py): 2^7 = 128 layers; doubling after every loss, seven losses lose 127 and make the next trade 128 (255 on the line to win back 1); a run of seven tails within 200 fair coin flips 54.4% exact (Markov chain), 54.5% simulated; the 200 flips on screen are one fixed draw (seed 11) with one run of exactly seven tails"
   ]
+ },
+ {
+  "n": 42,
+  "slug": "042-everyones-shortcut",
+  "title": "Everyone's Shortcut",
+  "event": "Evergreen (no news event): your map app finds a shortcut, and so does everyone else's, because every driver picks the road that is fastest for them, so they all pick the same one; in the classic example of Braess's paradox 4,000 drivers do that and a new zero-time shortcut raises everyone's trip from 65 to 80 minutes (Wikipedia; Pass, A Course in Networks and Markets, ch. 7, Cornell), and what that has to do with a trading pattern that stopped working: 97 return predictors from 79 studies paid 58% less after they were published, and the best ones fell the most (McLean and Pontiff, Journal of Finance, 2016).",
+  "story": "your map app finds a shortcut, and so does everyone else's, so the shortcut is jammed",
+  "angle": "a trading pattern that worked stops working once everyone knows it: a pattern is a shortcut that pays only while few take it; 97 published patterns paid less than half as much after publication, and the best ones fell the most (crowding)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-03",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
