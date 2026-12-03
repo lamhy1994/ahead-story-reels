@@ -1134,7 +1134,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-04",
-  "posted": null,
+  "posted": "2026-12-04",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1143,6 +1143,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DggOV3sBTX_/",
+  "length_s": 47.7,
+  "wpm": 163,
+  "lesson": "Your timing was never bad. Long waits are just bigger targets. Before you blame your timing: how long are this chart's usual waits?",
+  "pointer": false,
+  "sources": [
+   "Why buses bunch: Sound Transit, 'Q: My bus was late, then two came at once. Why?' (soundtransit.org/q-my-bus-was-late-then-two-came-once-why): a delayed bus finds more people waiting, slows further, the one behind catches up; Wikipedia, 'Bus bunching'; Laura Greenstreet, Cornell Tech PiTech, 'What causes bus bunching in NYC and how can we combat it?' ('positive feedback cycles'); read 4 Dec 2026",
+   "The waiting-time (inspection) paradox: Naoki Masuda and Mason A. Porter, 'The Waiting-Time Paradox', Frontiers for Young Minds, 26 Feb 2021 (kids.frontiersin.org/articles/10.3389/frym.2020.582433): 'a typical waiting time at a bus station is longer than half of the average interval of time between buses'; Allen B. Downey, Probably Overthinking It (2023), ch. 2 (allendowney.github.io/ProbablyOverthinkingIt/inspection.html): 'a random arrival is more likely to fall in a long interval'; Jake VanderPlas, 'The Waiting Time Paradox, or, Why Is My Bus Always Late?' (real Seattle buses: waits a minute or two over half the scheduled interval); read 4 Dec 2026",
+   "Our own sums (odds.py): buses 4 then 16 minutes apart, 80% of random arrivals land in a long gap (simulated 80.0%), average wait 6.8 min against 5.0; a coin-flip price over 365 days (three kinds of daily move, 100,000 years each): 20.6 new highs a year, 63% of the gaps between them 1-2 days, 9.9% over 30 days, 81.7% of the days inside a gap over 30 days; the drawn year is random.Random(323)"
+  ]
  }
 ]

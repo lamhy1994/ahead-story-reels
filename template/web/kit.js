@@ -898,3 +898,33 @@ export function schoolDesk(b, x, z, o = {}) {
   for (const dx of [-0.2, 0.2]) for (const dz of [-0.18, 0.18]) b.box(0.035, 0.45, 0.035, metal, x + dx, 0.225, cz + dz);
   return b;
 }
+
+// ───────── bus stop (episode 43, Just Missed It): a city bus facing +x (11 m, doors on its -z side, origin at ground centre),
+// and a glass bus shelter facing +z (5.4 m long, roof at 2.6 m, a bench inside, an advert panel at its +x end)
+export function bus(col = 0xC8423A, o = {}) {
+  const b = new GB(), L = o.L ?? 11, Wd = 2.5, dk = 0x1E2226, gl = 0x2E3E52, wh = 0xF4F1EA;
+  b.box(L, 2.55, Wd, col, 0, 0.45 + 1.275, 0);                                                       // body, y 0.45-3.0
+  b.box(L - 2.2, 1.0, Wd + 0.04, gl, -0.6, 2.15, 0);                                                  // side windows
+  for (let x = -L / 2 + 1.7; x < L / 2 - 1.6; x += 1.55) b.box(0.1, 1.0, Wd + 0.06, col, x, 2.15, 0);  // window pillars
+  b.box(0.06, 1.35, Wd - 0.3, gl, L / 2 + 0.01, 2.05, 0);                                             // windscreen
+  b.box(0.08, 0.34, Wd - 0.6, 0xFFB43A, L / 2 + 0.03, 2.82, 0);                                       // destination sign (amber, no words)
+  b.box(L + 0.04, 0.16, Wd + 0.06, wh, 0, 1.45, 0);                                                   // belt line
+  b.box(L - 1.4, 0.24, Wd - 0.7, 0xD8DCE2, -0.4, 3.12, 0);                                            // roof unit
+  for (const x of [L / 2 - 1.4, -0.6]) b.box(1.05, 2.0, 0.05, 0x9FB4C8, x, 1.55, -Wd / 2 - 0.02);      // doors, kerb side (-z)
+  for (const x of [L / 2 - 1.9, -L / 2 + 2.0]) for (const z of [Wd / 2 - 0.05, -Wd / 2 + 0.05]) b.cyl(0.5, 0.5, 0.34, 12, dk, x, 0.5, z, Math.PI / 2, 0, 0);
+  for (const z of [0.85, -0.85]) { b.box(0.08, 0.22, 0.42, 0xFFF4D0, L / 2 + 0.02, 0.85, z); b.box(0.08, 0.3, 0.3, 0xC8282C, -L / 2 - 0.02, 1.0, z); }
+  b.box(0.3, 0.3, Wd + 0.1, 0x2A2E36, L / 2 - 0.05, 0.5, 0); b.box(0.3, 0.3, Wd + 0.1, 0x2A2E36, -L / 2 + 0.05, 0.5, 0);   // bumpers
+  const m = b.mesh(); m.userData = { L }; return m;
+}
+export function shelter(o = {}) {
+  const b = new GB(), L = o.L ?? 5.4, D = 1.7, Hs = 2.6, fr = o.frame ?? 0x5A5F66;
+  for (const x of [-L / 2, L / 2]) for (const z of [-D / 2, D / 2]) b.box(0.1, Hs, 0.1, fr, x, Hs / 2, z);
+  b.box(L + 0.5, 0.14, D + 0.5, fr, 0, Hs + 0.07, 0); b.box(L + 0.6, 0.06, D + 0.6, o.roof ?? 0xC8423A, 0, Hs + 0.17, 0);
+  b.box(L, 0.08, 0.08, fr, 0, 0.1, -D / 2); b.box(L, 0.08, 0.08, fr, 0, Hs - 0.1, -D / 2);
+  b.box(L - 1.2, 0.08, 0.42, 0x8A6A4A, -0.4, 0.5, -D / 2 + 0.32); b.box(L - 1.2, 0.36, 0.06, 0x8A6A4A, -0.4, 0.72, -D / 2 + 0.1);   // bench
+  for (const x of [-L / 2 + 0.9, L / 2 - 1.7]) b.box(0.08, 0.5, 0.3, fr, x, 0.25, -D / 2 + 0.32);
+  b.box(0.16, 2.2, D - 0.1, 0xF4F1EA, L / 2, 1.3, 0); b.box(0.18, 1.9, D - 0.4, o.ad ?? 0x3B6FB8, L / 2 + 0.01, 1.3, 0);         // advert panel at the +x end
+  const m = b.mesh();
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(L, Hs - 0.2, 0.05), new THREE.MeshLambertMaterial({ color: 0xBFE3F2, transparent: true, opacity: 0.28, depthWrite: false }));
+  glass.position.set(0, Hs / 2, -D / 2); const g = new THREE.Group(); g.add(m, glass); return g;
+}
