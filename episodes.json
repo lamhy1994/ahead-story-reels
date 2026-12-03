@@ -1102,7 +1102,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-03",
-  "posted": null,
+  "posted": "2026-12-03",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1111,6 +1111,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgfXc7AAzGj/",
+  "length_s": 47.7,
+  "wpm": 162,
+  "lesson": "Your pattern didn't break. It just got popular. Before you trust a pattern: how many others know it?",
+  "pointer": true,
+  "sources": [
+   "Braess's paradox, the classic example: 4,000 drivers, Start-A (drivers/100 min) then A-End (45 min) or Start-B (45 min) then B-End (drivers/100 min), 65 minutes each way; a zero-time shortcut A-B makes every driver take it and 'costing everyone 80 minutes instead of the original 65' (Wikipedia, 'Braess's paradox', en.wikipedia.org/wiki/Braess%27s_paradox, read 3 Dec 2026); the same example in Rafael Pass, A Course in Networks and Markets, ch. 7 'Traffic Network Games', Example 7.1 (Cornell, cs.cornell.edu/~rafael/networks-html/chapter7.html): 'by adding an extra road, we have increased everyone's travel time from 65 to 80!'",
+   "R. David McLean and Jeffrey Pontiff, 'Does Academic Research Destroy Stock Return Predictability?', The Journal of Finance 71(1), Feb 2016 (DOI 10.1111/jofi.12365; PDF at gwern.net/doc/economics/2016-mclean.pdf): 97 predictors from 79 studies; portfolio returns 26% lower out-of-sample and 58% lower post-publication; 32% (58% - 26%) from publication-informed trading; post-publication declines greater for predictors with higher in-sample returns; trading volume and short interest rise after publication. CFA Institute digest, Rich Wiggins, 1 Jun 2016 (rpc.cfainstitute.org)",
+   "Our own sums (odds.py): no shortcut 2,000 / 2,000 drivers, 65 minutes; everyone on the shortcut 80 minutes, leaving it 85; best-response simulation ends with all 4,000 on the shortcut; 58% lower leaves 42%, less than half"
+  ]
  }
 ]
