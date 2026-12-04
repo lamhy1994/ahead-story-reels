@@ -1154,5 +1154,27 @@
    "The waiting-time (inspection) paradox: Naoki Masuda and Mason A. Porter, 'The Waiting-Time Paradox', Frontiers for Young Minds, 26 Feb 2021 (kids.frontiersin.org/articles/10.3389/frym.2020.582433): 'a typical waiting time at a bus station is longer than half of the average interval of time between buses'; Allen B. Downey, Probably Overthinking It (2023), ch. 2 (allendowney.github.io/ProbablyOverthinkingIt/inspection.html): 'a random arrival is more likely to fall in a long interval'; Jake VanderPlas, 'The Waiting Time Paradox, or, Why Is My Bus Always Late?' (real Seattle buses: waits a minute or two over half the scheduled interval); read 4 Dec 2026",
    "Our own sums (odds.py): buses 4 then 16 minutes apart, 80% of random arrivals land in a long gap (simulated 80.0%), average wait 6.8 min against 5.0; a coin-flip price over 365 days (three kinds of daily move, 100,000 years each): 20.6 new highs a year, 63% of the gaps between them 1-2 days, 9.9% over 30 days, 81.7% of the days inside a gap over 30 days; the drawn year is random.Random(323)"
   ]
+ },
+ {
+  "n": 44,
+  "slug": "044-still-in-the-pipe",
+  "title": "Still in the Pipe",
+  "event": "Evergreen (no news event): you turn the shower hotter, then hotter, and suddenly it scalds, then freezes, because the water you feel left the tap a few seconds ago, so every turn arrives late and you keep turning (a delay in a feedback loop: Chris Budd, 'The shower equation: Dealing with delay', Plus magazine, Cambridge, 27 May 2021; John Morecroft, Strategic Modelling and Business Dynamics, Wiley 2007, ch. 2 and 4); and what that has to do with buying after a rise and selling after a fall: every move on a chart already happened, and over the 10 years to 2025 US funds returned 9.9% a year while the people in them earned 8.7%, the gap coming from when they bought and sold, wider in the most volatile funds (Morningstar, Mind the Gap 2026).",
+  "story": "you turn the shower hotter, then hotter, and suddenly it scalds, then it goes cold, because the water you feel left the tap seconds ago",
+  "angle": "buying after a rise and selling after a fall: what you see on a chart already happened, so every reaction lands late; US funds made 9.9% a year over ten years and the people in them 8.7%, from when they bought and sold (a delay in a feedback loop)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-04",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
