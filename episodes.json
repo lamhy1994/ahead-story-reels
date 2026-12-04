@@ -1166,7 +1166,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-04",
-  "posted": null,
+  "posted": "2026-12-04",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1175,6 +1175,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DghER_iBvhm/",
+  "length_s": 48.5,
+  "wpm": 160,
+  "lesson": "The water was never too hot. You just kept turning the tap. Before you chase a move: how long ago did it start?",
+  "pointer": false,
+  "sources": [
+   "Why a shower swings between too hot and too cold: Chris Budd, 'The shower equation: Dealing with delay', Plus magazine (University of Cambridge), 27 May 2021 (plus.maths.org/content/shower-equation): 'it takes the hot water time to get around the pipes, so you end up turning the heat up higher'; dT/dt = -k T(t-d), settles if kd <= 1/e, oscillates if kd > pi/2; John Morecroft, Strategic Modelling and Business Dynamics (Wiley, 2007), 2.3 and ch. 4: 'a time delay of a few seconds between adjusting the tap and a change in the water temperature', 'repeated overshoot and undershoot'; read 4 Dec 2026",
+   "Jeffrey Ptak, Morningstar, 'Mind the Gap 2026' (Aug 2026, US_Mind_the_Gap_2026.pdf): over the 10 years ended 31 Dec 2025 the average dollar in US mutual funds and ETFs earned 8.7% a year against the funds' 9.9%, a 1.2-point gap, 'around 12% of the funds' aggregate total return', 'stemming from the timing and magnitude of investors' buys and sells'; 'The less volatile the fund, the smaller the gap tended to be' (0.4 points a year for the calmest fifth, 2.1 for the wildest, Exhibit 10); read 4 Dec 2026",
+   "Our own drawing (odds.py): the head gets the tap's water 1.8 s later; the shower temperatures and the price chart in the video are drawings; Budd's thresholds checked by simulation"
+  ]
  }
 ]

@@ -928,3 +928,22 @@ export function shelter(o = {}) {
   const glass = new THREE.Mesh(new THREE.BoxGeometry(L, Hs - 0.2, 0.05), new THREE.MeshLambertMaterial({ color: 0xBFE3F2, transparent: true, opacity: 0.28, depthWrite: false }));
   glass.position.set(0, Hs / 2, -D / 2); const g = new THREE.Group(); g.add(m, glass); return g;
 }
+// ───────── Still in the Pipe (episode 44): an open-air pool shower and its pipe
+// showerPost(): a steel post (height h) with a head on an arm, a small display at y 1.62 and a tap dial at y 1.12, both facing +z;
+// origin at the post's foot; the head sits at (hx, h + hy, hz) from it (o.head, default [0.7, -0.06, 0.62]) over a round drain plate.
+export function showerPost(o = {}) {
+  const b = new GB(), h = o.h ?? 3.0, [hx, hy, hz] = o.head ?? [0.7, -0.06, 0.62];
+  b.cyl(0.065, 0.075, h, 8, 0xB8BEC8, 0, h / 2, 0); b.box(0.6, 0.06, 0.6, 0x9AA2AE, 0, 0.06, 0); b.cyl(0.6, 0.6, 0.02, 16, 0xC9CED6, hx, 0.075, hz);
+  b.cyl(0.16, 0.12, 0.08, 12, 0xC9CED6, hx, h + hy - 0.04, hz); b.cyl(0.12, 0.12, 0.012, 12, 0x6A707C, hx, h + hy - 0.085, hz);
+  b.box(0.2, 0.3, 0.06, 0x12141C, 0, 1.62, 0.08); b.cyl(0.13, 0.13, 0.05, 14, 0xE8E2D6, 0, 1.12, 0.08, Math.PI / 2, 0, 0);
+  return b.mesh();
+}
+// showerPipe(x, z): the pipe from the tap up to the head as a curve: a few turns of coil round the post, then the arm (for a TubeGeometry,
+// or for beads placed with getPointAt(u): water at u left the tap delay * u seconds ago). Same head offset as showerPost.
+export function showerPipe(x = 0, z = 0, o = {}) {
+  const h = o.h ?? 3.0, [hx, hy, hz] = o.head ?? [0.7, -0.06, 0.62], turns = o.turns ?? 5, r = o.r ?? 0.3, y0 = 1.28, y1 = 2.72, n = turns * 18;
+  const pts = [new THREE.Vector3(x + 0.02, 1.12, z + 0.16), new THREE.Vector3(x + 0.18, 1.2, z + 0.12)];
+  for (let i = 0; i <= n; i++) { const u = i / n, a = -Math.PI / 2 + u * turns * 2 * Math.PI; pts.push(new THREE.Vector3(x + r * Math.cos(a), y0 + (y1 - y0) * u, z + r * Math.sin(a))); }
+  pts.push(new THREE.Vector3(x, h - 0.08, z), new THREE.Vector3(x + 0.05, h + 0.02, z + 0.1), new THREE.Vector3(x + hx * 0.5, h + 0.03, z + hz * 0.5), new THREE.Vector3(x + hx, h + hy + 0.04, z + hz));
+  return new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0.2);
+}
