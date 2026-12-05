@@ -33,28 +33,29 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 27 | The Long Queue | turn | 47.3 | 136 | 13.6 | 28.8 | 40.3 | 38% | 2 | 0 | 0 | 143 |
 | 28 | Nothing at the Front | turn | 46.8 | 1277 | 17.7 | 37.9 | 25.4 | 50% | 15 | 0 | 2 | 135 |
 | 29 | The Last One Standing | turn | 44.8 | 1269 | 15.2 | 33.9 | 34.9 | 43% | 19 | 0 | 5 | 127 |
-| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 119 |
-| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 103 |
-| 32 | The Way Out | turn+news | 49.0 | 1219 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 95 |
-| 33 | The Mug You Won't Sell | turn | 47.3 | 1237 | 18.6 | 39.2 | 31.7 | 50% | 8 | 0 | 1 | 87 |
-| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 79 |
-| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 71 |
-| 36 | Shopping Hungry | turn | 47.6 | 144 | 9.9 | 20.7 | 36.9 | 30% | 1 | 0 | 0 | 63 |
-| 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 47 |
-| 39 | The Family-Size Bag | turn | 47.4 | 134 | 12.6 | 26.6 | 45.2 | 35% | 0 | 0 | 0 | 39 |
-| 40 | The Twin Chart | turn | 48.0 | 131 | 12.7 | 26.5 | 33.3 | 38% | 2 | 0 | 0 | 31 |
-| 41 | The Eighth Fold | turn | 46.0 | 219 | 17.7 | 38.4 | 29.3 | 49% | 3 | 0 | 1 | 23 (too new) |
-| 42 | Everyone's Shortcut | turn | 47.7 | 137 | 12.7 | 26.6 | 30.6 | 38% | 0 | 0 | 1 | 15 (too new) |
-| 43 | Just Missed It | turn | 47.7 | 130 | 12.6 | 26.3 | 36.5 | 37% | 0 | 0 | 0 | 7 (too new) |
+| 30 | The Button That Did Nothing | turn | 46.9 | 1251 | 16.3 | 34.8 | 24.7 | 47% | 7 | 1 | 0 | 143 |
+| 31 | The Crossed-Out Price | turn | 47.3 | 318 | 11.8 | 24.9 | 35.4 | 35% | 3 | 0 | 0 | 127 |
+| 32 | The Way Out | turn+news | 49.0 | 1219 | 20.1 | 41.0 | 25.7 | 53% | 11 | 0 | 2 | 119 |
+| 33 | The Mug You Won't Sell | turn | 47.3 | 1237 | 18.6 | 39.2 | 31.7 | 50% | 8 | 0 | 1 | 111 |
+| 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 103 |
+| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 95 |
+| 36 | Shopping Hungry | turn | 47.6 | 144 | 9.9 | 20.7 | 36.9 | 30% | 1 | 0 | 0 | 87 |
+| 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 71 |
+| 39 | The Family-Size Bag | turn | 47.4 | 134 | 12.6 | 26.6 | 45.2 | 35% | 0 | 0 | 0 | 63 |
+| 40 | The Twin Chart | turn | 48.0 | 131 | 12.7 | 26.5 | 33.3 | 38% | 2 | 0 | 0 | 55 |
+| 41 | The Eighth Fold | turn | 46.0 | 219 | 17.6 | 38.2 | 29.8 | 49% | 3 | 0 | 1 | 47 |
+| 42 | Everyone's Shortcut | turn | 47.7 | 137 | 12.7 | 26.6 | 30.6 | 38% | 0 | 0 | 1 | 39 |
+| 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 31 |
+| 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 23 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 13 | 15.6 | 33.4 | 33.4 | 42% | 276 | 83 | 1 | 10 |
+| turn | 16 | 15.3 | 32.8 | 33.2 | 42% | 219 | 86 | 1 | 12 |
 | turn+news | 1 | 20.1 | 41.0 | 25.7 | 53% | 1219 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 
-As of 04 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 05 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -62,13 +63,13 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 16) | 67% | 42% | 29% | 22% | 15% | 17 s | 5.1% |
+| turn (average of 17) | 68% | 42% | 29% | 22% | 15% | 17 s | 5.1% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 38 It Just Rained (turn, 48 s) | 62% | 31% | 17% | 10% | 5% | 10 s | 7.4% |
 | ep 39 The Family-Size Bag (turn, 47 s) | 55% | 35% | 24% | 17% | 11% | 16 s | 4.8% |
 | ep 40 The Twin Chart (turn, 48 s) | 67% | 38% | 23% | 15% | 8% | 12 s | 6.1% |
-| ep 41 The Eighth Fold (turn, 46 s) | 71% | 49% | 36% | 28% | 20% | 21 s | 3.9% |
+| ep 41 The Eighth Fold (turn, 46 s) | 70% | 49% | 36% | 28% | 19% | 21 s | 3.9% |
 | ep 42 Everyone's Shortcut (turn, 48 s) | 69% | 38% | 23% | 15% | 8% | 12 s | 6.4% |
-| ep 43 Just Missed It (turn, 48 s) | 64% | 37% | 23% | 16% | 9% | 13 s | 5.8% |
+| ep 43 Just Missed It (turn, 48 s) | 63% | 35% | 21% | 14% | 7% | 12 s | 6.2% |
+| ep 44 Still in the Pipe (turn, 48 s) | 79% | 49% | 32% | 23% | 13% | 15 s | 5.2% |
