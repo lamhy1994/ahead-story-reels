@@ -1252,5 +1252,27 @@
    "The disposition effect and loss aversion: Shefrin & Statman, Journal of Finance 40(3), 1985, four elements incl. 'loss aversion and aversion to accepting a sure loss' (as summarised in Wikipedia, 'Disposition effect', read 5 Dec 2026; the 1985 abstract could not be opened)",
    "Our arithmetic (odds.py): 39.6/81.7 = 52% fewer shoppers took a bag ('about half'); 0.148/0.098 = 1.51; the chart is a drawing through the 0, 84 and 252-day points"
   ]
+ },
+ {
+  "n": 47,
+  "slug": "047-picture-on-the-box",
+  "title": "The Picture on the Box",
+  "event": "Evergreen (no news event): you think a flat-pack shelf will take an hour and it is dark outside when you finish, because you plan from the best case (the picture on the box) and not from how long such jobs took before: students planned 33.9 days for their thesis and took 55.5, even their worst-case guess (48.6 days) was short on average, and about 30% finished in the time they predicted; their thoughts were about the plan, not past experience (Buehler, Griffin & Ross, Journal of Personality and Social Psychology 1994; the planning fallacy, Kahneman & Tversky 1979); and what that has to do with trading: after a loss you plan the way back from the best case (three good trades and you're even); with a strategy that wins 6 trades in 10, three wins in a row comes about 1 time in 5 (21.6%), and on average the way back from three trades down takes 15 trades (our own odds, odds.py).",
+  "story": "you think a flat-pack shelf will take an hour, and it's dark outside when you finish: you plan from the picture on the box (the best case), not from how long it took last time",
+  "angle": "planning the way back after a loss from the best case (three good trades and you're even): even a strategy that wins 6 trades in 10 gets three wins in a row only about 1 time in 5, and on average the way back takes 15 trades (the planning fallacy: a plan counts only the steps that go right)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-06",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "whatif",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
