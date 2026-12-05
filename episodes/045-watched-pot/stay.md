@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | If you stare at a pot, it takes forever to boil. | dense (11 words) | frame 0: the kitchen in daylight, five people: you (amber, tag) staring at the pot on the island, a flatmate at the sink, one at the fridge (door swinging open), one walking in with the shopping, one at the table; the clock's hands race and the shadows sweep (a time-lapse), a timer runs up from 6:12; at 1.5 s you lift the lid: a puff of steam, 'not yet'; the camera closes in on you and the pot | will it ever boil? the timer keeps climbing | dense (11 words): the hook is one sentence said in 2.5 s, every word is on screen as it is said, and the picture changes three times in the row |
+| 3–6 s | hook | Your money does the same thing. Here's why. |  | the camera flies to the kitchen TV: the weather turns into 'your money · today', a red line, -0.8%; chip 'same thing · your money'; on 'why' it pulls back over the whole kitchen | what does a pot have to do with my money? |  |
+| 6–9 s | lock | In one test, people watching a pot thought four |  | the wide kitchen: 'watching the pot' over you, 'not watching' over the two at the table; a clock tag runs 0:00 to 4:00; chip 'one test · a pot of water' | what did the watchers think? |  |
+| 9–12 s | body1 | minutes lasted longer. Watch the time, and you |  | 'watching · felt longer' lands on your tag; the camera swoops in to you and the wall clock behind you | payoff: a watched wait feels longer; then, why? |  |
+| 12–15 s | body1 | feel every second. Check your money every |  | the clock glows on every tick and a pip lights per tick ('every second, felt'); on 'check your money' the camera flies to the TV: a year of days starts to fill, green and red | what does checking every day show? |  |
+| 15–18 s | body1 | day, and it's down about half the days. |  | the grid fills to 364 days, about half of them red; 'down on 49% of days' slides in | payoff: half the days are red; so is checking a good idea? |  |
+| 18–21 s | body1 | But checking often feels like being careful. It isn't. |  | the rehook: a side-on close-up of you with your phone, the music stops; red and green numbers pop above you with every check; chip 'it feels careful'; on 'isn't' the green ones fade | if it isn't careful, what is it? |  |
+| 21–24 s | rehook | It just shows you more losses. Now |  | only red numbers keep popping (nine more), 'losses seen · more'; on 'now' the camera flies back to the TV | payoff: more looks, more losses; what if you look less? |  |
+| 24–27 s | body2 | check once a year, and it's down about one year in | dense (11 words) | the day grid fades and twelve year tiles pop in one by one, four of them red | how many of the years are red? | dense (11 words): one sentence, said while the tiles pop in one by one, so the picture keeps pace with the words |
+| 27–30 s | body2 | three. In one study, traders saw prices |  | 'down about 1 year in 3' lands on the TV; the camera flies to the dining table: the two flatmates become the two groups of traders; chip 'one study · professional traders' | payoff: fewer red when you look less; what happened to real traders? |  |
+| 30–33 s | body2 | every second, or every four hours. The |  | one trader's phone flashes red and green every second ('prices every second'), the other's lies face down ('prices every 4 hours'); you put your phone down and walk over to the table | which group did better? |  |
+| 33–36 s | body2 | ones who looked less made 53% more. |  | two stacks of coins grow on the table, the four-hour one taller; '+53%' pops over it | payoff: 53% more for looking less |  |
+| 36–39 s | body2 | The pot boils on time, watched or not. The |  | the camera drops to the pot: with nobody watching, it boils: the lid jumps and rattles, bubbles, a burst of steam; 'boiling · nobody watching' | payoff: the pot boils on its own time; and the money? |  |
+| 39–42 s | lesson | market moves the same, checked or not. |  | up to the TV: the same market's line draws itself across twelve years; your phone lies face down on the island ('your phone · face down', 'checked or not') | what does that say about me? |  |
+| 42–45 s | lesson | Maybe it was never slow. Maybe you just kept looking. |  | the last card opens on 'Maybe'; the camera rises over the kitchen in golden light: you at the table with the others, the pot steaming | the felt line lands |  |
+| 45–47 s | lesson | (no words) |  | the check line 'Before you check again: would it change your plan?' fades in under the card; you sit with the others | the check to take away |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`

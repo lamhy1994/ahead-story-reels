@@ -1198,7 +1198,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-05",
-  "posted": null,
+  "posted": "2026-12-05",
   "format": "turn",
   "open": {
    "words": "whatif",
@@ -1207,6 +1207,16 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgjq5mXhtBc/",
+  "length_s": 48.5,
+  "wpm": 160,
+  "lesson": "It was never slow. You just kept looking. Before you check again: would it change your plan?",
+  "pointer": true,
+  "sources": [
+   "Why a watched pot seems slow: D. Cahoon and E. M. Edmonds, 'The watched pot still won't boil: Expectancy as a variable in estimating the passage of time', Bulletin of the Psychonomic Society 16, 115-116 (1980), link.springer.com/article/10.3758/BF03334455: people told to signal when a pot of water began to boil 'gave significantly longer time estimates' of a 240-second interval than people given no such instruction (no figure for how much); Dan Zakay, 'Experiencing time in daily life', The Psychologist (BPS), 16 Aug 2012: 'the more attention that is allocated directly for time, the longer the duration will be experienced'; Block & Zakay 1996; debated: Lordahl & Berkowitz 1975, Block, George & Reed 1980; read 5 Dec 2026",
+   "Francis Larson, John A. List and Robert D. Metcalfe, 'Can Myopic Loss Aversion Explain the Equity Premium Puzzle? Evidence from a Natural Field Experiment with Professional Traders', NBER Working Paper 22605, Sep 2016 (nber.org/papers/w22605): traders randomised to second-by-second prices or prices every four hours; 'professional traders who receive infrequent price information invest 33% more in risky assets, yielding profits that are 53% higher'; notional GBP 1 million balance, profits paid as platform credit; also EconPapers RePEc:feb:natura:00534 and ai-CIO, 'How Short-Term Noise Affects Risk Taking'; Thaler, Tversky, Kahneman & Schwartz, QJE 1997: the most frequent feedback 'took the least risk and earned the least money'; read 5 Dec 2026",
+   "Our own odds (odds.py): a fund averaging 8% a year with 16% yearly swings is down on 49.0% of days and 34.4% of years (exact; simulation of 100,000 years: 49.0% and 34.3%); the TV's 364 day tiles (178 red) and 12 year tiles (4 red) are drawings of that"
+  ]
  }
 ]

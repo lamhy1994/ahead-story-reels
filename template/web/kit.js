@@ -947,3 +947,8 @@ export function showerPipe(x = 0, z = 0, o = {}) {
   pts.push(new THREE.Vector3(x, h - 0.08, z), new THREE.Vector3(x + 0.05, h + 0.02, z + 0.1), new THREE.Vector3(x + hx * 0.5, h + 0.03, z + hz * 0.5), new THREE.Vector3(x + hx, h + hy + 0.04, z + hz));
   return new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0.2);
 }
+// ───────── The Watched Pot (episode 45): a cooking pot with two handles (origin at its base centre) and its lid (origin at its rim).
+// The kitchen itself (a roofless room with a counter, a fridge whose door swings, an island hob, a wall clock with turning hands, a TV drawn on a canvas,
+// steam sprites, a phone, stacks of coins on a table) is in episodes/045-watched-pot/scene.js.
+export function cookPotGeo(r = 0.3, h = 0.34) { const b = new GB(); b.cyl(r, r * 0.96, h, 24, 0xB8BEC8, 0, h / 2, 0); b.cyl(r + 0.012, r + 0.012, 0.03, 24, 0xD8DCE2, 0, h - 0.015, 0); for (const s of [-1, 1]) b.box(0.14, 0.035, 0.06, 0x2A2E36, s * (r + 0.06), h - 0.06, 0); return b.geo(); }
+export function potLidGeo(r = 0.3) { const b = new GB(); b.cyl(r + 0.02, r + 0.03, 0.03, 24, 0xC9CED6, 0, 0.015, 0); b.cyl(r * 0.5, r + 0.02, 0.05, 24, 0xD8DCE2, 0, 0.05, 0); b.cyl(0.04, 0.05, 0.06, 8, 0x2A2E36, 0, 0.1, 0); b.ball(0.055, 1, 0x2A2E36, 0, 0.14, 0, 1.3, 0.6, 1.3); return b.geo(); }
