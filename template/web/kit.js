@@ -966,3 +966,13 @@ export function toteBagGeo(w = 0.4, h = 0.36, d = 0.2, col = 0x2FA39A) {
   b.box(w * 0.3, 0.04, 0.04, 0x3A3F48, 0, h * 1.36, d * 0.25); b.box(w * 0.3, 0.04, 0.04, 0x3A3F48, 0, h * 1.36, -d * 0.25);
   return b.geo();
 }
+// ───────── episode 47 (The Picture on the Box): a flat-pack box (origin at the ground centre, its big face toward +z, room for a canvas print on it),
+// a screw (for MAT), a three-seat sofa facing +x (seat top at y 0.53: a person sits at y -0.30). Episode 47's scene.js builds the same shapes inline.
+export function flatPackBox(w = 1.1, h = 1.9, d = 0.22) { const b = new GB(); b.box(w, h, d, 0xC9A06A, 0, h / 2, 0); for (const y of [0.25, h - 0.25]) b.box(w + 0.01, 0.06, d + 0.01, 0xB08A55, 0, y, 0); return b.mesh(); }
+export function screwGeo(s = 1) { const b = new GB(); b.cyl(0.014 * s, 0.014 * s, 0.07 * s, 6, 0xC9CED6, 0, 0.035 * s, 0); b.cyl(0.03 * s, 0.03 * s, 0.012 * s, 8, 0xB8BEC8, 0, 0.074 * s, 0); return b.geo(); }
+export function sofa(o = {}) {
+  const b = new GB(), c = o.color ?? 0x3E6B8A, c2 = o.seat ?? 0x4F7FA0, L = o.len ?? 2.4;
+  b.box(0.95, 0.42, L, c, 0, 0.21, 0); b.box(0.85, 0.12, L - 0.2, c2, 0.03, 0.47, 0); b.box(0.28, 0.95, L, c, -0.36, 0.68, 0);
+  for (const s of [-1, 1]) b.box(0.95, 0.62, 0.22, 0x355E7C, 0, 0.31, s * (L / 2 + 0.01));
+  return b.mesh();
+}
