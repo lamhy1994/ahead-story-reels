@@ -1186,5 +1186,27 @@
    "Jeffrey Ptak, Morningstar, 'Mind the Gap 2026' (Aug 2026, US_Mind_the_Gap_2026.pdf): over the 10 years ended 31 Dec 2025 the average dollar in US mutual funds and ETFs earned 8.7% a year against the funds' 9.9%, a 1.2-point gap, 'around 12% of the funds' aggregate total return', 'stemming from the timing and magnitude of investors' buys and sells'; 'The less volatile the fund, the smaller the gap tended to be' (0.4 points a year for the calmest fifth, 2.1 for the wildest, Exhibit 10); read 4 Dec 2026",
    "Our own drawing (odds.py): the head gets the tap's water 1.8 s later; the shower temperatures and the price chart in the video are drawings; Budd's thresholds checked by simulation"
   ]
+ },
+ {
+  "n": 45,
+  "slug": "045-watched-pot",
+  "title": "The Watched Pot",
+  "event": "Evergreen (no news event): if you stare at a pot, it takes forever to boil, because a wait you attend to feels longer: people told to watch a pot of water for the boil judged a 240-second interval as longer than people who were not (Cahoon & Edmonds, Bulletin of the Psychonomic Society 16, 1980), and the more attention goes to time, the longer a duration is experienced (Zakay, The Psychologist, BPS, 2012; Block & Zakay 1996); and what that has to do with checking your money: the more often you look, the more losses you see (a fund that averages 8% a year with 16% swings is down on about 49% of days but about 34% of years: odds.py), and professional traders shown prices only every four hours instead of every second invested 33% more in the risky fund and made 53% more (Larson, List & Metcalfe, NBER WP 22605, 2016; also Thaler, Tversky, Kahneman & Schwartz, QJE 1997: the most frequent feedback took the least risk and earned the least).",
+  "story": "if you stare at a pot of water, it takes forever to boil: a wait you watch feels longer",
+  "angle": "checking your money all the time: every look at a short stretch shows a loss about half the time, so watching often shows you more losses and you take less risk; traders who saw prices every second made less than traders who saw them every four hours (sampling: how often you look)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-05",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "whatif",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
