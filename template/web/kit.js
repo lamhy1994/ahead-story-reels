@@ -952,3 +952,17 @@ export function showerPipe(x = 0, z = 0, o = {}) {
 // steam sprites, a phone, stacks of coins on a table) is in episodes/045-watched-pot/scene.js.
 export function cookPotGeo(r = 0.3, h = 0.34) { const b = new GB(); b.cyl(r, r * 0.96, h, 24, 0xB8BEC8, 0, h / 2, 0); b.cyl(r + 0.012, r + 0.012, 0.03, 24, 0xD8DCE2, 0, h - 0.015, 0); for (const s of [-1, 1]) b.box(0.14, 0.035, 0.06, 0x2A2E36, s * (r + 0.06), h - 0.06, 0); return b.geo(); }
 export function potLidGeo(r = 0.3) { const b = new GB(); b.cyl(r + 0.02, r + 0.03, 0.03, 24, 0xC9CED6, 0, 0.015, 0); b.cyl(r * 0.5, r + 0.02, 0.05, 24, 0xD8DCE2, 0, 0.05, 0); b.cyl(0.04, 0.05, 0.06, 8, 0x2A2E36, 0, 0.1, 0); b.ball(0.055, 1, 0x2A2E36, 0, 0.14, 0, 1.3, 0.6, 1.3); return b.geo(); }
+
+// ───────── The Five-Cent Bag (episode 46): a thin plastic carrier bag and a reusable tote, both upright with the origin at the bottom centre
+export function plasticBagGeo(w = 0.36, h = 0.42, d = 0.22, col = 0xF4F6F8) {
+  const b = new GB(); b.box(w, h * 0.82, d, col, 0, h * 0.41, 0); b.box(w * 1.04, h * 0.06, d * 1.06, 0xDCE2E8, 0, h * 0.08, 0);          // body, a crumpled band near the bottom
+  b.box(w * 0.86, h * 0.1, d * 0.9, col, 0, h * 0.86, 0, 0, 0, 0.12); b.box(w * 0.5, h * 0.05, d * 0.7, 0xDCE2E8, w * 0.12, h * 0.62, 0, 0, 0, -0.2);   // the gathered top, a fold
+  for (const s of [-1, 1]) { b.box(0.035, h * 0.3, d * 0.4, col, s * w * 0.3, h * 1.02, 0, 0, 0, -s * 0.35); b.box(w * 0.22, 0.035, d * 0.4, col, s * w * 0.18, h * 1.16, 0); }   // two thin handles
+  return b.geo();
+}
+export function toteBagGeo(w = 0.4, h = 0.36, d = 0.2, col = 0x2FA39A) {
+  const b = new GB(); b.box(w, h, d, col, 0, h / 2, 0); b.box(w * 1.02, h * 0.1, d * 1.02, 0xF6EFE2, 0, h * 0.72, 0);                     // body, a light stripe
+  for (const s of [-1, 1]) { b.box(0.04, h * 0.42, 0.04, 0x3A3F48, s * w * 0.24, h * 1.16, d * 0.25, 0, 0, s * 0.3); b.box(0.04, h * 0.42, 0.04, 0x3A3F48, s * w * 0.24, h * 1.16, -d * 0.25, 0, 0, s * 0.3); }
+  b.box(w * 0.3, 0.04, 0.04, 0x3A3F48, 0, h * 1.36, d * 0.25); b.box(w * 0.3, 0.04, 0.04, 0x3A3F48, 0, h * 1.36, -d * 0.25);
+  return b.geo();
+}
