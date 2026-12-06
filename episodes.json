@@ -1296,7 +1296,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-06",
-  "posted": null,
+  "posted": "2026-12-06",
   "format": "turn",
   "open": {
    "words": "whatif",
@@ -1305,6 +1305,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgmObEVtymb/",
+  "length_s": 47.4,
+  "wpm": 155,
+  "lesson": "You weren't calm. You were waiting for someone to move. Before you trust a calm chat: what would you do alone?",
+  "pointer": false,
+  "sources": [
+   "Bibb Latané & John M. Darley, 'Bystander \"Apathy\"', American Scientist 57(2), 244-268, 1969 (their own account of 'Group inhibition of bystander intervention in emergencies', Journal of Personality and Social Psychology 10(3), 215-221, 1968; PDF at truthaboutnursing.org/research/orig/latane_and_darley/bystander_apathy.pdf, read 6 Dec 2026): smoke puffed into a waiting room through a wall vent while people filled in a questionnaire (p. 250); alone, 'Three-quarters of the 24 people ... reported the smoke' (p. 251); beside two actors who 'simply shrugged their shoulders', 'of ten people run in this condition, only one reported the smoke. The other nine stayed in the waiting room as it filled up with smoke' (pp. 250-251); 'we would expect over 98% of the three-person groups to include at least one reporter. In fact, in only 38% of the eight groups in this condition did even one person report' (p. 252); 'Until someone acts, each person sees only other non-responding bystanders' (p. 249)",
+   "Charles Stangor, Principles of Social Psychology, 9.3 'How the Social Context Influences Helping' (saylordotorg.github.io, read 6 Dec 2026): 75% of those alone reported the smoke; 'in only three of the eight three-person groups did anyone report the smoke at all, even after it had entirely filled the room'; 'they each assumed that the others thought that everything was all right'",
+   "Wikipedia, 'Bystander effect' (read 6 Dec 2026): 'no one from five of eight groups had reported the smoke at all'; Communicating Psychological Science, 'Misconceptions: Is There Truly Safety in Numbers During An Emergency?' (5 Sep 2023): 75% alone, 10% with the confederates, 38% in groups of three",
+   "Our own arithmetic (odds.py): if each of three people acted as they did alone (3 in 4), at least one would report it 1 - (1/4)^3 = 98.4% of the time (simulated 98.4%); the study found 3 of 8 groups (37.5%)"
+  ]
  }
 ]
