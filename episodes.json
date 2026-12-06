@@ -1351,5 +1351,27 @@
    "C. L. Osler, 'Stop-Loss Orders and Price Cascades in Currency Markets', FRBNY Staff Report 150 (June 2002), p. 7: the Royal Bank of Scotland's order book; 'About 9.9 percent of executed take-profit orders (weighted by value) have requested execution rates exactly at rates ending in 00'; Lallouache & Abergel, 'Tick size reduction and price clustering in a FX order book' (arXiv 1307.5440): 'an accumulation of volume at round numbers turning them into price barriers'",
    "Our own arithmetic (odds.py): 92,970 / 71,682 = 1.297 (the paper prints 29.6%; said 'thirty percent'); 9.3% is about 1 in 11 ('one in ten'; 9.9% by value); spread evenly, 1 in 100 (a million random prices: 0.99%). The price path on the board is an illustration."
   ]
+ },
+ {
+  "n": 50,
+  "slug": "050-everyone-else-is-winning",
+  "title": "Everyone Else Is Winning",
+  "event": "Evergreen (no news event): at a party it feels like every friend knows more people than you, and on average they really do (the friendship paradox: someone with fifty friends turns up in fifty friend lists, so the popular are counted again and again; on Facebook in May 2011, 92.7% of 721 million users had fewer friends than the average of their friends, Ugander, Karrer, Backstrom & Marlow 2011; on Twitter in 2009, over 98% of users, Hodas, Kooti & Lerman 2013, after Feld 1991); and what that has to do with trading: every trader you follow seems to be winning, because investors are more likely to post about their better-performing stocks (Sui & Wang, Review of Finance 2025) and people don't talk about the decisions that went badly (Kaustia & Knuepfer, JFE 2012), so your feed is a sample picked by winning; an example in odds.py: you and a friend both win five trades in ten, you see all ten of yours and only his five wins.",
+  "story": "at a party, every friend you wave to seems to know more people than you, and on average they really do (the friendship paradox)",
+  "angle": "comparing your trades with your feed, where every trader seems to win: winners post, losers go quiet, so you see all of your losses and few of theirs (selection: what you see is picked by the thing you compare)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-07",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
