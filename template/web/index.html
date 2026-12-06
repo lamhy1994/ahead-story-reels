@@ -250,6 +250,27 @@ html,body{margin:0;padding:0;background:#070B24;overflow:hidden;}
 .pair .tg.ch{background:#3B4A9A;}
 .pair .f{margin-top:22px;font:700 40px/1.2 'Figtree',sans-serif;color:#fff;}
 .pair .f b{font:800 54px/1 'JBM',monospace;color:#FFC84A;margin-left:8px;}
+/* episode 50 (Everyone Else Is Winning): fifty friend lists, the study board, two rows of ten square trades */
+.lists{width:900px;box-sizing:border-box;padding:26px 0 26px;text-align:center;background:rgba(8,10,26,.9);border:2px solid rgba(255,225,160,.6);border-radius:32px;box-shadow:0 18px 50px rgba(5,7,20,.5);}
+.lists .t{font:700 26px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#FFD27A;}
+.lists .t b{font:800 34px/1 'JBM',monospace;letter-spacing:0;color:#fff;margin:0 4px;vertical-align:-3px;}
+.lists .g{display:grid;grid-template-columns:repeat(10,66px);gap:10px 12px;justify-content:center;margin-top:22px;}
+.lists .g i{position:relative;display:block;width:66px;height:52px;border-radius:10px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.22);box-sizing:border-box;}
+.lists .g i s{position:absolute;left:8px;height:5px;border-radius:3px;background:rgba(255,255,255,.35);}
+.lists .g i s:nth-child(1){top:9px;width:40px;} .lists .g i s:nth-child(2){top:21px;width:30px;} .lists .g i s:nth-child(3){top:33px;width:36px;}
+.lists .g i u{position:absolute;right:6px;top:15px;width:16px;height:16px;border-radius:50%;background:transparent;}
+.lists .g i.on{border-color:#3BE08E;}
+.lists .g i.on u{background:#3BE08E;box-shadow:0 0 10px rgba(59,224,142,.9);}
+.board.fbb{width:860px;}
+.board.fbb .t{letter-spacing:.16em;font-size:23px;}
+.board.fbb .row b{min-width:110px;}
+.strip.two.sq .d i{border-radius:12px;width:58px;height:58px;margin:4px 6px;}
+.strip.two.sq .rw span b{font:800 30px/1 'JBM',monospace;letter-spacing:0;color:#fff;margin:0 3px;vertical-align:-2px;}
+.strip.two.sq .f{color:#fff;}
+.strip.two.sq .f b{color:#FFC84A;}
+.tag.lg{font-size:27px;padding:13px 20px 12px;border-radius:14px;}
+.tag.lg b{font-size:36px;}
+.strip .d i.g.hl,.strip .d i.r.hl{box-shadow:0 0 0 4px #fff,0 0 18px rgba(255,255,255,.6);}
 </style>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 </head>

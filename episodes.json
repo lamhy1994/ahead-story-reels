@@ -1363,7 +1363,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-07",
-  "posted": null,
+  "posted": "2026-12-07",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1372,6 +1372,19 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgn-DYfhIhN/",
+  "length_s": 49.4,
+  "wpm": 157,
+  "lesson": "You're not behind. Yours are the only losses you see. Before you compare: how many of their losses have you seen?",
+  "pointer": true,
+  "sources": [
+   "Johan Ugander, Brian Karrer, Lars Backstrom & Cameron Marlow, 'The Anatomy of the Facebook Social Graph', arXiv 1111.4503, 2011 (arxiv.org/pdf/1111.4503, read 7 Dec 2026): the network of active Facebook users in May 2011, 721 million users, 68.7 billion friendships, around 190 friends on average, median 99; section 'Degree correlations': '92.7% of users have less friends than the average friend count of their friends', '83.6% of users have less friends than the median friend count of their friends', 'until you have nearly 700 friends, your (average) neighbor has more friends than you'; credits Feld (1991)",
+   "Nathan O. Hodas, Farshad Kooti & Kristina Lerman, 'Friendship Paradox Redux: Your Friends Are More Interesting Than You', ICWSM 2013 (arXiv 1304.3480, read 7 Dec 2026 at ar5iv): 'This paradox arises because extremely popular people, despite being rare, are overrepresented when averaging over friends'; the friendship paradox 'holds for >98% of Twitter users' (2009 data); '88% of all users are less active than their typical friend'",
+   "Scott L. Feld, 'Why Your Friends Have More Friends Than You Do', American Journal of Sociology 96(6), 1991, pp. 1464-1477 (the original paper, credited by both papers above; not opened itself)",
+   "Pengfei Sui & Baolian Wang, 'Social transmission bias: evidence from an online investor platform', Review of Finance 29(6), 2025, pp. 1663-1697 (abstract read 7 Dec 2026 at ideas.repec.org and econpapers.repec.org): 'We find investors are more likely to post about their better-performing stocks.' 'Their followers are more likely to buy the posted stocks than other non-posted stocks.'; University of Florida news, 'Looking for stock investment tips? Use social media selectively', 7 Jun 2022, and 24 Jul 2024 (read 7 Dec 2026): followers 'do not perform better with the stocks they purchase after seeing a social media post'",
+   "Markku Kaustia & Samuli Knüpfer, 'Peer performance and stock market entry', Journal of Financial Economics 104(2), 2012, pp. 321-338 (abstract read 7 Dec 2026 at ideas.repec.org): 'The likelihood of entry does not decrease as returns fall below zero, consistent with people not talking about decisions that have produced inferior outcomes.'",
+   "Our own sums (odds.py): a random network with Facebook-like friend counts gives 95.1% below their friends' average (the paper: 92.7%); the example of both winning five trades in ten: you see all ten of yours (50% wins) and his five posted wins (100%)"
+  ]
  }
 ]
