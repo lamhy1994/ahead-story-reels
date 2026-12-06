@@ -1329,7 +1329,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-06",
-  "posted": null,
+  "posted": "2026-12-06",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1338,6 +1338,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgnHJqvRCGd/",
+  "length_s": 49.7,
+  "wpm": 161,
+  "lesson": "Your target was never yours. It was everyone's. Before you set a target: who else picked that number?",
+  "pointer": false,
+  "sources": [
+   "Eric J. Allen, Patricia M. Dechow, Devin G. Pope & George Wu, 'Reference-Dependent Preferences: Evidence from Marathon Runners', NBER Working Paper 20343, July 2014 (nber.org/system/files/working_papers/w20343/w20343.pdf, read 6 Dec 2026); Management Science 63(6), 2017: n = 9,524,071 finishing times, 1970-2013, mostly US and Canada; p. 12: 'There are 51.4%, 21.7%, and 29.6%, more finishers in the 1 minute bin before 3:00, 3:30, and 4:00, respectively, than the 1 minute bin after these round numbers'; 96,099, 98,405 and 92,970 finishers in the minutes before 3:58, 3:59 and 4:00 against 71,682, 66,630 and 65,049 in the 4:00, 4:01 and 4:02 bins; p. 3: runners 'more likely to speed up ... if they are on pace to finish just ahead of a round number'",
+   "Justin Ross, 'What Researchers Found After Studying 10 Million Marathon Finishers', TrainingPeaks (2019, updated 28 Apr 2026): the same study, '1.4 times more likely to finish a marathon in 3:59 rather than 4:01'; Michael Doyle, 'The Push to Finish the 2026 New York City Marathon Under 3, 4 and 5 Hours', Marathon Handbook (8 Nov 2026): 2,714 finishers in the five minutes before 4:00 against 1,916 after; Elana Levin Schtulberg, 'Racing the clock', Datawrapper Blog (15 Oct 2026): 'a pile-up just before the four-hour mark'",
+   "Carol L. Osler, FRBNY Staff Report 125 (2001), published as 'Currency Orders and Exchange Rate Dynamics: An Explanation for the Predictive Success of Technical Analysis', Journal of Finance 58(5), 1791-1819, 2003 (read 6 Dec 2026): 9,667 stop-loss and take-profit orders at a large dealing bank, Sep 1999 - Apr 2000; p. 14: if not clustered, 'each frequency at about 1 percent'; p. 18: '9.3 percent of take-profit orders are executed exactly at 00'; abstract: 'Take-profit orders cluster particularly strongly at round numbers'",
+   "C. L. Osler, 'Stop-Loss Orders and Price Cascades in Currency Markets', FRBNY Staff Report 150 (June 2002), p. 7: the Royal Bank of Scotland's order book; 'About 9.9 percent of executed take-profit orders (weighted by value) have requested execution rates exactly at rates ending in 00'; Lallouache & Abergel, 'Tick size reduction and price clustering in a FX order book' (arXiv 1307.5440): 'an accumulation of volume at round numbers turning them into price barriers'",
+   "Our own arithmetic (odds.py): 92,970 / 71,682 = 1.297 (the paper prints 29.6%; said 'thirty percent'); 9.3% is about 1 in 11 ('one in ten'; 9.9% by value); spread evenly, 1 in 100 (a million random prices: 0.99%). The price path on the board is an illustration."
+  ]
  }
 ]

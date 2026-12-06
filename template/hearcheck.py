@@ -41,6 +41,7 @@ for j, (raw, st) in enumerate(ws):
         for x in re.sub(r"[^a-z\- ]", " ", num2words(n)).split():         # a hyphenated caption word ("ninety-nine") is heard as "99"
             if "-" in x: heard.append((norm(x), st))
         if n >= 100 and str(n).startswith("1"): heard.append(("a", st))          # "a hundred" / "a thousand" are written "100" / "1,000"
+        if re.fullmatch(r"0{2,}", digits): heard.append(("double", st))          # "double zero" is written "00" (episode 49)
     if "£" in raw: heard.append(("pounds", st))
     if "$" in raw: heard.append(("dollars", st))
     if "%" in raw: heard.append(("percent", st))

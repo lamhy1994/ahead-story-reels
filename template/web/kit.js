@@ -976,3 +976,35 @@ export function sofa(o = {}) {
   for (const s of [-1, 1]) b.box(0.95, 0.62, 0.22, 0x355E7C, 0, 0.31, s * (L / 2 + 0.01));
   return b.mesh();
 }
+
+// ───────── marathon (episode 49, Everyone's Number): a runner facing +x whose legs and arms swing (userData.pose(phase, amp, lean): amp 0 stands still,
+// about 0.6 jogs, 0.95 sprints; lean tilts the body forward), and a metal crowd barrier (one section, along x, origin at ground centre)
+export function runner(o = {}) {
+  const g = new THREE.Group(), mat = o.mat ?? MAT, shirt = o.shirt ?? 0x2F6FB8, shorts = o.shorts ?? 0x23262E, skin = o.skin ?? 0x8D5E3F, shoe = o.shoe ?? 0xF4F1EA;
+  const part = fn => { const b = new GB(); fn(b); const m = new THREE.Mesh(b.geo(), mat); m.castShadow = true; return m; };
+  const body = part(b => {
+    b.cyl(0.25, 0.21, 0.6, 8, shirt, 0, 1.27, 0); b.cyl(0.23, 0.25, 0.22, 8, shorts, 0, 0.98, 0);          // shirt, shorts band
+    b.box(0.04, 0.24, 0.28, 0xFAF8F2, 0.225, 1.22, 0); b.box(0.045, 0.07, 0.16, 0x23262E, 0.232, 1.22, 0);   // race bib
+    b.cyl(0.08, 0.09, 0.12, 6, skin, 0, 1.6, 0); b.ball(0.2, 1, skin, 0.01, 1.8, 0);                       // neck, head
+    if (o.hair) b.ball(0.21, 1, o.hair, -0.04, 1.86, 0, 1, 0.7, 1.02);
+    if (o.cap) { b.ball(0.215, 1, o.cap, -0.02, 1.88, 0, 1, 0.62, 1.04); b.box(0.2, 0.03, 0.26, o.cap, 0.19, 1.86, 0); }
+    if (o.band) b.cyl(0.205, 0.205, 0.06, 10, o.band, 0, 1.86, 0);
+  });
+  g.add(body);
+  const legs = [-1, 1].map(s => { const p = new THREE.Group(); p.position.set(0, 0.95, s * 0.12);
+    p.add(part(b => { b.box(0.2, 0.3, 0.19, shorts, 0, -0.12, 0); b.box(0.14, 0.62, 0.14, skin, 0, -0.55, 0); b.box(0.3, 0.1, 0.15, shoe, 0.06, -0.9, 0); })); g.add(p); return p; });
+  const arms = [-1, 1].map(s => { const p = new THREE.Group(); p.position.set(0, 1.5, s * 0.29);
+    p.add(part(b => { b.box(0.11, 0.32, 0.11, o.sleeve ?? skin, 0, -0.15, 0); b.box(0.3, 0.1, 0.1, skin, 0.12, -0.3, 0); b.ball(0.06, 0, skin, 0.27, -0.3, 0); })); g.add(p); return p; });
+  g.userData = { body, legs, arms, pose(ph, amp = 0.7, lean = 0.1) {
+    const s = Math.sin(ph), by = 0.06 * Math.abs(Math.cos(ph)) * Math.min(1, amp * 1.4);
+    legs[0].rotation.z = amp * s; legs[1].rotation.z = -amp * s; arms[0].rotation.z = -amp * 0.9 * s; arms[1].rotation.z = amp * 0.9 * s;
+    body.position.y = by; legs.forEach(l => { l.position.y = 0.95 + by; }); arms.forEach(a => { a.position.y = 1.5 + by; }); g.rotation.z = -lean; } };
+  return g;
+}
+export function barrier(L = 2.2, b = new GB(), x = 0, z = 0) {
+  const c = 0xC9CED6, d = 0x9AA2AE;
+  for (const s of [-1, 1]) { b.box(0.06, 1.1, 0.06, c, x + s * (L / 2 - 0.05), 0.55, z); b.box(0.5, 0.05, 0.06, d, x + s * (L / 2 - 0.05), 0.03, z, 0, Math.PI / 2, 0); }
+  b.box(L, 0.06, 0.06, c, x, 1.08, z); b.box(L, 0.05, 0.05, c, x, 0.22, z);
+  for (let k = 1; k < 10; k++) b.box(0.03, 0.84, 0.03, c, x - L / 2 + k * L / 10, 0.65, z);
+  return b;
+}
