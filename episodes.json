@@ -1421,5 +1421,27 @@
    "Bruno Biais & Martin Weber, 'Hindsight Bias, Risk Perception, and Investment Performance', Management Science 55(6), 2009, pp. 1018-1029 (abstract read 7 Dec 2026 at ideas.repec.org): 85 investment bankers in London and Frankfurt, 'more biased agents have lower performance' (background only, not in the video)",
    "odds.py: a year of daily coin flips (365 up-or-down steps) makes a median of 12 new highs (average 14.75, exact; simulation of 100,000 years: 12 and 14.79); one of them is the year's top"
   ]
+ },
+ {
+  "n": 52,
+  "slug": "052-too-small-to-count",
+  "title": "Too Small to Count",
+  "event": "Evergreen (no news event): you'd cross town to save five dollars on a cheap speaker but not on a TV, because a saving is judged against the price it sits next to (relative thinking, 'topical accounts': in Tversky & Kahneman's classic study 68% would drive 20 minutes to save $5 on a $15 calculator, only 29% to save $5 on a $125 one, Science 1981 / American Psychologist 1984; the effect held in 17 of 21 countries among 5,589 people, with a speaker in place of the calculator, Priolo et al., Journal of Consumer Research 2026); and what that has to do with trading: a fee looks like nothing next to the size of the trade (a tenth of a percent of a $1,000 trade is $1), but you pay it going in and coming out, and next to the $5 you were aiming to make, about two of every five dollars go to fees (odds.py, example figures, not any platform's).",
+  "story": "you'd cross town to save five dollars on a cheap speaker, but not on a TV (relative thinking: the same five dollars looks big next to a small price and tiny next to a big one)",
+  "angle": "a trading fee looks too small to count next to the trade, but next to what you hoped to make it is big: on a $1,000 trade at 0.1% each way, aiming for $5, about two of every five dollars go to fees (relative thinking: the same habit of judging an amount by what it sits next to)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-07",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "banner",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
