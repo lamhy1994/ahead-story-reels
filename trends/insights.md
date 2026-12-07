@@ -38,29 +38,30 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 32 | The Way Out | turn+news | 49.0 | 1220 | 20.1 | 40.9 | 25.7 | 53% | 11 | 0 | 2 | 159 |
 | 33 | The Mug You Won't Sell | turn | 47.3 | 1237 | 18.6 | 39.2 | 31.7 | 50% | 8 | 0 | 1 | 151 |
 | 34 | The Broken Shuffle | turn | 44.2 | 145 | 13.1 | 29.6 | 29.0 | 40% | 0 | 0 | 0 | 143 |
-| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 135 |
-| 36 | Shopping Hungry | turn | 47.6 | 144 | 9.9 | 20.7 | 36.9 | 30% | 1 | 0 | 0 | 127 |
-| 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 111 |
-| 39 | The Family-Size Bag | turn | 47.4 | 134 | 12.6 | 26.6 | 45.2 | 35% | 0 | 0 | 0 | 103 |
-| 40 | The Twin Chart | turn | 48.0 | 131 | 12.7 | 26.5 | 33.3 | 38% | 2 | 0 | 0 | 95 |
-| 41 | The Eighth Fold | turn | 46.0 | 219 | 17.6 | 38.2 | 29.8 | 49% | 3 | 0 | 1 | 87 |
-| 42 | Everyone's Shortcut | turn | 47.7 | 137 | 12.7 | 26.6 | 30.6 | 38% | 0 | 0 | 1 | 79 |
-| 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 71 |
-| 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 63 |
-| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 39 |
-| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.6 | 21.4 | 49% | 5 | 2 | 0 | 31 |
-| 47 | The Picture on the Box | turn | 47.3 | 178 | 9.7 | 20.6 | 30.6 | 30% | 0 | 0 | 0 | 23 (too new) |
-| 48 | Nobody Moved | turn | 47.4 | 888 | 15.5 | 32.6 | 33.4 | 44% | 6 | 0 | 0 | 15 (too new) |
-| 49 | Everyone's Number | turn | 49.7 | 238 | 16.2 | 32.5 | 25.9 | 46% | 0 | 0 | 0 | 7 (too new) |
+| 35 | Everyone's Above Average | turn | 46.1 | 276 | 34.4 | 74.6 | 34.7 | 65% | 2 | 0 | 0 | 143 |
+| 36 | Shopping Hungry | turn | 47.6 | 144 | 9.9 | 20.7 | 36.9 | 30% | 1 | 0 | 0 | 135 |
+| 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 119 |
+| 39 | The Family-Size Bag | turn | 47.4 | 134 | 12.6 | 26.6 | 45.2 | 35% | 0 | 0 | 0 | 111 |
+| 40 | The Twin Chart | turn | 48.0 | 131 | 12.7 | 26.5 | 33.3 | 38% | 2 | 0 | 0 | 103 |
+| 41 | The Eighth Fold | turn | 46.0 | 219 | 17.6 | 38.2 | 29.8 | 49% | 3 | 0 | 1 | 95 |
+| 42 | Everyone's Shortcut | turn | 47.7 | 137 | 12.7 | 26.6 | 30.6 | 38% | 0 | 0 | 1 | 87 |
+| 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 79 |
+| 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 71 |
+| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 47 |
+| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 39 |
+| 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 31 |
+| 48 | Nobody Moved | turn | 47.4 | 903 | 15.4 | 32.5 | 33.3 | 43% | 6 | 0 | 0 | 23 (too new) |
+| 49 | Everyone's Number | turn | 49.7 | 1087 | 16.8 | 33.8 | 27.9 | 47% | 8 | 0 | 2 | 15 (too new) |
+| 50 | Everyone Else Is Winning | turn | 49.4 | 147 | 16.3 | 32.9 | 32.3 | 45% | 2 | 0 | 0 | 7 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 19 | 15.3 | 32.6 | 32.0 | 42% | 219 | 103 | 3 | 12 |
+| turn | 20 | 15.0 | 31.9 | 32.0 | 42% | 219 | 103 | 3 | 12 |
 | turn+news | 1 | 20.1 | 40.9 | 25.7 | 53% | 1220 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 
-As of 07 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 07 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -68,13 +69,13 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 22) | 68% | 42% | 28% | 21% | 14% | 16 s | 5.3% |
+| turn (average of 23) | 68% | 42% | 29% | 21% | 14% | 16 s | 5.2% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
-| ep 44 Still in the Pipe (turn, 48 s) | 79% | 49% | 32% | 23% | 13% | 15 s | 5.2% |
 | ep 45 The Watched Pot (turn, 48 s) | 66% | 35% | 20% | 13% | 6% | 11 s | 6.8% |
 | ep 46 The Five-Cent Bag (turn, 48 s) | 79% | 49% | 33% | 24% | 14% | 16 s | 4.9% |
-| ep 47 The Picture on the Box (turn, 47 s) | 69% | 30% | 15% | 8% | 3% | 8 s | 8.8% |
-| ep 48 Nobody Moved (turn, 47 s) | 67% | 44% | 30% | 22% | 14% | 18 s | 4.5% |
-| ep 49 Everyone's Number (turn, 50 s) | 74% | 46% | 31% | 22% | 12% | 16 s | 5.0% |
+| ep 47 The Picture on the Box (turn, 47 s) | 68% | 30% | 14% | 8% | 3% | 8 s | 8.7% |
+| ep 48 Nobody Moved (turn, 47 s) | 67% | 43% | 30% | 22% | 14% | 17 s | 4.6% |
+| ep 49 Everyone's Number (turn, 50 s) | 72% | 47% | 32% | 24% | 14% | 17 s | 4.6% |
+| ep 50 Everyone Else Is Winning (turn, 49 s) | 68% | 45% | 31% | 23% | 14% | 18 s | 4.4% |
