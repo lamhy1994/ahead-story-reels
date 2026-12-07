@@ -1398,7 +1398,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-07",
-  "posted": null,
+  "posted": "2026-12-07",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1407,6 +1407,19 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgoy_45PZAr/",
+  "length_s": 48.2,
+  "wpm": 163,
+  "lesson": "You never missed the top. It was only obvious afterwards. Before you trust an old chart: cover the right half. Still obvious?",
+  "pointer": true,
+  "sources": [
+   "Baruch Fischhoff, 'Hindsight ≠ foresight: The effect of outcome knowledge on judgment under uncertainty', Journal of Experimental Psychology: Human Perception and Performance 1(3), 1975, pp. 288-299 (reprint abstract read 7 Dec 2026 at pmc.ncbi.nlm.nih.gov/articles/PMC1743746): outcome knowledge 'was found to increase the postdicted likelihood of reported events'; 'Judges were, however, largely unaware of the effect that outcome knowledge had on their perceptions'",
+   "Baruch Fischhoff, 'Hindsight: Thinking Backward?', Oregon Research Institute report (DTIC ADA001807, read 7 Dec 2026): the British-Gurkha passage with four possible outcomes, one group told nothing and four told one outcome was true (p. 4); 'creeping determinism' (p. 6); 'roughly doubled the perceived odds' (p. 5, not used: one source only)",
+   "Neal J. Roese & Kathleen D. Vohs, 'Hindsight Bias', Perspectives on Psychological Science 7(5), 2012, pp. 411-426 (read 7 Dec 2026): definition (p. 411), memory distortion (p. 412), 'when people are mere bystanders (as in electoral or sports defeats), they claim heightened foreseeability' (p. 416), 'In investment bankers, those who show greater hindsight bias also earn less than others (Biais & Weber, 2009)' (p. 417)",
+   "Maria Konnikova, 'The perils of hindsight judgment', Scientific American blog (read 7 Dec 2026): Fischhoff's 'four possible outcomes'; those told one had happened 'ranked it as more likely to happen'",
+   "Bruno Biais & Martin Weber, 'Hindsight Bias, Risk Perception, and Investment Performance', Management Science 55(6), 2009, pp. 1018-1029 (abstract read 7 Dec 2026 at ideas.repec.org): 85 investment bankers in London and Frankfurt, 'more biased agents have lower performance' (background only, not in the video)",
+   "odds.py: a year of daily coin flips (365 up-or-down steps) makes a median of 12 new highs (average 14.75, exact; simulation of 100,000 years: 12 and 14.79); one of them is the year's top"
+  ]
  }
 ]

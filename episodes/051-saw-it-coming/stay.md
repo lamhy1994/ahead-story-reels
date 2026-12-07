@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | Final whistle, and everyone around you says they saw |  | the whole fan zone in daylight: the big screen shows the match ticking to 90:00, flags wave; at 0.4 s FULL TIME flashes on the screen, at 1.5 s the blue side jumps and confetti fires over the crowd | the banner says everyone knew who would win only after the match: did they? |  |
+| 3–6 s | hook | it coming. You do the same thing with every chart |  | white bubbles pop over the fans, 'Knew it!', 'Called it!', 'So obvious'; the camera swoops down to you (amber, ring) from above; the screen starts to wipe into a chart | everyone saw it coming, then a jump to your trading that makes no sense yet |  |
+| 6–9 s | lock | you trade. Here's why. Once you know the |  | the screen is now a chart, 'the chart you trade', with the crowd below; on 'Here's why' the camera rises high over the crowd and its cards | why would a football crowd explain your charts? 'Here's why' promises the answer |  |
+| 9–12 s | body1 | ending, memory rewrites what you expected. |  | from the front, the red prediction cards flip to blue one after another, a wave through the crowd; yours flips last, 'you too'; chips 'what they expected at kickoff' then 'what they remember expecting' | the reason lands: memory rewrites what you expected; is that real? |  |
+| 12–15 s | body1 | In one study, people told which of four endings |  | the study board drops in over the crowd far below: a page of history, 4 possible endings, A B C D light up one by one | which ending, and what did knowing it do? |  |
+| 15–18 s | body1 | happened rated it more likely. And most never noticed. |  | B is stamped 'happened', '▲ rated more likely' appears in green, then 'and most never noticed the change' | the proof: knowing the ending made it look more likely, and nobody noticed |  |
+| 18–21 s | body1 | An old chart shows its ending, so |  | the camera turns to the screen: an old chart, a rise and a fall; on 'ending' the drop turns red with a tag 'the ending' | what does an old chart do to you? |  |
+| 21–24 s | body1 | the top looks obvious. But an obvious top |  | close on the peak: an amber TOP flag drops in with an 'obvious' tag, the ring around it pulses; on 'But' the old chart shrinks left and a dark NEXT half opens with a big '?' | the top looks obvious; but can you spot the next one? |  |
+| 24–27 s | rehook | feels like proof you'll spot the next one. It isn't. |  | from behind you, the screen's NEXT half pulses with '?', 'the next one?' tag, chip 'it feels like proof'; on 'It isn't' fourteen grey paths fan out from the last price | is an obvious top proof? It isn't: every way it could go |  |
+| 27–30 s | body2 | A chart of coin flips makes about a dozen |  | a golden coin flips over the crowd; the screen draws a year of coin flips and every new high gets a numbered flag, the counter climbing to 12 | how many tops does a coin-flip year have? |  |
+| 30–33 s | body2 | new highs a year. Only one is the top. Before |  | NEW HIGHS 12; on 'Only one is the top' the twelfth flag turns amber TOP and the fall after it turns red | the number lands: a dozen new highs, one top |  |
+| 33–36 s | body2 | the drop, they look alike. After the whistle, |  | on 'Before the drop' a dark cover slides over everything after the top, a '?' on it; the twelve flags blink alike; then back to the crowd as the screen splits: FULL TIME on the left, the coin-flip year on the right | before the drop they all look alike; then the hit starts |  |
+| 36–39 s | lesson | everyone knew the winner. After the drop, everyone |  | behind the crowd under the split screen, bubbles 'Knew it!', 'Called it!', 'Obvious!' pop as the crowd cheers again; then amber bubbles 'Obvious top!', 'So clear' | the same thing on both sides: after the whistle, after the drop |  |
+| 39–42 s | lesson | knew the top. Maybe you never missed |  | the camera cranes up over the crowd and comes down at dusk in front of you, string lights coming on; the last card 'Maybe · You never missed the top.' | the line that is felt, about the viewer |  |
+| 42–45 s | lesson | the top. Maybe it was only obvious afterwards. |  | you lit in amber in front of the crowd at dusk; the card's second line 'It was only obvious afterwards.' | the hit lands |  |
+| 45–47 s | lesson | (no words) |  | the check line fades in under the card: 'Before you trust an old chart: cover the right half. Still obvious?' | the takeaway to screenshot | the quiet row is the planned hold on the last card (TAIL 2.9 s) so it can be read |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`
