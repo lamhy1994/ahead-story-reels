@@ -1433,7 +1433,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-07",
-  "posted": null,
+  "posted": "2026-12-07",
   "format": "turn",
   "open": {
    "words": "you",
@@ -1442,6 +1442,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgprkIPvW8x/",
+  "length_s": 47.4,
+  "wpm": 162,
+  "lesson": "You weren't trading badly. You never counted the fee. Before you trade: put the fee next to what you hope to make.",
+  "pointer": true,
+  "sources": [
+   "Amos Tversky & Daniel Kahneman, 'The framing of decisions and the psychology of choice', Science 211(4481), 1981, pp. 453-458, problem 10 (read 7 Dec 2026 at gwern.net): '68 percent of the respondents were willing to make an extra trip to save $5 on a $15 calculator; only 29 percent were willing to exert the same effort when the price of the calculator was $125' (a 20-minute drive to the other branch); a $5 discount 'has a greater impact when the price of the calculator is low than when it is high'",
+   "Daniel Kahneman & Amos Tversky, 'Choices, values, and frames', American Psychologist 39(4), 1984, pp. 341-350, problem 7 (read 7 Dec 2026 at psy.miami.edu): 68% (N = 88) against 29% of 93; 'topical organization of accounts'",
+   "Giulia Priolo, Federica Stablum, Martina Vacondio et al., 'The Robustness of Mental Accounting Across 21 Countries', Journal of Consumer Research, 2026, DOI 10.1093/jcr/ucag022 (read 7 Dec 2026 at openaccess.city.ac.uk): 5,589 people in 21 countries, the same problem with a Bluetooth speaker; replicated in 17 of 21 countries, smaller than in the original; 'willingness to make an extra trip to save money depends on the relative rather than the absolute price difference'",
+   "Fees are charged on every order as a share of its value (Binance.US fee page and Kraken fee schedule, read 7 Dec 2026; rates from about 0.02% to 1%); the 0.1% in the video is an example, said as 'say'",
+   "Our own sums (odds.py): a $1,000 trade at 0.1% in ($1.00) and out ($1.005), aiming for $5: fees $2.005, 40.1% of the $5; a $5 loss becomes $6.995; 100,000 simulated fifty-fifty trades average -$2.00 after fees"
+  ]
  }
 ]
