@@ -1386,5 +1386,27 @@
    "Markku Kaustia & Samuli Knüpfer, 'Peer performance and stock market entry', Journal of Financial Economics 104(2), 2012, pp. 321-338 (abstract read 7 Dec 2026 at ideas.repec.org): 'The likelihood of entry does not decrease as returns fall below zero, consistent with people not talking about decisions that have produced inferior outcomes.'",
    "Our own sums (odds.py): a random network with Facebook-like friend counts gives 95.1% below their friends' average (the paper: 92.7%); the example of both winning five trades in ten: you see all ten of yours (50% wins) and his five posted wins (100%)"
   ]
+ },
+ {
+  "n": 51,
+  "slug": "051-saw-it-coming",
+  "title": "Saw It Coming",
+  "event": "Evergreen (no news event): after the final whistle, everyone around you says they saw it coming, because once you know the ending your memory rewrites what you expected (hindsight bias, 'creeping determinism': in Fischhoff's classic study, people told which of four possible endings of a history passage had happened rated that ending more likely and were largely unaware of it, Fischhoff 1975 / ORI report 1974; Roese & Vohs 2012); and what that has to do with trading: an old chart shows you its ending, so its top looks obvious and feels like proof you'll spot the next one, but on a coin-flip chart a year of daily prices brings about a dozen new highs (median 12, average 14.8, odds.py) and only one of them is the top; in 85 investment bankers in London and Frankfurt the more hindsight-biased did worse (Biais & Weber, Management Science 2009).",
+  "story": "after the final whistle, everyone around you says they saw it coming (hindsight bias: knowing the ending makes it look as if it was always coming)",
+  "angle": "an old chart's top looks obvious once you can see the drop, so it feels like proof you'll spot the next one; before the drop it was one of about a dozen new highs a year on a coin-flip chart (hindsight bias: the same rewriting of what you expected)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-07",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "banner",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
