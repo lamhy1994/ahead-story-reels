@@ -1455,5 +1455,27 @@
    "Fees are charged on every order as a share of its value (Binance.US fee page and Kraken fee schedule, read 7 Dec 2026; rates from about 0.02% to 1%); the 0.1% in the video is an example, said as 'say'",
    "Our own sums (odds.py): a $1,000 trade at 0.1% in ($1.00) and out ($1.005), aiming for $5: fees $2.005, 40.1% of the $5; a $5 loss becomes $6.995; 100,000 simulated fifty-fifty trades average -$2.00 after fees"
   ]
+ },
+ {
+  "n": 53,
+  "slug": "053-second-visit",
+  "title": "The Second Visit",
+  "event": "Evergreen (no news event): your second visit to an amazing restaurant is never as good as the first, because a perfect night is chance events lining up (the table, the food, the waiter, your mood), like a run of heads, so a repeat is almost always more ordinary (regression to the mean: Adrian Barnett, The Conversation 2017; Farnam Street 2015, after Kahneman); and what that has to do with trading: a trader tops the list in a lucky month, which is when you see them and when you join, so their next month looks like a slump; at six wins in ten, a trader's best month in a year makes over double a normal one (odds.py; S&P's Persistence Scorecard: top results rarely last).",
+  "story": "your second visit to that amazing restaurant is never as good as the first (regression to the mean: a perfect night is several lucky things lining up, like four heads in a row, one night in sixteen)",
+  "angle": "copying a trader the month after they top the list: the month that put them on top was partly luck, so their normal months look like a slump; at six wins in ten, a trader's best month in a year makes over double a normal one (regression to the mean: you pick at the best showing)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-08",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
