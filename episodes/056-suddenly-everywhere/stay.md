@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | If you buy a yellow car, suddenly yellow cars |  | cover: the street in the morning, you by your new yellow car with a red bow, traffic moving; at 1.5 s the first yellow car in traffic gets an amber ring, the counter pops (yellow cars 1, 2, 3...) and the camera swings down the street | the what-if is happening on screen: why are yellow cars suddenly everywhere? |  |
+| 3–6 s | hook | are everywhere. The same thing happens when you trade. |  | the camera rises over the whole street, eight yellow cars ringed, counter 8; on the turn a giant phone-shaped feed rises over the showroom and your trade lands on its top row | the jump makes no sense yet: what does a yellow car have to do with my trade? |  |
+| 6–9 s | lock | Here's why. Those cars were always |  | from the feed the camera climbs high over the street: the same yellow cars, ringed again, the counter back, chip 'they were always there' | payoff 1 lands (they were always there), and why you see them now is still open |  |
+| 9–12 s | body1 | there. Your brain just lets in what you're looking for. |  | the street dims, a beam from your head sweeps the road and only the yellow cars glow; chip 'it lets in what you look for' | the reason is shown: your brain filters; is that true? the proof is next |  |
+| 12–15 s | body1 | In one test, half the people counting passes |  | down to the near pavement: two kids in white pass an orange ball, passes counter ticks; the panel '1 in 2 never saw the gorilla' pops on 'half' | what gorilla? it has not appeared yet |  |
+| 15–18 s | body1 | never saw a gorilla. Open a trade, |  | the gorilla walks in between the kids and beats its chest on 'gorilla'; then the camera flies back to you with your phone, your trade on the feed | payoff 2 lands (half missed it); new question: what does that do to a trade? |  |
+| 18–21 s | body1 | and you're looking for proof you're right. So you follow |  | your beam turns from the street up to the feed; tag 'looking for: proof'; on 'follow' the posts that disagree flip one by one to posts that agree, follow dots pop | you recognise your own feed: what happens when it only agrees? |  |
+| 21–24 s | body1 | people who agree. But a feed full of yes feels |  | every post on the feed is amber and up; rehook: the camera pulls far back, a feed full of yes over the whole street, chip 'a feed full of yes' | it feels like proof: is it? |  |
+| 24–27 s | rehook | like proof. It isn't. You built it. |  | red 'NOT PROOF' stamp shakes onto the feed on 'isn't', then 'built by you' under it | payoff 3: you built it; how do we know people do this? |  |
+| 27–30 s | body2 | In one big study of investors, bulls were five |  | the camera turns slowly over the street; the study panel pops on 'study' (400,000 investors), its source line on 'investors', the bulls bar starts to fill on 'five' | what did the study find? the number arrives at the end of the row | weakest row: the world only turns slowly; it is carried by three pops on the panel (study, source line, the first bar on 'five') |
+| 30–33 s | body2 | times more likely than bears to follow another |  | the bulls bar fills to 5x, the bears bar to 1x on 'bears', the line '5x more likely to follow someone who agrees' on 'follow' | payoff 4, the number; then: so what does this mean for me? |  |
+| 33–36 s | body2 | bull. One yellow car, and the town turned |  | back over the street along its length: tag '1 yellow car' on yours, then every car turns yellow in a wave down the street and the sky goes yellow | the town turned yellow: the picture says it as the words do |  |
+| 36–39 s | lesson | yellow. One trade, and your feed agreed. |  | the camera rises to the feed: every post amber, tag '1 trade' on your trade | the same 'one' on both sides: the parallel lands |  |
+| 39–42 s | lesson | Maybe the world doesn't agree with you. Maybe you |  | sunset; the last card comes up ('The world doesn't agree with you'); the cars get their colours back behind it | the felt line: is it about me? |  |
+| 42–45 s | lesson | just stopped seeing the ones who don't. |  | the second line of the card fades in; on the feed above the card the posts that disagree flip back, down arrows return | the ending lands: the ones who don't were always there |  |
+| 45–46 s | end card | (no words) |  | the check line under the card: 'Before you trust your feed: who in it thinks you're wrong?' | a question to take away |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45 frames/k`

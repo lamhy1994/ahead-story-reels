@@ -1572,7 +1572,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-09",
-  "posted": null,
+  "posted": "2026-12-09",
   "format": "turn",
   "open": {
    "words": "whatif",
@@ -1581,6 +1581,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgtFVaEO8tV/",
+  "length_s": 47.1,
+  "wpm": 164,
+  "lesson": "The world doesn't agree with you. You stopped seeing who doesn't. Before you trust your feed: who in it thinks you're wrong?",
+  "pointer": false,
+  "sources": [
+   "Psychology Today, 'Frequency Illusion' (basics page, reviewed by Kaja Perina; read 9 Dec 2026): 'a combination of selective attention and confirmation bias'; 'We direct selective attention to our novel discovery and scan the world for matches'. https://www.psychologytoday.com/gb/basics/frequency-illusion",
+   "Donders Institute (Radboud University) blog, 'Blue cars everywhere – The Baader-Meinhof Phenomenon', Helena Olraun, 1 Apr 2024: 'blue car syndrome' (buy a brightly coloured car, feel surrounded by cars in that colour); selective attention, 'our brain's spotlight'. https://blog.donders.ru.nl/blue-cars-everywhere-the-baader-meinhof-phenomenon/?lang=en",
+   "Macquarie University Lighthouse, Anina Rich, July 2020: 'Seeing the same car everywhere is one example of the Baader-Meinhof Phenomenon'; 'the frequency hasn't changed'. https://lighthouse.mq.edu.au/article/july-2020/What-is-the-Baader-Meinhof-Phenomenon",
+   "Simons & Chabris, 'Gorillas in our midst', Perception 28 (1999): Smithsonian (Simons: 'Fifty percent of them didn't see the woman in the gorilla suit', counting passes by players in white) https://www.smithsonianmag.com/science-nature/but-did-you-see-the-gorilla-the-problem-with-inattentional-blindness-17339778/ ; APA Monitor, Carpenter, Apr 2001 ('half of the observers failed to notice a person wearing a gorilla suit') https://www.apa.org/monitor/apr01/blindness ; Illinois News Bureau 2010 ('Nearly half') https://news.illinois.edu/new-book-everyday-intuitions-are-often-wrong/",
+   "Cookson, Engelberg & Mullins, 'Echo Chambers', Review of Financial Studies 36(2):450-500 (2023), abstract: 400,000 StockTwits users; 'Self-described bulls are five times more likely to follow a user with a bullish view of the same stock than are self-described bears'; bulls see 62 more bullish and 24 fewer bearish messages over 50 days. https://www.colorado.edu/business/faculty-research/2025/09/05/echo-chambers-review-financial-studies ; https://ideas.repec.org/a/oup/rfinst/v36y2023i2p450-500..html"
+  ]
  }
 ]
