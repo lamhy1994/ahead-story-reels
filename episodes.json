@@ -1488,5 +1488,27 @@
    "S&P Dow Jones Indices, 'U.S. Persistence Scorecard Year-End 2025' (data as of 31 Dec 2025; read 8 Dec 2026): of 505 U.S. equity funds in the top quartile in 2021, 0.00% stayed in the top quartile through 2025; 'consistent outperformance is typically fleeting' (not said in the video)",
    "Our own sums, odds.py: four things each right half the time all line up 1 time in 16; at 6 wins in 10, 20 trades a month, equal sizes, the best of 12 months makes 10.92 units on average against 4 for a normal month (2.73 times), at least double 96.8% of the time"
   ]
+ },
+ {
+  "n": 54,
+  "slug": "054-the-claw",
+  "title": "The Claw",
+  "event": "Evergreen (no news event): the arcade claw always seems to let go right before you win, because the owner sets how often it grips at full strength (say once in fifteen goes; Vox via Smithsonian and ABC7 2015, VICE 2021, ABC News 2012), and the near miss keeps you paying (people shown near wins played 33% more games: Côté et al., Journal of Gambling Studies 2003; near-misses felt worse than full misses yet raised the desire to play, when the player had control: Clark et al., Neuron 2009); and what that has to do with trading: on a trade nobody sets the grip, chance does, and even on a pure coin flip one losing trade in three gets halfway to the target first (odds.py), so 'almost' feels like being close and pulls you into the next trade.",
+  "story": "the arcade claw always lets go right before you win (the owner sets how often it grips at full strength; the near miss keeps you playing)",
+  "angle": "the trade that almost hit its target and slipped back: near misses come by chance (one losing trade in three gets halfway to the target first, odds.py) and feel like progress, so you go again (near-miss effect)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-08",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "question",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
