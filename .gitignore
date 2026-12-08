@@ -22,3 +22,9 @@ episodes/*/*
 !episodes/*/caption.txt
 !episodes/*/odds.py
 !episodes/*/stay.md
+# Specials (one-off videos outside the daily series): git keeps the sources only
+specials/*/audio/
+specials/*/render/
+specials/*/out/
+specials/*/frames*/
+specials/*/web/timing.js

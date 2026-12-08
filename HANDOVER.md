@@ -148,3 +148,9 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - 找素材的工具：CoinGecko 连接器的 get-top-gainers-losers（24h、7d）、get-coin-market-chart、get-crypto-news。30 Nov 试过，不用 Pro key 也能用。当天榜上的例子：EVAA Protocol 24 小时 +563%、Montra 3 天内约 +350%（只有聚合站消息，不合格）、WLFI 7 天 −69%（和政治人物有关，跳过）。
 - 自动任务的指令 30 Nov 13:30 整份更新（加了这个渠道，其余一字没改）。**指令全文现在存在 repo 的 `TASK_PROMPT.md`**：任务列表读不到指令，以后改任务要连这个文件一起改。
 
+
+## 14. 8 Dec：特别篇 001（Claude × Trading，还没发）
+- Keith 发来两支别人的 Reel（"Claude just killed…"，结尾 follow + comment 关键词）和其中一位的教学页截图，要一支同公式的、把卖课换成交易所联盟的影片。
+- 做好的在 `specials/001-claude-trader/`（v2，51.5 秒，关键词 TRADER，全片不说不显示交易所名字）。公式对照表、做法、检查在它的 README；事实出处在 sources.md；caption 和回复文字在 caption.txt。
+- 教学页已上线：aheadlearn.app/claude（repo aheadlearn-site；/ig/ 的第 4 张卡也通到那里）。
+- **没发布。** 这支有 follow + comment 的号召，和「1,000 粉之前不提 follow、私信、链接」的规则相反，要 Keith 说发才发；留言怎么回（公开回复，或接留言转私信的工具）也等他决定。每日任务不碰 `specials/`。
