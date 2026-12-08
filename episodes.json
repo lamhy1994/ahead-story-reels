@@ -1560,5 +1560,27 @@
    "Frino, Grant & Johnstone, Pacific-Basin Finance Journal 16(1-2):8-25 (2008), abstract: the house money effect, 'the psychological tendency of investors to become increasingly risk-seeking immediately following monetary gains', with evidence among professional futures traders ('locals') on the Sydney Futures Exchange",
    "Our own sums (odds.py): 11.16/2.43 = 4.59 ('over four times as much'); $10 won or lost a trade, 6 wins in 10, no fees: ten trades leave $20 on average (simulated $19.96)"
   ]
+ },
+ {
+  "n": 56,
+  "slug": "056-suddenly-everywhere",
+  "title": "Suddenly Everywhere",
+  "event": "Buy a yellow car and suddenly yellow cars are everywhere: the frequency illusion (selective attention plus confirmation bias); after you open a trade, the people you follow and the posts you see start to agree with you (selective exposure: on StockTwits, self-described bulls were five times more likely than bears to follow a bullish user of the same stock, Cookson, Engelberg & Mullins, RFS 2023).",
+  "story": "you buy a yellow car, and suddenly yellow cars are everywhere (the frequency illusion: they were always there; your attention now lets them through)",
+  "angle": "after you open a trade, your feed fills with people who agree, because you follow them: a feed full of yes feels like proof, but you built it (selective exposure, echo chambers)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-09",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "whatif",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
