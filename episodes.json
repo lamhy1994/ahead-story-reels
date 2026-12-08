@@ -1536,7 +1536,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-08",
-  "posted": null,
+  "posted": "2026-12-08",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1545,6 +1545,20 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgsPIcoz1sn/",
+  "length_s": 47.0,
+  "wpm": 160,
+  "lesson": "It was never the market's money. It was always yours. After a win, ask: would I risk this much of my pay?",
+  "pointer": false,
+  "sources": [
+   "Arkes, Joyner, Pezzo, Nash, Siegel-Jacobs & Stone, 'The Psychology of Windfall Gains', OBHDP 59(3):331-347 (1994), abstract (Deep Blue, USF; read 8 Dec 2026): 'windfall gains are spent more readily than other types of assets'; unforewarned students bet more in a gambling game and spent more at a basketball game",
+   "NSF release 'Tax Rebates Versus Tax Bonuses', 28 Feb 2008 (EurekAlert, phys.org): the same $25, $2.43 spent as a rebate and $11.16 as a bonus in Epley's lab experiment; Epley: 'People are much more liberal about spending a bonus or a windfall than they are spending money thought of as part of their income.'",
+   "Yale SOM Center for Customer Insights, 'To Spend or to Save?' (Ryan Whalen, 13 Apr 2020): the same $11.16 and $2.43, citing Epley, Mak & Idson (2006), Journal of Behavioral Decision Making",
+   "Chambers, Bland & Spencer, Financial Services Review 26 (2017) 291-313: Epley et al. (2006) found more spending from money labelled a bonus than from a rebate of the same amount and timing",
+   "Thaler & Johnson, Management Science 36(6):643-660 (1990), abstract (RePEc): a 'house money effect' (increased risk seeking in the presence of a prior gain), from real-money experiments",
+   "Frino, Grant & Johnstone, Pacific-Basin Finance Journal 16(1-2):8-25 (2008), abstract: the house money effect, 'the psychological tendency of investors to become increasingly risk-seeking immediately following monetary gains', with evidence among professional futures traders ('locals') on the Sydney Futures Exchange",
+   "Our own sums (odds.py): 11.16/2.43 = 4.59 ('over four times as much'); $10 won or lost a trade, 6 wins in 10, no fees: ten trades leave $20 on average (simulated $19.96)"
+  ]
  }
 ]
