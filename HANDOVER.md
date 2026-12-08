@@ -160,4 +160,4 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - v4 已发：https://www.instagram.com/reel/Dgr3pqfSKve/ （开了 AI 标签）。
 - 新的每日任务：早上 9:37（马来西亚时间）做 1 支并自动发。格式、规则、做法全在 `formats/wave/WAVE.md`；指令在 `WAVE_TASK_PROMPT.md`；题目排队在 `wave/topics.md`；记录在 `wave/wave.json`。
 - 不变的底线：片里不保证赚钱、不出现盈利数字、不提交易所名字；安全内容在 aheadlearn.app/claude 靠后的一节。
-- 留言含关键词（TRADER）的，任务自动公开回一句教学页地址，每条只回一次（`wave/replies.json`）；其他留言照旧不回，报告里列给 Keith。
+- 留言一律不自动回（Keith 的老规则，他还没说可以）。含关键词（TRADER）的留言，任务在报告里附上一句可直接贴的回复，由 Keith 自己回；报告过的留言记在 `wave/replies.json`。
