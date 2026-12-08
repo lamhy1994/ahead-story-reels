@@ -1008,3 +1008,55 @@ export function barrier(L = 2.2, b = new GB(), x = 0, z = 0) {
   for (let k = 1; k < 10; k++) b.box(0.03, 0.84, 0.03, c, x - L / 2 + k * L / 10, 0.65, z);
   return b;
 }
+
+// ───────── episode 54 (The Claw): an arcade claw machine, a plush toy, a Ferris wheel
+// clawCabinet: the cabinet only (the claw, the toys and the glass are separate so they can move); facing +x like every model
+// (rotate by -PI/2 to face +z). Sizes in metres (CLAW): W wide, D deep, base to B, glass box B-G, lit marquee G-H (a big plush machine).
+// The prize chute is the clear box in the front corner on the +z (local) side; o.chute = -1 puts it on the other side.
+export const CLAW = { W: 1.4, D: 1.2, B: 1.0, G: 2.2, H: 2.58 };
+export function clawCabinet(col = 0xE8508A, o = {}) {
+  const { W, D, B, G, H } = CLAW, b = new GB(), dk = o.dark ?? 0x2A2440, cs = o.chute ?? 1, k = new THREE.Color(col).multiplyScalar(0.72).getHex();
+  // built with the front toward +z, turned to face +x at the end
+  b.box(W, B, D, col, 0, B / 2, 0); b.box(W + 0.04, 0.08, D + 0.04, k, 0, 0.04, 0);                                  // base and plinth
+  b.box(W - 0.2, 0.06, 0.02, 0xFFFFFF, 0, 0.62, D / 2 + 0.005); b.box(W - 0.2, 0.06, 0.02, 0xFFFFFF, 0, 0.5, D / 2 + 0.005);   // white stripes
+  b.box(0.34, 0.3, 0.02, dk, cs * (W / 2 - 0.27), 0.3, D / 2 + 0.01);                                                    // prize flap under the chute
+  b.box(0.12, 0.2, 0.03, 0x3A3A44, -cs * 0.3, 0.74, D / 2 + 0.015); b.box(0.06, 0.12, 0.035, 0xF7D24A, -cs * 0.3, 0.75, D / 2 + 0.02);   // coin slot
+  b.box(W, 0.1, 0.34, k, 0, B + 0.03, D / 2 + 0.12, -0.18, 0, 0);                                                        // control deck
+  b.cyl(0.025, 0.025, 0.16, 6, 0x2A2A30, -0.18, B + 0.16, D / 2 + 0.13); b.ball(0.055, 1, 0xE0342C, -0.18, B + 0.25, D / 2 + 0.13);   // joystick
+  b.cyl(0.06, 0.06, 0.05, 10, 0x3BE08E, 0.2, B + 0.1, D / 2 + 0.1, -0.18, 0, 0);                                         // drop button
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) b.box(0.06, G - B, 0.06, k, sx * (W / 2 - 0.03), (B + G) / 2, sz * (D / 2 - 0.03));   // glass posts
+  b.box(W - 0.06, 0.02, D - 0.06, 0xF2EEF6, 0, B + 0.01, 0);                                                              // floor of the glass box
+  b.box(W, H - G, D, col, 0, (G + H) / 2, 0); b.box(W - 0.14, H - G - 0.12, 0.02, 0xFFF4C8, 0, (G + H) / 2, D / 2 + 0.01);   // marquee
+  for (const sx of [-1, 1]) b.box(0.04, 0.04, D - 0.1, 0x9AA2AE, sx * (W / 2 - 0.08), G - 0.04, 0);                        // gantry rails (the cross bar and the claw are the scene's)
+  // the chute: a clear-walled box in the front corner, its hole dark
+  const cx = cs * (W / 2 - 0.25), cz = D / 2 - 0.25;
+  b.box(0.36, 0.01, 0.36, 0x14121C, cx, B + 0.02, cz);
+  for (const [dx, dz, w, d] of [[-0.18, 0, 0.02, 0.38], [0.18, 0, 0.02, 0.38], [0, -0.18, 0.38, 0.02]]) b.box(w, 0.32, d, 0xCDEBFF, cx + dx, B + 0.17, cz + dz);
+  const g = b.geo(); g.rotateY(Math.PI / 2); const m = new THREE.Mesh(g, MAT); m.castShadow = true; m.receiveShadow = true; return m;
+}
+// a plush toy: a round body with ears and a muzzle, about 2r tall; origin at its centre, face toward +z (turn it as you like)
+export function plushGeo(r = 0.16, col = 0x2FC4C0, o = {}) {
+  const b = new GB(), lt = new THREE.Color(col).lerp(new THREE.Color(0xFFFFFF), 0.45).getHex();
+  b.ball(r, 1, col, 0, 0, 0, 1, 0.96, 0.92);
+  for (const s of [-1, 1]) { b.ball(r * 0.34, 1, col, s * r * 0.62, r * 0.72, 0); b.ball(r * 0.18, 0, lt, s * r * 0.62, r * 0.74, r * 0.16); }
+  b.ball(r * 0.38, 1, lt, 0, -r * 0.18, r * 0.78, 1, 0.8, 0.6); b.ball(r * 0.1, 0, 0x2A1E1E, 0, -r * 0.08, r * 1.0);
+  for (const s of [-1, 1]) b.ball(r * 0.08, 0, 0x1C1418, s * r * 0.32, r * 0.18, r * 0.84);
+  if (o.bow) b.ball(r * 0.16, 0, o.bow, r * 0.5, r * 0.9, r * 0.2, 1.4, 0.8, 0.6);
+  return b.geo();
+}
+// Ferris wheel: returns { g, wheel, cars } — g at ground centre (the wheel turns in the local x-y plane, facing +z); wheel.rotation.z turns it,
+// cars[k] must be kept upright: cars[k].rotation.z = -wheel.rotation.z
+export function ferrisWheel(R = 14, o = {}) {
+  const g = new THREE.Group(), H = R + 3, st = new GB(), rim = new GB(), col = o.col ?? 0xF2EEE2, cc = o.cars ?? [0xE0342C, 0xF7D24A, 0x3FA7E0, 0x4CC38A, 0xE8508A, 0x8A5CD6];
+  for (const s of [-1, 1]) for (const f of [-1, 1]) st.cyl(0.35, 0.5, Math.hypot(H, R * 0.55), 6, 0xB8BEC8, f * R * 0.27, H / 2, s * 1.4, 0, 0, f * Math.atan2(R * 0.55, H));
+  st.box(1.0, 1.0, 3.2, 0x8A8F96, 0, H, 0); st.box(R * 1.3, 0.6, 4.2, 0x8A8F96, 0, 0.3, 0);
+  g.add(st.mesh());
+  const n = 16;
+  for (const s of [-1, 1]) { rim.add(new THREE.TorusGeometry(R, 0.22, 6, 48), col, M(0, 0, s * 0.9)); rim.add(new THREE.TorusGeometry(R * 0.35, 0.15, 6, 24), col, M(0, 0, s * 0.9)); }
+  for (let k = 0; k < n; k++) { const a = k / n * Math.PI * 2; for (const s of [-1, 1]) rim.box(R, 0.12, 0.12, col, Math.cos(a) * R / 2, Math.sin(a) * R / 2, s * 0.9, 0, 0, a); rim.box(0.12, 0.12, 2.0, col, Math.cos(a) * R, Math.sin(a) * R, 0); }
+  const wheel = rim.mesh(); wheel.position.y = H; g.add(wheel);
+  const cars = [];
+  for (let k = 0; k < n; k += 2) { const a = k / n * Math.PI * 2, cb = new GB(); cb.box(1.8, 1.3, 1.6, cc[(k / 2) % cc.length], 0, -1.1, 0); cb.box(2.0, 0.2, 1.8, 0xF2EEE2, 0, -0.38, 0); cb.box(0.1, 0.5, 0.1, 0x8A8F96, 0, -0.2, 0);
+    const c = cb.mesh(); c.position.set(Math.cos(a) * R, Math.sin(a) * R, 0); wheel.add(c); cars.push(c); }
+  return { g, wheel, cars };
+}

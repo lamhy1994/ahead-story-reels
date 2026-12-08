@@ -1500,7 +1500,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-08",
-  "posted": null,
+  "posted": "2026-12-08",
   "format": "turn",
   "open": {
    "words": "question",
@@ -1509,6 +1509,20 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgrXnXlOZjs/",
+  "length_s": 46.2,
+  "wpm": 162,
+  "lesson": "You weren't close. Almost is what losing looks like. Judge a trade by where it closed, not how close it came.",
+  "pointer": false,
+  "sources": [
+   "Smithsonian Magazine, Smart News, 'Here's How Claw Machines Are Rigged to Make Sure You Lose' (2015, after Phil Edwards's Vox video; read 8 Dec 2026): 'the machines can be programmed to only grab at full strength occasionally'; 'some machines can actually compute how often they need to grab at full strength in order to make a desired profit'",
+   "ABC7 New York (from KTRK), 'Investigation finds claw machines are rigged to steal your money', 1 Sep 2015, summing up Vox: 'adjustable settings that can determine the strength of the claw's grip'; the BMI Gaming manual: 'The machine will automatically calculate when to send full strength to the claw'",
+   "VICE, Koh Ewe, 'Arcade Experts Tell Us Why We Never Win Toys in Claw Machines', 21 Apr 2021: an expert's example, a $10 prize at $1 a try, owners 'can program the machine to pay out once every 15th try'; strength can differ going up, down and back over the chute",
+   "ABC News, 'Arcade Claw Games Rigged?', 19 Oct 2012: the Captain Claw manual's default gives a strong claw 'to only one in every 18 people who play' (not said in the video)",
+   "Côté, Caron, Aubert, Desrochers & Ladouceur, 'Near wins prolong gambling on a video lottery terminal', Journal of Gambling Studies 19:433-438 (2003), abstract: 27% near wins in a series of losses; 'players in the near win condition played 33% more games than did the control group'",
+   "Clark, Lawrence, Astley-Jones & Gray, 'Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry', Neuron 61:481-490 (2009), PMC2658737: 'Compared to \"full-misses,\" near-misses were experienced as less pleasant, but increased desire to play.'; only with personal control",
+   "Our own sums, odds.py: a fair coin-flip price, target and stop the same distance away, no fees: 1 losing trade in 3 gets halfway to the target first (exact, gambler's ruin; simulated 0.334 over 200,000 trades)"
+  ]
  }
 ]
