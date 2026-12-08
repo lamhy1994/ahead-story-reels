@@ -1524,5 +1524,27 @@
    "Clark, Lawrence, Astley-Jones & Gray, 'Gambling near-misses enhance motivation to gamble and recruit win-related brain circuitry', Neuron 61:481-490 (2009), PMC2658737: 'Compared to \"full-misses,\" near-misses were experienced as less pleasant, but increased desire to play.'; only with personal control",
    "Our own sums, odds.py: a fair coin-flip price, target and stop the same distance away, no fees: 1 losing trade in 3 gets halfway to the target first (exact, gambler's ruin; simulated 0.334 over 200,000 trades)"
   ]
+ },
+ {
+  "n": 55,
+  "slug": "055-found-money",
+  "title": "Found Money",
+  "event": "Evergreen (no news event): twenty dollars found in a coat is gone by lunch, because the head sorts money by where it came from and spends a windfall more freely (Arkes et al., OBHDP 1994; Epley's lab study: $25 called a bonus, $11.16 spent; called a rebate, $2.43: NSF release 2008, Yale SOM 2020); and what that has to do with trading: profit feels like the market's money (the house money effect, Thaler & Johnson 1990; seen in professional futures traders, Frino, Grant & Johnstone 2008), so the next trade gets bigger, but at six wins in ten with ten-dollar trades, twenty dollars of profit takes ten trades on average (odds.py).",
+  "story": "you find twenty dollars in a coat, and it's gone by lunch (a windfall goes into a different mental account and gets spent more freely)",
+  "angle": "trading bigger right after a win, because profit feels like the market's money (house money effect); at six wins in ten with ten-dollar trades, twenty dollars of profit takes ten trades on average (odds.py): it was earned, not found",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-08",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "banner",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
