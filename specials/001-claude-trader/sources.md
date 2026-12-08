@@ -22,3 +22,12 @@ Learn, 30 in SKILL.md); whether the AI Subaccount is offered everywhere; that we
 
 The reference Reels were watched with vidIQ (20 credits, 8 Dec 2026). Their subject: github.com/Jakeschincariol/day-trader-skill
 (11 skills, US stocks, paper trading through Alpaca).
+
+## Added for version 3
+| what the video says or shows | source |
+|---|---|
+| "Forty buttons": the order form in the hook | Our own drawing with exactly 40 buttons, all generic trading terms. It is no real app and claims nothing about one |
+| "Scared of a crash while you sleep? Tell it where to get you out." (a stop that takes you out at -5%, EXAMPLE) | README, Derivatives row: TP/SL, trailing stop, conditional orders. A stop is an order on the exchange, so it does not need the assistant awake |
+| "Too lazy to check the price? Just ask." | README, Market row; SKILL.md: public market data needs no key |
+| "Want a grid bot? One sentence. No code." | README, Trading Bot row; "No packages, no CLI tools, no config files" (README) |
+| "It won't predict the market. It just does the boring part." | SKILL.md is a set of API instructions: nothing in it forecasts prices |

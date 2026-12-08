@@ -1,8 +1,8 @@
-Follow, then comment TRADER and I'll send you the full setup.
+Follow, then comment TRADER and I'll send you the whole setup.
 
-A major crypto exchange published its own open-source skill for AI assistants: 15 modules, from live prices to an order with a stop and a target. The AI works in its own sub-account, capped at 5,000 USD by default, and a real order waits until you type CONFIRM.
+Forty buttons, or one text. A major crypto exchange built its own open-source skill for AI assistants: ask for a price, set where to get out before you sleep, start a grid bot, all in plain words. The AI sits in its own account, capped at 5,000 USD by default, and a real order waits until you type CONFIRM.
 
-It follows your orders. It can't see the future. Not investment advice: with leverage you can lose your whole margin.
+It won't predict the market. It does the boring part. Not investment advice: with leverage you can lose your whole margin.
 
 #claude #aitrading #crypto #tradingbot
 

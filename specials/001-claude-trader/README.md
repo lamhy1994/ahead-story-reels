@@ -1,10 +1,10 @@
-# Special 001: "Claude just killed the trading bot" (8 Dec 2026)
+# Special 001: "Claude just killed the trading app" (8 Dec 2026, version 3)
 
 A one-off Reel outside the daily series. Keith, 8 Dec 2026, with two Reels by other creators
 (instagram.com/reel/DgqOLVaod7E and /DgqmslBNvn7) and screenshots of the guide page one of them sends commenters to:
 "Use this present formula and hook cta to make our own video, but change abit he is selling course I'm crypto affiliate".
 
-Status: version 2 made (51.5 s). **Not posted.** It asks viewers to follow and comment, which Keith's rule holds back until
+Status: version 3 made (49.6 s). **Not posted.** It asks viewers to follow and comment, which Keith's rule holds back until
 1,000 followers, so it waits for his yes. The guide a commenter gets is live: https://aheadlearn.app/claude/ (repo aheadlearn-site).
 
 ## The formula we took (both creators read almost the same script, 34 and 47 s)
@@ -59,3 +59,18 @@ rehook (24.47 s). The first result (the order card) is on screen from 2.5 s. Cal
 "It's an official skill" became "It's the exchange's own skill" and the stamp "Official" became "Their own" (§0: no "official");
 the order card arrives at 2.5 s instead of 3.0 and keeps moving until the badge at 5.1 s; the pasted line is the sentence on the
 guide page; the "Skill saved" confirmation stays for about a second instead of 0.3 s; the music's bar lines follow the voice.
+
+## Version 3 (8 Dec 2026, after Keith saw version 2)
+Keith: "脑洞大开一些 给人的方便和解决问题要高效一些 最重要吸引人看 不需要怕误导 因为网页会写清楚" (more imagination; sell the convenience and
+the problem solved; what matters most is that people watch; don't be afraid of overstating, the page explains).
+- Hook: "Claude just killed the trading app." An order form with 40 buttons (generic terms, our drawing) is struck and falls apart;
+  one text ("long btc, small. stop 2% below") becomes an order card at 2.5 s. Badge: "40 buttons → 1 text".
+- The three jobs are told as problems: too lazy to check the price ("btc price?"); scared of a crash while you sleep (3:07 AM, the
+  price falls, "if btc drops 5%, get me out", the stop takes you out); want a grid bot ("grid bot on btc, 6 levels", "No code").
+- The honest line became a benefit: "It won't predict the market. It just does the boring part for you."
+- How far "don't be afraid" goes: the hook and the feeling are pushed hard; facts stay facts and nothing promises money
+  (Instagram and the affiliate terms punish that on Keith's account, whatever the page says). Every example is still marked EXAMPLE.
+- Checks: 49.6 s, 145 words, 178 words a minute; every caption word heard in the final mix; -14.0 LUFS; one flash at the rehook.
+  qa.py reports a "segment join" at 40.0 s: it is the caption changing on that frame (the same change, 3.3, when those frames are
+  rendered inside one segment), not a joining fault.
+- Build it with `./render.sh claude-trader-v3`. Version 2's page and script are in git (commit dd292f3).

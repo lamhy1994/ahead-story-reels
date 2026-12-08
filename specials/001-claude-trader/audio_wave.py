@@ -87,14 +87,14 @@ def s_keys(dur):
 BPM = 100.0; BEAT = 60 / BPM; BAR = 4 * BEAT
 PROG = ["Am", "Am", "F", "F", "C", "C", "G", "G"]
 CH = {"Am": ["A", "C", "E"], "F": ["F", "A", "C"], "C": ["C", "E", "G"], "G": ["G", "B", "D"]}; ROOT = {"Am": "A1", "F": "F1", "C": "C2", "G": "G1"}
-OFF = (S(9) - 0.05) % BAR                        # the first bar line at or after 0; the bar before it starts before the video
-_b1 = S(9) - 0.05 + BAR                          # the bar line after the rehook's bar
-t_break = (S(9) - 0.05, _b1 - 0.004 if abs(_b1 - S(10)) < 0.5 else S(10) - 0.12)   # the rehook: the drums stop for a bar and come back on a downbeat
-t_thin = (S(13) - 0.05, S(14) - 0.1)             # the honest line: no drums
-t_out = E(15) + 0.35                             # after the last word the beat stops and one chord rings
+P = TI["parts"]; t_re, t_su, t_ho, t_se, t_end = P["rehook"]["s"], P["surprise"]["s"], P["honest"]["s"], P["setup"]["s"], P["cta"]["e"]
+OFF = (t_su - 0.1) % BAR                         # a bar line falls where the surprise starts: the drums stop on the rehook and come back there, on a downbeat
+t_break = (t_re - 0.05, t_su - 0.104)            # the rehook: no drums
+t_thin = (t_ho - 0.05, t_se - 0.1)               # the honest line: no drums
+t_out = t_end + 0.35                             # after the last word the beat stops and one chord rings
 def drums_on(t): return not (t_break[0] <= t < t_break[1]) and not (t_thin[0] <= t < t_thin[1]) and t < t_out
 nbars = int(np.ceil(DUR / BAR)) + 1
-print(f"bar grid offset {OFF:.2f} s: bar lines at {OFF + round((S(9) - 0.05 - OFF) / BAR) * BAR:.2f} s (rehook at {S(9):.2f}) and {OFF + (round((S(9) - 0.05 - OFF) / BAR) + 1) * BAR:.2f} s (surprise at {S(10):.2f})")
+print(f"bar grid offset {OFF:.2f} s; rehook {t_re:.2f}, surprise {t_su:.2f}")
 for b in range(nbars):
     t0 = OFF + (b - 1) * BAR; c = PROG[b % len(PROG)]; tones = CH[c]
     if 0 <= t0 < t_out:
