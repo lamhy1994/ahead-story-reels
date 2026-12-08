@@ -4,7 +4,7 @@ A one-off Reel outside the daily series. Keith, 8 Dec 2026, with two Reels by ot
 (instagram.com/reel/DgqOLVaod7E and /DgqmslBNvn7) and screenshots of the guide page one of them sends commenters to:
 "Use this present formula and hook cta to make our own video, but change abit he is selling course I'm crypto affiliate".
 
-Status: version 3 made (49.6 s). **Not posted.** It asks viewers to follow and comment, which Keith's rule holds back until
+Status: version 4 made (47.7 s). **Not posted.** It asks viewers to follow and comment, which Keith's rule holds back until
 1,000 followers, so it waits for his yes. The guide a commenter gets is live: https://aheadlearn.app/claude/ (repo aheadlearn-site).
 
 ## The formula we took (both creators read almost the same script, 34 and 47 s)
@@ -74,3 +74,17 @@ the problem solved; what matters most is that people watch; don't be afraid of o
   qa.py reports a "segment join" at 40.0 s: it is the caption changing on that frame (the same change, 3.3, when those frames are
   rendered inside one segment), not a joining fault.
 - Build it with `./render.sh claude-trader-v3`. Version 2's page and script are in git (commit dd292f3).
+
+## Version 4 (8 Dec 2026, evening, after Keith saw version 3)
+Keith: no "lock your AI", no cap, no "type CONFIRM": "为什么要说那种安全隐患 ... 人家要的是暴利致富感觉 不是安全感 安全感的东西都放到website
+最下面的tnc 或guide info" (safety talk makes a boring video; people want the feeling of easy riches; safety belongs at the bottom of the site).
+- The video now has no safety or honesty beat. After the hook it is a run of wishes, each done with one text: scan the whole market,
+  a bot on every dip and pump around the clock, copy one of the top pros, gold, oil and stocks in the same chat, idle coins put to work.
+  The "craziest part" is that it never sleeps (3:07 AM, you snore, the bot's trades keep landing), then "No charts. No code. No finance
+  degree." and "This used to take a developer. Now it takes one sentence."
+- What it still does not do: promise money. No profit figure, no "you will earn", no P&L on screen; the trade counter and every card are
+  marked EXAMPLE. Each wish is something the skill's modules cover (sources.md). Keith was told this line in the same reply.
+- The site's guide was reordered the same evening: steps first, every limit and risk in one section near the end.
+- Checks: 47.7 s, 135 words, 173 words a minute; qa.py PASS, -14.0 LUFS. The listening check hears "pasted into" for "paste it into"
+  in the final mix (it hears "paste it into" in the voice alone): the same sound, not a missing word.
+- Build: `./render.sh claude-trader-v4`. Version 3 is commit 814cc7a, version 2 is dd292f3.

@@ -1,8 +1,8 @@
 Follow, then comment TRADER and I'll send you the whole setup.
 
-Forty buttons, or one text. A major crypto exchange built its own open-source skill for AI assistants: ask for a price, set where to get out before you sleep, start a grid bot, all in plain words. The AI sits in its own account, capped at 5,000 USD by default, and a real order waits until you type CONFIRM.
+Forty buttons, or one text. A major crypto exchange built its own open-source skill for AI assistants: scan the market, start a grid bot that runs around the clock, copy a top trader, trade gold, oil and stocks, put idle coins to work. No charts, no code.
 
-It won't predict the market. It does the boring part. Not investment advice: with leverage you can lose your whole margin.
+Not investment advice. Trading can lose money, and leverage can lose it fast.
 
 #claude #aitrading #crypto #tradingbot
 

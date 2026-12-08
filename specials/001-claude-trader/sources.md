@@ -31,3 +31,15 @@ The reference Reels were watched with vidIQ (20 credits, 8 Dec 2026). Their subj
 | "Too lazy to check the price? Just ask." | README, Market row; SKILL.md: public market data needs no key |
 | "Want a grid bot? One sentence. No code." | README, Trading Bot row; "No packages, no CLI tools, no config files" (README) |
 | "It won't predict the market. It just does the boring part." | SKILL.md is a set of API instructions: nothing in it forecasts prices |
+
+## Added for version 4
+| what the video says or shows | source |
+|---|---|
+| "it scans the whole market for you" (top movers, EXAMPLE figures) | README, Market row: prices and tickers; public market data needs no key (SKILL.md) |
+| "a bot trades every dip and every pump, around the clock" | README, Trading Bot row: spot and futures grid bots, DCA. A grid bot's orders sit on the exchange, so it runs with the chat closed. It says what the bot does, not what it earns |
+| "you're copying one of the top pros" | README, Copy Trading row: follow top traders, classic and TradFi copy trading |
+| "Gold. Oil. Even stocks. Same chat." | SKILL.md index, tradfi: xStocks (tokenized stocks), XAUUSDT, XAGUSDT, CLUSDT |
+| "Idle coins? Tell it to put them to work." | README, Earn row: flexible savings, on-chain staking, dual assets. No rate is shown |
+| "It never sleeps ... your bots are still trading while you snore." (trade counter, EXAMPLE) | as the grid bot above |
+| "No charts. No code." "This used to take a developer." | README: no packages, CLI tools or config files; before, the same calls meant writing code against the API |
+| Not in the video any more | the AI Subaccount's cap, CONFIRM and the honest line: they are on the guide page, in "Limits, safety and fine print" |
