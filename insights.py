@@ -43,6 +43,10 @@ if len(sys.argv) > 2 and sys.argv[1] == "followers":
 
 from hooklab import r10
 EP = {e["permalink"].rstrip("/").split("/")[-1]: e for e in json.load(open("episodes.json")) if e.get("permalink")}
+try:                                     # the wave videos (WAVE.md) are logged in wave/wave.json, not in episodes.json: they get their own format row
+    for _w in json.load(open("wave/wave.json")):
+        if _w.get("permalink"): EP[_w["permalink"].rstrip("/").split("/")[-1]] = {"n": 900 + _w["n"], "title": f"W{_w['n']} {_w['title']}", "format": "wave", "length_s": _w.get("length_s")}
+except FileNotFoundError: pass
 rows = list(read().values()); num = lambda r, k: float(r[k]) if ok(r.get(k)) else 0.0
 out = ["# Numbers by episode (Instagram owner insights, free)", "",
        "Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). turn = from 28 Nov 2026 (an everyday oddity, then trading); turn+news = a turn episode whose trading half is a dated crypto move (from 30 Nov 2026). Averages count Reels at least 24 h old. \"At 10 s\" is an estimate (hooklab.py).", "",

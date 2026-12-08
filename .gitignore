@@ -28,3 +28,14 @@ specials/*/render/
 specials/*/out/
 specials/*/frames*/
 specials/*/web/timing.js
+# Wave videos (WAVE.md) and the kit: sources only
+wave/*/audio/
+wave/*/render/
+wave/*/out/
+wave/*/frames*/
+wave/*/web/timing.js
+formats/wave/audio/
+formats/wave/render/
+formats/wave/out/
+formats/wave/frames*/
+formats/wave/web/timing.js

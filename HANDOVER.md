@@ -154,3 +154,10 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - 做好的在 `specials/001-claude-trader/`（v2，51.5 秒，关键词 TRADER，全片不说不显示交易所名字）。公式对照表、做法、检查在它的 README；事实出处在 sources.md；caption 和回复文字在 caption.txt。
 - 教学页已上线：aheadlearn.app/claude（repo aheadlearn-site；/ig/ 的第 4 张卡也通到那里）。
 - **没发布。** 这支有 follow + comment 的号召，和「1,000 粉之前不提 follow、私信、链接」的规则相反，要 Keith 说发才发；留言怎么回（公开回复，或接留言转私信的工具）也等他决定。每日任务不碰 `specials/`。
+
+## 15. 8 Dec 晚：wave 格式变成每天 1 支
+- Keith 看了 v3 说不要安全提醒（「人家要的是暴利致富感觉 不是安全感」），v4 改成「一句话它就帮你做完」五件事，他回「完美 就是要这样的…每天1条这样的影片 加上之前3个固定的不变」。
+- v4 已发：https://www.instagram.com/reel/Dgr3pqfSKve/ （开了 AI 标签）。
+- 新的每日任务：早上 9:37（马来西亚时间）做 1 支并自动发。格式、规则、做法全在 `formats/wave/WAVE.md`；指令在 `WAVE_TASK_PROMPT.md`；题目排队在 `wave/topics.md`；记录在 `wave/wave.json`。
+- 不变的底线：片里不保证赚钱、不出现盈利数字、不提交易所名字；安全内容在 aheadlearn.app/claude 靠后的一节。
+- 留言含关键词（TRADER）的，任务自动公开回一句教学页地址，每条只回一次（`wave/replies.json`）；其他留言照旧不回，报告里列给 Keith。
