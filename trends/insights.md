@@ -43,35 +43,36 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 38 | It Just Rained | turn | 47.6 | 126 | 10.2 | 21.5 | 37.7 | 31% | 0 | 0 | 0 | 159 |
 | 39 | The Family-Size Bag | turn | 47.4 | 134 | 12.6 | 26.6 | 45.2 | 35% | 0 | 0 | 0 | 151 |
 | 40 | The Twin Chart | turn | 48.0 | 131 | 12.7 | 26.5 | 33.3 | 38% | 2 | 0 | 0 | 143 |
-| 41 | The Eighth Fold | turn | 46.0 | 221 | 17.5 | 38.0 | 30.0 | 49% | 3 | 0 | 1 | 151 |
-| 42 | Everyone's Shortcut | turn | 47.7 | 139 | 12.5 | 26.2 | 31.7 | 37% | 0 | 0 | 1 | 143 |
-| 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 135 |
-| 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 127 |
-| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 103 |
-| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 95 |
-| 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 87 |
-| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 79 |
-| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 71 |
-| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 63 |
-| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 55 |
-| 52 | Too Small to Count | turn | 47.4 | 437 | 19.4 | 40.9 | 26.5 | 53% | 1 | 0 | 0 | 47 |
-| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 39 |
-| 54 | The Claw | turn | 46.2 | 140 | 11.2 | 24.3 | 37.0 | 34% | 0 | 0 | 0 | 31 |
-| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 23 (too new) |
-| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 15 (too new) |
-| 57 | The First Bus | turn | 47.3 | 195 | 16.5 | 34.9 | 32.2 | 46% | 0 | 0 | 0 | 7 (too new) |
-| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 27 |
-| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 30 | 4.8 | 9.7 | 81.5 | 11% | 0 | 0 | 0 | 12 (too new) |
+| 41 | The Eighth Fold | turn | 46.0 | 221 | 17.5 | 38.0 | 30.0 | 49% | 3 | 0 | 1 | 159 |
+| 42 | Everyone's Shortcut | turn | 47.7 | 139 | 12.5 | 26.2 | 31.7 | 37% | 0 | 0 | 1 | 151 |
+| 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 143 |
+| 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 135 |
+| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 111 |
+| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 103 |
+| 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 95 |
+| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 87 |
+| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 79 |
+| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 71 |
+| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 63 |
+| 52 | Too Small to Count | turn | 47.4 | 439 | 19.4 | 40.9 | 26.6 | 53% | 1 | 0 | 0 | 55 |
+| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 47 |
+| 54 | The Claw | turn | 46.2 | 140 | 11.2 | 24.3 | 37.0 | 34% | 0 | 0 | 0 | 39 |
+| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 31 |
+| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 23 (too new) |
+| 57 | The First Bus | turn | 47.3 | 201 | 16.1 | 34.0 | 32.8 | 45% | 0 | 0 | 0 | 15 (too new) |
+| 58 | The Neighbour's Cheer | turn | 46.8 | 138 | 13.5 | 28.8 | 34.4 | 39% | 1 | 0 | 0 | 7 (too new) |
+| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 35 |
+| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 37 | 4.1 | 8.3 | 84.8 | 9% | 0 | 0 | 0 | 20 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 27 | 14.9 | 31.4 | 32.8 | 41% | 182 | 121 | 3 | 14 |
+| turn | 28 | 14.8 | 31.4 | 32.7 | 42% | 182 | 121 | 3 | 14 |
 | turn+news | 1 | 20.1 | 40.9 | 25.7 | 53% | 1220 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 1 | 5.3 | 11.2 | 64.4 | 14% | 112 | 2 | 0 | 0 |
 
-As of 09 Dec 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 10 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -79,14 +80,14 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 30) | 67% | 41% | 28% | 20% | 13% | 16 s | 5.3% |
+| turn (average of 31) | 67% | 41% | 28% | 20% | 13% | 16 s | 5.3% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
-| ep 53 The Second Visit (turn, 47 s) | 63% | 38% | 24% | 17% | 10% | 14 s | 5.5% |
 | ep 54 The Claw (turn, 46 s) | 63% | 34% | 20% | 13% | 7% | 12 s | 6.6% |
 | ep 55 Found Money (turn, 47 s) | 72% | 43% | 28% | 20% | 12% | 14 s | 5.4% |
 | ep 56 Suddenly Everywhere (turn, 47 s) | 66% | 35% | 20% | 13% | 7% | 11 s | 6.7% |
-| ep 57 The First Bus (turn, 47 s) | 68% | 46% | 33% | 25% | 16% | 19 s | 4.2% |
+| ep 57 The First Bus (turn, 47 s) | 67% | 45% | 32% | 24% | 16% | 18 s | 4.3% |
+| ep 58 The Neighbour's Cheer (turn, 47 s) | 66% | 39% | 25% | 18% | 10% | 14 s | 5.4% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
