@@ -1594,5 +1594,27 @@
    "Simons & Chabris, 'Gorillas in our midst', Perception 28 (1999): Smithsonian (Simons: 'Fifty percent of them didn't see the woman in the gorilla suit', counting passes by players in white) https://www.smithsonianmag.com/science-nature/but-did-you-see-the-gorilla-the-problem-with-inattentional-blindness-17339778/ ; APA Monitor, Carpenter, Apr 2001 ('half of the observers failed to notice a person wearing a gorilla suit') https://www.apa.org/monitor/apr01/blindness ; Illinois News Bureau 2010 ('Nearly half') https://news.illinois.edu/new-book-everyday-intuitions-are-often-wrong/",
    "Cookson, Engelberg & Mullins, 'Echo Chambers', Review of Financial Studies 36(2):450-500 (2023), abstract: 400,000 StockTwits users; 'Self-described bulls are five times more likely to follow a user with a bullish view of the same stock than are self-described bears'; bulls see 62 more bullish and 24 fewer bearish messages over 50 days. https://www.colorado.edu/business/faculty-research/2025/09/05/echo-chambers-review-financial-studies ; https://ideas.repec.org/a/oup/rfinst/v36y2023i2p450-500..html"
   ]
+ },
+ {
+  "n": 57,
+  "slug": "057-the-first-bus",
+  "title": "The First Bus",
+  "event": "Evergreen (no news event): you wait ages for a bus and then three come at once, because a late bus finds more people at every stop, loads slower and falls further behind while the bus behind it catches up (bus bunching: Wikipedia; The Conversation; our own model in odds.py); the market's wild days bunch the same way (volatility clustering, Mandelbrot 1963), and six of the S&P 500's ten best days in 2006-2025 came within two weeks of its ten worst (J.P. Morgan Asset Management, Guide to Retirement 2026).",
+  "story": "you wait ages for a bus, and then three come at once (bus bunching: a late bus picks up more riders, falls further behind, and the one behind catches up)",
+  "angle": "after one wild day in the market you think the storm is over, but wild days come in bunches, both ways (volatility clustering): six of the ten best days came within two weeks of the ten worst",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-09",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
