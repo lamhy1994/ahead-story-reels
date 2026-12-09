@@ -1628,5 +1628,27 @@
    "Volatility clustering: Mandelbrot, 'The Variation of Certain Speculative Prices', Journal of Business 36(4), 1963: 'large changes tend to be followed by large changes, of either sign' (quoted in Wikipedia, 'Volatility clustering', and Bollerslev, 'GARCH Musings', 2022, p. 3). Feedback from inside the market: Filimonov & Sornette, Physical Review E 85, 056108 (2012), abstract (https://arxiv.org/abs/1201.3572); Bouchaud, Collège de France lecture 1 slides (most price jumps with no news at the time; little volume before, a lot after).",
    "J.P. Morgan Asset Management, Guide to Retirement 2026, p. 41 (read 9 Dec 2026): 'Six of the 10 best days occurred within two weeks of the 10 worst days'; S&P 500, 2 Jan 2006 to 31 Dec 2025, data as of 31 Dec 2025. https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/retirement-insights/guide-to-retirement-us.pdf ; and 'Navigating market volatility' (24 Nov 2026): 'The worst days in the market often occur very close to the best days'."
   ]
+ },
+ {
+  "n": 58,
+  "slug": "058-the-neighbours-cheer",
+  "title": "The Neighbour's Cheer",
+  "event": "Evergreen (no news event): seconds before the goal shows on your screen, your neighbour is already cheering, because a stream is the match chopped up, sent across the internet and rebuilt, and every step adds delay (about 20 seconds behind live TV: the BBC via The Daily Telegraph 2018; What Hi-Fi's test 2026; Streaming Media 2025 on why); the first people to see market news trade first, and their buying is the jump you see on your feed: when stocks got good news on live TV, it was fully in the price within one minute (Busse & Green, Journal of Financial Economics 2002).",
+  "story": "seconds before the goal shows on your screen, your neighbour is already cheering (a stream is the match chopped up and sent across the internet: about twenty seconds behind live TV)",
+  "angle": "buying a coin you saw jumping on your feed: the first people to see the news buy first, and their buying is the jump you see, so the jump is the neighbour's cheer; good news on live TV was fully in a stock's price within one minute (Busse & Green 2002)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-09",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "clock",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
