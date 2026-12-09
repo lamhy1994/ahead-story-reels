@@ -1640,7 +1640,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-09",
-  "posted": null,
+  "posted": "2026-12-09",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -1649,6 +1649,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgu0FaPSMVS/",
+  "length_s": 46.8,
+  "wpm": 162,
+  "lesson": "You're not unlucky. You're watching the replay. Before you trade a headline: how old is it?",
+  "pointer": false,
+  "sources": [
+   "Stream delay: The Daily Telegraph, 7 Jul 2018, 'BBC admits own-goal with 20-second lag for streaming viewers that may give game away' (read 9 Dec 2026 via PressReader): streaming viewers 'will have to contend with a delay of around 20 seconds, the BBC has said'; 'The delay applies to all streaming platforms'; 'Fans have already reported hearing the shouts of neighbours before seeing a goal on their own screen'. https://www.pressreader.com/uk/the-daily-telegraph/20180707/281590946320906",
+   "What Hi-Fi?, Tom Parsons, 19 Jun 2026, 'I tested every major way to watch the World Cup live – here's which one lags the least' (read 9 Dec 2026): BBC iPlayer 'A hefty 23 seconds' behind Freeview; Sky Stream 'around 18 seconds behind Freeview'. https://www.whathifi.com/us/tv-home-cinema/televisions/i-tested-every-major-way-to-watch-the-world-cup-live-heres-which-one-lags-the-least",
+   "ISPreview UK, 10 Jun 2021 (Uswitch table: streaming 'Between 10 and 45 seconds', cable 'About 5 seconds'; Opinium survey of 2,000 UK adults, '9% overheard their neighbours celebrating') https://www.ispreview.co.uk/index.php/2021/06/broadcast-lag-in-live-online-tv-sport-streaming-frustrates-fans.html ; why: Streaming Media, 19 Aug 2025, 'every stage adds delay; encoding, transcoding, CDN routing, buffering at the player', 'Segment-based protocols like HLS and DASH inherently add seconds'. https://www.streamingmedia.com/Articles/News/Online-Video-News/When-Live-Sport-Isnt-Live-171079.aspx",
+   "Busse & Green, 'Market efficiency in real time', Journal of Financial Economics 65 (2002) 415-437, abstract (SUFE academic newsletter catalogue; Alpha Architect, 14 Oct 2011): 'prices respond to reports within seconds of initial mention, with positive reports fully incorporated within one minute'; 'Trading intensity doubles in the first minute'; 'Traders who execute within 15 seconds of the initial mention make small but significant profits'. CNBC Morning and Midday Call, Jun-Oct 2000, 322 reports. https://academicnewsletter.sufe.edu.cn/info/357816 ; https://alphaarchitect.com/real-time-market-efficiency/"
+  ]
  }
 ]

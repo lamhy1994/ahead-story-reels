@@ -1060,3 +1060,7 @@ export function ferrisWheel(R = 14, o = {}) {
     const c = cb.mesh(); c.position.set(Math.cos(a) * R, Math.sin(a) * R, 0); wheel.add(c); cars.push(c); }
   return { g, wheel, cars };
 }
+
+// ───────── match day (episode 58): raised arms for a cheer. The people have no arms, so add this as a child of a person (m.add(armsUp(...)))
+// and show it only while they cheer (with a little jump). scarf = [colour, colour] holds a two-colour scarf up between the hands.
+export function armsUp(sleeve, skin, scarf) { const b = new GB(); for (const s of [-1, 1]) { b.cyl(0.065, 0.075, 0.76, 6, sleeve, 0, 1.47, s * 0.37, s * 0.40, 0, 0); b.ball(0.1, 0, skin, 0, 1.83, s * 0.53); } if (scarf) { b.box(0.06, 0.2, 0.56, scarf[0], 0.03, 1.9, -0.27); b.box(0.06, 0.2, 0.56, scarf[1], 0.03, 1.9, 0.27); } const m = b.mesh(); m.visible = false; return m; }
