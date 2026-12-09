@@ -1661,5 +1661,27 @@
    "ISPreview UK, 10 Jun 2021 (Uswitch table: streaming 'Between 10 and 45 seconds', cable 'About 5 seconds'; Opinium survey of 2,000 UK adults, '9% overheard their neighbours celebrating') https://www.ispreview.co.uk/index.php/2021/06/broadcast-lag-in-live-online-tv-sport-streaming-frustrates-fans.html ; why: Streaming Media, 19 Aug 2025, 'every stage adds delay; encoding, transcoding, CDN routing, buffering at the player', 'Segment-based protocols like HLS and DASH inherently add seconds'. https://www.streamingmedia.com/Articles/News/Online-Video-News/When-Live-Sport-Isnt-Live-171079.aspx",
    "Busse & Green, 'Market efficiency in real time', Journal of Financial Economics 65 (2002) 415-437, abstract (SUFE academic newsletter catalogue; Alpha Architect, 14 Oct 2011): 'prices respond to reports within seconds of initial mention, with positive reports fully incorporated within one minute'; 'Trading intensity doubles in the first minute'; 'Traders who execute within 15 seconds of the initial mention make small but significant profits'. CNBC Morning and Midday Call, Jun-Oct 2000, 322 reports. https://academicnewsletter.sufe.edu.cn/info/357816 ; https://alphaarchitect.com/real-time-market-efficiency/"
   ]
+ },
+ {
+  "n": 59,
+  "slug": "059-down-the-middle",
+  "title": "Down the Middle",
+  "event": "Evergreen (no news event): a split second before the penalty kick, you dive, and the ball goes down the middle. In 286 penalties in top leagues, nearly three kicks in ten went to the centre, but keepers stayed there only 6 times in 100 (Bar-Eli et al., Journal of Economic Psychology 2007): diving is the norm, so a goal while you stand still feels worse than a goal after a dive (action bias, norm theory). Trading the same way: missing a rally while you wait feels like your fault, a loss after jumping in feels like bad luck, so you jump; of the people in Brazil who day-traded index futures for 300 days or more, 97 in 100 lost money (Chague, De-Losso & Giovannetti 2019).",
+  "story": "a split second before the penalty kick, you dive, and the ball goes down the middle (keepers stay in the centre only 6 times in 100, though nearly 3 kicks in 10 go there)",
+  "angle": "jumping into trades because waiting feels worse than losing (action bias): miss a rally while you wait and it feels like your fault, jump in and lose and it feels like bad luck; all that diving feels like progress, but 97 in 100 people who day-traded for 300 days or more lost money (Chague, De-Losso & Giovannetti 2019)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-10",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "clock",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
