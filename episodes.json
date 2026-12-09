@@ -1673,7 +1673,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-10",
-  "posted": null,
+  "posted": "2026-12-10",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -1682,6 +1682,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgvqAkDPEcl/",
+  "length_s": 47.4,
+  "wpm": 163,
+  "lesson": "You're not trading. You're just diving. Before you trade: would waiting really be worse?",
+  "pointer": false,
+  "sources": [
+   "Bar-Eli, Azar, Ritov, Keidar-Levin & Schein, 'Action bias among elite soccer goalkeepers: The case of penalty kicks', Journal of Economic Psychology 28(5), 606-621, 2007 (IDEAS abstract, read 10 Dec 2026: 'the optimal strategy for goalkeepers is to stay in the goal's center. Goalkeepers, however, almost always jump right or left.') https://ideas.repec.org/a/eee/joepsy/v28y2007i5p606-621.html ; working paper MPRA 4477, Table 1 (286 kicks: left 32.2%, centre 28.7%, right 39.2%; keepers jumped left 49.3%, stayed in the centre 6.3%, jumped right 44.4%) and norm theory ('a goal scored yields worse feelings for the goalkeeper following inaction') https://mpra.ub.uni-muenchen.de/4477/1/MPRA_paper",
+   "BPS Research Digest, Christian Jarrett, 28 Nov 2007, 'Don't jump! Advice for goalkeepers from economic psychology' (286 penalty kicks in elite matches; 93.7% jumped; 11 of the 15 keepers who said it mattered would feel worse after staying in the centre) https://www.bps.org.uk/research-digest/dont-jump-advice-goalkeepers-economic-psychology",
+   "Chague, De-Losso & Giovannetti, 'Day Trading for a Living?', FEA-USP working paper 2019_47 (IDEAS abstract, read 10 Dec 2026: individuals in the Brazilian equity futures market who began to day trade between 2013 and 2015 and persisted for at least 300 days, '97% of them lost money') https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html ; Quantpedia, 4 Sep 2019 (mini-Ibovespa futures, 19,646 individuals, 1,551 over 300 days, 97% lost money, 17 (1.1%) earned more than the minimum wage) https://quantpedia.com/retail-day-trading-is-an-uphill-battle/ ; Bloomberg via BloombergQuint (1,551 traders, 1.1% above the minimum wage) https://www.bloombergquint.com/onweb/day-traders-in-brazil-study-would-ve-done-better-with-9-to-5-job",
+   "The analogy to investors (commentary, not data): Firstlinks, Mariana Araujo, 11 Jul 2014, 'Dive or stay: the biases of goalkeepers and portfolio managers' https://www.firstlinks.com.au/dive-stay-biases-goalkeepers-portfolio-managers ; Wealth Professional, James Burton, 31 Jul 2018, 'Why action bias is a danger for investors' https://www.wealthprofessional.ca/news/industry-news/why-action-bias-is-a-danger-for-investors/245937"
+  ]
  }
 ]

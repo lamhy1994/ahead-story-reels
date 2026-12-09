@@ -1064,3 +1064,19 @@ export function ferrisWheel(R = 14, o = {}) {
 // ───────── match day (episode 58): raised arms for a cheer. The people have no arms, so add this as a child of a person (m.add(armsUp(...)))
 // and show it only while they cheer (with a little jump). scarf = [colour, colour] holds a two-colour scarf up between the hands.
 export function armsUp(sleeve, skin, scarf) { const b = new GB(); for (const s of [-1, 1]) { b.cyl(0.065, 0.075, 0.76, 6, sleeve, 0, 1.47, s * 0.37, s * 0.40, 0, 0); b.ball(0.1, 0, skin, 0, 1.83, s * 0.53); } if (scarf) { b.box(0.06, 0.2, 0.56, scarf[0], 0.03, 1.9, -0.27); b.box(0.06, 0.2, 0.56, scarf[1], 0.03, 1.9, 0.27); } const m = b.mesh(); m.visible = false; return m; }
+// ───────── a park penalty (episode 59, Down the Middle): a goal frame (mouth on the plane x = 0, facing +x, posts at z = ±w/2, depth d behind it;
+// the nets are textured planes made in the scene) and a small dog (origin at ground centre, facing +x).
+export function goalFrame(w = 6, h = 2.2, d = 1.8, col = 0xF6F4EE) {
+  const b = new GB(), r = 0.07, back = 0xD8D6CF;
+  for (const s of [-1, 1]) { b.cyl(r, r, h, 8, col, 0, h / 2, s * w / 2); b.cyl(r * 0.6, r * 0.6, h * 0.92, 6, back, -d, h * 0.46, s * w / 2); b.cyl(r * 0.5, r * 0.5, d, 6, back, -d / 2, 0.04, s * w / 2, 0, 0, Math.PI / 2); b.cyl(r * 0.55, r * 0.55, d, 6, back, -d / 2, h - 0.03, s * w / 2, 0, 0, Math.PI / 2); }
+  b.cyl(r, r, w + r * 2, 8, col, 0, h, 0, Math.PI / 2, 0, 0); b.cyl(r * 0.6, r * 0.6, w, 6, back, -d, h * 0.92, 0, Math.PI / 2, 0, 0); b.cyl(r * 0.5, r * 0.5, w, 6, back, -d, 0.04, 0, Math.PI / 2, 0, 0);
+  return b.mesh();
+}
+export function dog(col = 0xB07A4E) {
+  const b = new GB(), dk = 0x5A3E2A;
+  b.box(0.62, 0.26, 0.24, col, 0, 0.42, 0); b.box(0.26, 0.22, 0.2, col, 0.38, 0.6, 0); b.box(0.12, 0.1, 0.12, dk, 0.54, 0.56, 0);
+  for (const s of [-1, 1]) b.box(0.06, 0.12, 0.05, dk, 0.32, 0.74, s * 0.07);
+  for (const [x, z] of [[0.22, 0.08], [0.22, -0.08], [-0.22, 0.08], [-0.22, -0.08]]) b.box(0.07, 0.3, 0.07, col, x, 0.15, z);
+  b.box(0.22, 0.05, 0.05, col, -0.38, 0.55, 0, 0, 0, 0.7);
+  return b.mesh();
+}
