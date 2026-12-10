@@ -1760,5 +1760,27 @@
    "Walters & Fernbach, 'Investor memory of past performance is positively biased and predicts overconfidence', PNAS 118(36), 2021 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8433511): study 2, average return from memory 29.6% against 21.6% on statements; 'more likely to recall winners than losers'; 'larger memory biases were associated with greater overconfidence and trading frequency'",
    "CU Boulder Today, 7 Sep 2021 (https://www.colorado.edu/today/2021/09/07/overconfidence-bad-your-wealth) and INSEAD news, 7 Sep 2021 (https://www.insead.edu/news/insead-research-overconfident-investor-trust-memory-can-result-bad-investments): investors remember winning investments more than losing ones; overconfidence fell when investors saw their true past returns"
   ]
+ },
+ {
+  "n": 62,
+  "slug": "062-guess-the-jar",
+  "title": "Guess the Jar",
+  "event": "Evergreen (no news event): at a fair, everyone guesses how many sweets are in the jar, and almost everyone is off, but the average of all the guesses lands close, because the too-high and too-low guesses cancel out (Galton, Nature 1907, re-checked by Wallis, Statistical Science 2014: about 800 people guessed an ox's weight at a fair; 787 usable guesses; their average, 1,197 lb, was the ox's weight to the pound). A price works like that jar: everyone's guesses in one number, so every trade is a bet that your one guess beats it; in Taiwan, fewer than 1 in 100 day traders could do that reliably after fees (Barber, Lee, Liu & Odean, Journal of Financial Markets 2014, 1992-2006).",
+  "story": "at a fair everyone guesses how many sweets are in the jar; almost every guess is off, but the average of all of them lands close (the wisdom of the crowd: independent errors cancel)",
+  "angle": "every trade is a bet that your one guess beats the price, which is everyone's guesses in one number; one lucky win feels like proof you can, and fewer than 1 in 100 day traders in Taiwan could, reliably, after fees (Barber, Lee, Liu & Odean 2014)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-11",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
