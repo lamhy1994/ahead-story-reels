@@ -1706,7 +1706,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-10",
-  "posted": null,
+  "posted": "2026-12-10",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -1715,6 +1715,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgwiXrdhyvd/",
+  "length_s": 48.3,
+  "wpm": 161,
+  "lesson": "You never picked that coin. It got stuck in your head. Before you trade it: what do you know besides its name?",
+  "pointer": false,
+  "sources": [
+   "Zajonc, 'Attitudinal effects of mere exposure', Journal of Personality and Social Psychology Monograph Supplement 9(2, Pt. 2), 1968; read in its first form, ISR Technical Report No. 34, September 1965 (https://cdn.isr.umich.edu/pubFiles/historicPublications/Theattitudinaleffects_2360_.PDF): words people didn't know, shown 0, 1, 2, 5, 10 or 25 times, rated on a GOOD-BAD scale; 'Ss consistently rated the given word to mean something \"better\" if they had seen it ... more often'",
+   "Simply Psychology, 'Mere Exposure Effect', updated 30 Sep 2026 (https://www.simplypsychology.org/mere-exposure-effect.html): liking for unfamiliar music rises with hearings (Bornstein & Craver-Lemley 2017); Montoya et al. 2017: it rises, peaks, then falls",
+   "Keloharju, Knüpfer & Linnainmaa, 'Do Investors Buy What They Know? Product Market Choices and Investment Decisions', Review of Financial Studies 25(10), 2921-2958, 2012 (https://www.aalto.fi/sites/default/files/2018-12/customerinvestor.pdf; abstract https://ideas.repec.org/a/oup/rfinst/v25y2012i10p2921-2958.html): all Finnish investors 1995-2002; a broker's customer 'more than twice as likely' to own its shares (p. 2930); customers' performance in broker stocks 'no different' (p. 2923)",
+   "Huberman, 'Familiarity Breeds Investment', Review of Financial Studies 14(3), 2001 (https://ideas.repec.org/a/oup/rfinst/v14y2001i3p659-80.html); Kiplinger, Bob Frick, 'Too Close to Home', 1 Jul 2010 (https://www.kiplinger.com/article/investing/t031-c000-s002-too-close-to-home.html)"
+  ]
  }
 ]
