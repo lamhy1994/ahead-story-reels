@@ -1,0 +1,509 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Wave 3 (price alert), made from the kit of special 001: a skill-wave Reel drawn as interface animation (no 3D world). Everything on screen is our own drawing:
+     no exchange name, no real logo, no real app screen; every figure is an example and says so.
+     render.mjs films it: window.renderAt(t) draws the frame for second t, window.DUR is the length, window.CUES the sound cues. -->
+<style>
+@font-face{font-family:'Figtree';font-weight:500;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:600;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:700;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:800;src:url(fonts/figtree-latin-800-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:700;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:800;src:url(fonts/jetbrains-mono-latin-800-normal.woff2) format('woff2');}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Fraunces';font-weight:900;src:url(fonts/fraunces-latin-900-normal.woff2) format('woff2');}
+:root{--bg:#070B24;--card:#131B3E;--card2:#0E1532;--line:rgba(255,255,255,.10);--ink:#F4F2ED;--dim:#9AA3BE;--amber:#F7A600;--amber2:#FFC84A;--grn:#23C78E;--red:#F0505A;--on:#1C1300;}
+html,body{margin:0;padding:0;background:var(--bg);overflow:hidden;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:'Figtree',sans-serif;color:var(--ink);}
+#glow{position:absolute;left:-200px;top:-100px;width:1480px;height:1500px;background:radial-gradient(closest-side,rgba(247,166,0,.16),rgba(247,166,0,0) 70%);}
+#glow2{position:absolute;left:-300px;top:700px;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(60,90,255,.20),rgba(60,90,255,0) 70%);}
+#grid{position:absolute;left:0;top:-160px;width:1080px;height:2240px;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:120px 120px;}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(7,11,36,0) 40%,rgba(4,6,20,.72) 100%);}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;}
+.abs{position:absolute;left:0;top:0;will-change:transform,opacity;transform-origin:50% 50%;}
+.card{background:linear-gradient(180deg,#151E45,#0E1532);border:2px solid var(--line);border-radius:40px;box-shadow:0 34px 90px rgba(2,4,16,.62),inset 0 1px 0 rgba(255,255,255,.06);box-sizing:border-box;}
+.mono{font-family:'JBM',monospace;}
+.tagx{position:absolute;right:30px;top:28px;font:700 22px/1 'Inter',sans-serif;letter-spacing:.2em;color:var(--dim);border:2px solid rgba(154,163,190,.45);border-radius:10px;padding:8px 12px 7px;}
+/* series chip */
+#series{left:70px;top:150px;font:700 24px/1 'Inter',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#FFE1A0;background:rgba(8,10,26,.72);border:2px solid rgba(255,225,160,.45);padding:14px 22px 13px;border-radius:999px;white-space:nowrap;}
+/* 1 hook */
+#h1{left:70px;top:258px;width:940px;font:800 110px/1.07 'Figtree',sans-serif;letter-spacing:-3.5px;text-transform:uppercase;white-space:nowrap;text-shadow:0 6px 0 rgba(4,6,20,.55),0 0 40px rgba(4,6,20,.8);}
+#h1 em{display:inline-block;font-style:normal;color:var(--on);background:var(--amber);border-radius:18px;padding:2px 22px 0;margin:4px 0 4px -6px;text-shadow:none;transform-origin:0 60%;}
+#app{left:90px;top:690px;width:900px;height:470px;}
+#app .bar{height:74px;display:flex;align-items:center;gap:16px;padding:0 30px;font:700 26px/1 'Inter',sans-serif;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;}
+#app .bar b{margin-left:auto;font:800 28px/1 'JBM',monospace;letter-spacing:0;color:var(--on);background:var(--amber2);border-radius:10px;padding:9px 14px 7px;}
+.kb{width:136px;height:58px;border-radius:14px;background:#1B2550;border:2px solid rgba(255,255,255,.13);box-sizing:border-box;display:flex;align-items:center;justify-content:center;font:700 25px/1 'JBM',monospace;letter-spacing:-.5px;color:#C5CDEC;white-space:nowrap;}
+.kb.g{background:#0F5A43;color:#C8F7E4;border-color:#23C78E;} .kb.r{background:#6A1F2A;color:#FFD6DA;border-color:#F0505A;}
+#slash{left:90px;top:648px;width:900px;height:530px;}
+/* chat bar */
+.chat{width:900px;min-height:150px;border-radius:46px;background:#F6F3EA;color:#14182B;box-shadow:0 26px 70px rgba(2,4,16,.6);display:flex;align-items:center;gap:26px;padding:26px 34px;box-sizing:border-box;}
+.chat .ic{flex:none;width:92px;height:92px;border-radius:28px;background:var(--amber);display:flex;align-items:center;justify-content:center;}
+.chat .tx{font:600 52px/1.22 'Figtree',sans-serif;letter-spacing:-.8px;}
+.chat .tx .ph{color:#9A9CA8;}
+.chat .cur{display:inline-block;width:6px;height:56px;background:#14182B;vertical-align:-10px;margin-left:4px;}
+.badge{font:800 42px/1 'Figtree',sans-serif;color:var(--on);background:var(--amber);border-radius:999px;padding:18px 28px 15px;box-shadow:0 12px 30px rgba(2,4,16,.5);white-space:nowrap;}
+/* generic rows */
+.hd{font:700 26px/1 'Inter',sans-serif;letter-spacing:.24em;color:var(--dim);text-transform:uppercase;}
+.row{display:flex;justify-content:space-between;align-items:center;font:600 42px/1 'Figtree',sans-serif;padding:19px 0;border-bottom:2px solid rgba(255,255,255,.07);}
+.row:last-child{border-bottom:0;}
+.row span:first-child{color:var(--dim);font-weight:500;}
+.row .mono{font-weight:700;font-size:40px;}
+.pill{display:inline-block;font:800 32px/1 'Figtree',sans-serif;border-radius:999px;padding:11px 22px 10px;}
+.pill.g{background:var(--grn);color:#04170F;} .pill.r{background:var(--red);color:#fff;} .pill.a{background:var(--amber);color:var(--on);}
+.pill.o{background:transparent;color:var(--dim);box-shadow:inset 0 0 0 3px rgba(154,163,190,.4);}
+/* 3 skill card */
+#skill{left:120px;top:420px;width:840px;height:470px;padding:50px 54px;}
+#skill .doc{width:150px;height:186px;border-radius:26px;background:#F6F3EA;position:relative;box-shadow:0 14px 30px rgba(2,4,16,.5);}
+#skill .doc:before{content:"";position:absolute;left:28px;top:40px;width:94px;height:10px;border-radius:5px;background:#C9CBD6;box-shadow:0 30px 0 #C9CBD6,0 60px 0 #C9CBD6,0 90px 0 #DADBE3;}
+#skill .doc b{position:absolute;left:0;right:0;bottom:-46px;text-align:center;font:700 26px/1 'JBM',monospace;color:var(--dim);}
+#skill h2{margin:-6px 0 0;font:800 92px/.98 'Figtree',sans-serif;letter-spacing:-3px;}
+#skill p{margin:18px 0 0;font:500 40px/1.22 'Figtree',sans-serif;color:var(--dim);}
+#skill .ft{position:absolute;left:54px;bottom:38px;font:500 30px/1 'JBM',monospace;color:#7480A8;}
+.stamp{font:800 62px/1 'Figtree',sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:22px 34px 18px;border-radius:22px;border:7px solid;white-space:nowrap;background:rgba(7,11,36,.9);box-shadow:0 20px 50px rgba(2,4,16,.55);}
+.stamp.g{color:var(--grn);border-color:var(--grn);} .stamp.a{color:var(--amber2);border-color:var(--amber2);}
+/* 4 modules */
+#cnt{left:0;top:300px;width:1080px;text-align:center;}
+#cnt .n{font:800 300px/1 'JBM',monospace;letter-spacing:-14px;color:var(--amber2);text-shadow:0 0 70px rgba(247,166,0,.45),0 8px 0 rgba(4,6,20,.6);}
+#cnt .l{margin-top:4px;font:700 44px/1 'Inter',sans-serif;letter-spacing:.42em;padding-left:.42em;color:var(--ink);}
+.chip{position:absolute;left:0;top:0;width:330px;height:74px;border-radius:22px;background:#151E45;border:2px solid var(--line);box-sizing:border-box;display:flex;align-items:center;gap:14px;padding:0 20px;font:700 30px/1 'JBM',monospace;color:var(--ink);box-shadow:0 12px 28px rgba(2,4,16,.5);white-space:nowrap;will-change:transform,opacity;}
+.chip i{flex:none;width:16px;height:16px;border-radius:50%;background:#4A5688;display:block;}
+/* job panels */
+#jb{font-size:54px;padding:30px 42px 28px;}
+.trk2{height:16px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:22px;} .trk2 div{height:100%;width:0;background:var(--amber);border-radius:8px;}
+.nm2{display:inline-block;height:30px;border-radius:8px;background:#3A4470;vertical-align:middle;margin-left:18px;}
+.tile{top:420px;width:280px;height:350px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;font:800 60px/1 'Figtree',sans-serif;letter-spacing:-1.5px;}
+.nob{left:0;width:1080px;text-align:center;} .nob span{position:relative;display:inline-block;font:800 124px/1 'Figtree',sans-serif;letter-spacing:-4px;text-transform:uppercase;color:var(--ink);}
+.nob i{position:absolute;left:-18px;top:46%;height:20px;width:0;border-radius:10px;background:var(--red);box-shadow:0 6px 18px rgba(240,80,90,.5);}
+#dev{left:90px;top:330px;width:900px;height:330px;padding:44px 48px;} #dev .b{margin-top:30px;font:800 76px/1.05 'Figtree',sans-serif;letter-spacing:-2px;color:var(--dim);}
+#now{left:90px;top:710px;width:900px;height:330px;padding:44px 48px;border-color:var(--amber);box-shadow:0 34px 90px rgba(2,4,16,.62),0 0 0 6px rgba(247,166,0,.22);} #now .hd{color:var(--amber2);} #now .b{margin-top:22px;font:800 130px/1 'Figtree',sans-serif;letter-spacing:-5px;color:var(--amber2);}
+#same{left:0;top:840px;width:1080px;text-align:center;} #same span{display:inline-block;}
+
+.panel{left:90px;top:390px;width:900px;height:700px;padding:44px 48px;overflow:hidden;}
+#mk .sym{font:700 40px/1 'JBM',monospace;color:var(--dim);}
+#mk .px{margin-top:18px;font:800 132px/1 'JBM',monospace;letter-spacing:-6px;}
+#mk .ch{margin-top:14px;font:700 40px/1 'JBM',monospace;color:var(--grn);}
+#mk .st{position:absolute;left:48px;right:48px;bottom:44px;display:flex;gap:22px;}
+#mk .bx{flex:1;border-radius:26px;background:rgba(255,255,255,.05);border:2px solid var(--line);padding:24px 26px;}
+#mk .bx small{display:block;font:700 22px/1 'Inter',sans-serif;letter-spacing:.2em;color:var(--dim);}
+#mk .bx b{display:block;margin-top:14px;font:800 54px/1 'JBM',monospace;letter-spacing:-2px;}
+svg{display:block;overflow:visible;}
+/* 8 say */
+.bub{max-width:880px;border-radius:50px;padding:36px 46px 34px;font:700 56px/1.15 'Figtree',sans-serif;letter-spacing:-1px;box-shadow:0 22px 60px rgba(2,4,16,.55);white-space:nowrap;}
+.bub.me{background:#F6F3EA;color:#14182B;border-bottom-right-radius:12px;}
+/* 9 rehook */
+#crazy{left:0;top:470px;width:1080px;text-align:center;}
+#crazy span{display:inline-block;font:800 92px/1 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;color:var(--on);background:var(--amber);border-radius:26px;padding:26px 40px 20px;box-shadow:0 26px 70px rgba(2,4,16,.6);}
+#acct{left:0;top:720px;width:1080px;text-align:center;font:800 150px/1 'Figtree',sans-serif;letter-spacing:-5px;text-transform:uppercase;text-shadow:0 8px 0 rgba(4,6,20,.6);}
+/* 10 accounts */
+.acc{width:430px;height:470px;padding:32px 34px;text-align:center;}
+.acc .hd{font-size:24px;letter-spacing:.2em;}
+.acc .big{margin-top:26px;font:800 56px/1.05 'Figtree',sans-serif;letter-spacing:-1.5px;}
+#capbox{left:80px;top:810px;width:920px;height:210px;padding:30px 40px;}
+#capbox .top{display:flex;justify-content:space-between;align-items:baseline;}
+#capbox .v{font:800 84px/1 'JBM',monospace;letter-spacing:-4px;color:var(--amber2);}
+#capbox .trk{position:absolute;left:40px;right:40px;bottom:42px;height:22px;border-radius:11px;background:rgba(255,255,255,.09);}
+#capbox .fill{position:absolute;left:0;top:0;height:22px;border-radius:11px;background:linear-gradient(90deg,#B97C00,var(--amber2));}
+#hdl{width:58px;height:58px;border-radius:50%;background:#F6F3EA;box-shadow:0 8px 22px rgba(2,4,16,.6),0 0 0 6px rgba(247,166,0,.5);}
+.note{font:800 46px/1 'Figtree',sans-serif;border-radius:999px;padding:20px 32px 17px;white-space:nowrap;box-shadow:0 14px 34px rgba(2,4,16,.55);}
+.note.r{background:var(--red);color:#fff;} .note.g{background:var(--grn);color:#04170F;} .note.w{background:#F6F3EA;color:#14182B;}
+/* 12 confirm */
+#cf{left:110px;top:330px;width:860px;height:690px;padding:44px 50px;}
+#cf .inp{position:absolute;left:50px;right:50px;bottom:46px;height:130px;border-radius:30px;background:#0A1028;border:4px solid rgba(255,255,255,.16);display:flex;align-items:center;padding:0 34px;font:800 64px/1 'JBM',monospace;letter-spacing:6px;box-sizing:border-box;}
+#cf .ask{position:absolute;left:50px;right:50px;bottom:200px;font:600 42px/1.2 'Figtree',sans-serif;color:var(--ink);}
+#cf .ask b{font-family:'JBM',monospace;font-weight:800;color:var(--amber2);}
+/* 13 honest */
+#hon1{left:90px;top:330px;width:900px;height:200px;padding:0 44px;display:flex;align-items:center;gap:30px;font:800 62px/1 'Figtree',sans-serif;letter-spacing:-1.5px;}
+#hon2{left:90px;top:570px;width:900px;height:540px;padding:36px 44px;}
+#hon2 .t{font:800 62px/1 'Figtree',sans-serif;letter-spacing:-1.5px;}
+/* 14 setup */
+#paste{left:90px;top:400px;}
+#paste .tx{font-size:56px;line-height:1.26;}
+#paste .hide{display:inline-block;width:270px;height:50px;border-radius:14px;background:repeating-linear-gradient(90deg,#B9BCC9 0 14px,#D5D7E0 14px 26px);vertical-align:-8px;margin:0 6px;}
+#toast{left:0;top:830px;width:1080px;text-align:center;}
+#toast span{display:inline-block;font:800 54px/1 'Figtree',sans-serif;background:var(--grn);color:#04170F;border-radius:999px;padding:24px 40px 21px;box-shadow:0 22px 60px rgba(2,4,16,.6);}
+/* 15 cta */
+#prof{left:110px;top:320px;width:860px;height:180px;padding:0 34px;display:flex;align-items:center;gap:26px;}
+.av{flex:none;width:112px;height:112px;border-radius:50%;background:var(--amber);color:var(--on);font:900 68px/112px 'Fraunces',serif;text-align:center;}
+#prof .nm{font:800 50px/1 'Figtree',sans-serif;letter-spacing:-1px;} #prof .sb{margin-top:10px;font:600 28px/1 'Inter',sans-serif;color:var(--dim);}
+#fol{margin-left:auto;font:800 40px/1 'Figtree',sans-serif;border-radius:22px;padding:24px 34px 21px;white-space:nowrap;}
+#cin{left:110px;top:560px;width:860px;height:150px;border-radius:40px;background:#F6F3EA;color:#14182B;display:flex;align-items:center;padding:0 36px;box-sizing:border-box;font:800 62px/1 'Figtree',sans-serif;letter-spacing:2px;box-shadow:0 22px 60px rgba(2,4,16,.55);}
+#cin .ph{font:600 44px/1 'Figtree',sans-serif;letter-spacing:0;color:#9A9CA8;}
+#cin .post{margin-left:auto;font:800 40px/1 'Figtree',sans-serif;letter-spacing:0;color:#2F6BFF;}
+.cm{display:flex;gap:22px;align-items:flex-start;}
+.cm .a2{flex:none;width:84px;height:84px;border-radius:50%;background:#3A4470;}
+.cm .bd{border-radius:34px;padding:22px 32px 24px;font:800 52px/1.12 'Figtree',sans-serif;letter-spacing:-.5px;box-shadow:0 18px 46px rgba(2,4,16,.5);}
+.cm .bd small{display:block;font:700 24px/1 'Inter',sans-serif;letter-spacing:.06em;margin-bottom:10px;opacity:.7;}
+/* captions */
+#cap{left:0;top:1196px;width:1080px;text-align:center;white-space:nowrap;font:800 92px/1.16 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;text-shadow:0 5px 0 rgba(4,6,20,.6),0 0 36px rgba(4,6,20,.85);}
+#cap .w{display:inline-block;margin:0 11px;padding:4px 6px 0;border-radius:18px;}
+#cap .w.fut{visibility:hidden;}
+#cap .w.kw{color:var(--on);background:var(--amber);padding:4px 22px 0;text-shadow:none;box-shadow:0 10px 28px rgba(4,6,20,.5);}
+#endline{left:0;top:1196px;width:1080px;text-align:center;font:800 92px/1.16 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;text-shadow:0 5px 0 rgba(4,6,20,.6);}
+#endline b{color:var(--on);background:var(--amber);border-radius:18px;padding:4px 24px 0;margin-left:14px;}
+</style></head>
+<body><div id="stage">
+<div id="glow" class="abs"></div><div id="glow2" class="abs"></div><div id="grid" class="abs"></div><div id="vig"></div>
+
+<div id="series" class="abs"></div>
+
+<!-- 1 hook -->
+<div id="h1" class="abs"></div>
+<div id="app" class="abs card"><div class="bar">Price alerts<b>30 alerts</b></div></div>
+<svg id="slash" class="abs" viewBox="0 0 900 530"><line id="sl1" x1="30" y1="500" x2="870" y2="30" stroke="#F0505A" stroke-width="26" stroke-linecap="round"/></svg>
+
+<!-- 2 chat + order -->
+<div id="chat" class="abs chat"><div class="ic"><svg width="56" height="56" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div><div class="tx" id="chatx"></div></div>
+<div id="one" class="abs badge">30 alerts → 1 text</div>
+<div id="ord" class="abs card" style="left:130px;top:580px;width:820px;height:540px;padding:40px 46px"><div class="hd">Order preview</div><div class="tagx">EXAMPLE</div>
+<div style="margin-top:20px">
+<div class="row" id="or1"><span>Order</span><span class="pill a">EXIT</span></div>
+<div class="row" id="or2"><span>Pair</span><span class="mono">BTCUSDT</span></div>
+<div class="row" id="or3"><span>Trigger</span><span class="mono">5% lower</span></div>
+<div class="row" id="or4"><span>Closes</span><span class="mono">whole trade</span></div>
+<div class="row" id="or5"><span>Status</span><span class="mono" style="color:var(--grn)">● waiting</span></div>
+</div></div>
+
+<!-- 3 skill -->
+<div id="skill" class="abs card"><div style="display:flex;gap:44px;align-items:flex-start"><div class="doc"><b>SKILL.md</b></div><div><h2>Trading<br>skill</h2><p>written by the<br>exchange itself</p></div></div><div class="ft">v1.7.14 · updated 3 Dec 2026</div></div>
+<div id="st1" class="abs stamp g">✓ Built by an exchange</div>
+<div id="st2" class="abs stamp a">Open source · MIT</div>
+
+<!-- 4 modules -->
+<div id="cnt" class="abs"><div class="n" id="cntn">1</div><div class="l">SMART ORDERS · ONE CHAT</div></div>
+<div id="chips" class="abs" style="left:84px;top:740px;width:912px;height:400px"></div>
+
+<!-- 5-7 job panels -->
+<div id="jb" class="abs bub me"><span id="jbt"></span></div>
+<div id="mk" class="abs card panel"><div class="tagx">EXAMPLE</div><div class="sym">BTCUSDT · last price</div><div class="px" id="mkpx">97,412.5</div><div class="ch">▲ 1.24% today</div>
+<svg id="mksp" width="804" height="150" viewBox="0 0 804 150" style="margin-top:26px"></svg>
+<div class="st"><div class="bx" id="mkb1"><small>FUNDING RATE</small><b>0.0100%</b></div><div class="bx" id="mkb2"><small>OPEN INTEREST</small><b>61.2K BTC</b></div></div></div>
+<div id="nt" class="abs card panel"><div class="tagx">EXAMPLE</div><svg id="ntc" width="804" height="600" viewBox="0 0 804 600"></svg></div>
+<div id="xs" class="abs card panel" style="height:520px"><div class="tagx">EXAMPLE</div><div class="hd">Your open trades</div>
+<div style="margin-top:22px">
+<div class="row"><span class="mono" style="color:var(--ink);font-weight:800">BTC</span><span class="pill o" id="xp0">no exit</span></div>
+<div class="row"><span class="mono" style="color:var(--ink);font-weight:800">ETH</span><span class="pill o" id="xp1">no exit</span></div>
+<div class="row"><span class="mono" style="color:var(--ink);font-weight:800">SOL</span><span class="pill o" id="xp2">no exit</span></div>
+</div></div>
+<div id="tp" class="abs card panel"><div class="tagx">EXAMPLE</div><div class="hd">Target order</div><svg id="tpc" width="804" height="560" viewBox="0 0 804 560" style="margin-top:22px"></svg></div>
+<div id="tr" class="abs card panel"><div class="tagx">EXAMPLE</div><div class="hd">Trailing stop</div><svg id="trc" width="804" height="560" viewBox="0 0 804 560" style="margin-top:22px"></svg></div>
+<div id="dp" class="abs card panel"><div class="tagx">EXAMPLE</div><div class="hd">Buy order · waiting</div><svg id="dpc" width="804" height="560" viewBox="0 0 804 560" style="margin-top:22px"></svg></div>
+<div id="st7" class="abs stamp g">✓ Bought the dip</div>
+
+<!-- v4 panels -->
+<div id="mv" class="abs card panel"><div class="tagx">EXAMPLE</div><div class="hd" id="mvh">Scanning the market…</div><div class="trk2"><div id="mvbar"></div></div>
+<div style="margin-top:10px">
+<div class="row" id="mvr1"><span class="mono" style="color:var(--ink)">SOL</span><span class="mono" style="color:var(--grn)">+8.4%</span></div>
+<div class="row" id="mvr2"><span class="mono" style="color:var(--ink)">DOGE</span><span class="mono" style="color:var(--grn)">+6.1%</span></div>
+<div class="row" id="mvr3"><span class="mono" style="color:var(--ink)">ETH</span><span class="mono" style="color:var(--grn)">+3.2%</span></div>
+<div class="row" id="mvr4"><span class="mono" style="color:var(--ink)">BTC</span><span class="mono" style="color:var(--grn)">+1.2%</span></div>
+<div class="row" id="mvr5"><span class="mono" style="color:var(--ink)">XRP</span><span class="mono" style="color:var(--red)">−2.3%</span></div>
+</div></div>
+<div id="tw" class="abs stamp g">✓ Exits set</div>
+<div id="sch" class="abs stamp g">✓ Sold at target</div>
+<div id="reb" class="abs stamp a">Follows the price</div>
+<div id="pk" class="abs stamp a">You: not watching</div>
+<div id="cp" class="abs card panel" style="height:520px"><div class="tagx">EXAMPLE</div><div class="hd">Copy trading · ranking</div>
+<div style="margin-top:22px">
+<div class="row" id="cpr1"><span style="color:var(--amber2);font-weight:800">#1<i class="nm2" style="width:250px"></i></span><span class="pill o" id="cpp">Copy</span></div>
+<div class="row" id="cpr2"><span style="color:var(--ink);font-weight:800">#2<i class="nm2" style="width:190px"></i></span><span class="pill o">Copy</span></div>
+<div class="row" id="cpr3"><span style="color:var(--ink);font-weight:800">#3<i class="nm2" style="width:220px"></i></span><span class="pill o">Copy</span></div>
+</div></div>
+<div id="tf1" class="abs card tile" style="left:90px"><svg width="150" height="120" viewBox="0 0 150 120"><path d="M30 52h90l16 58H14z" fill="#F7A600"/><path d="M48 8h54l12 40H36z" fill="#FFC84A"/></svg>Gold</div>
+<div id="tf2" class="abs card tile" style="left:400px"><svg width="110" height="130" viewBox="0 0 110 130"><path d="M55 4C55 4 8 60 8 86a47 40 0 0094 0C102 60 55 4 55 4z" fill="#7FD7FF"/><path d="M30 86a26 22 0 0020 22" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></svg>Oil</div>
+<div id="tf3" class="abs card tile" style="left:710px"><svg width="150" height="120" viewBox="0 0 150 120"><rect x="10" y="64" width="26" height="50" rx="6" fill="#23C78E"/><rect x="48" y="40" width="26" height="74" rx="6" fill="#23C78E"/><rect x="86" y="52" width="26" height="62" rx="6" fill="#F0505A"/><rect x="124" y="12" width="26" height="102" rx="6" fill="#23C78E"/></svg>Stocks</div>
+<div id="same" class="abs"><span class="badge" style="font-size:56px;padding:24px 40px 20px">One bot</span></div>
+<div id="ea" class="abs card" style="left:90px;top:420px;width:900px;height:340px;padding:44px 48px"><div class="tagx">EXAMPLE</div><div class="hd">Your target</div><div style="margin-top:34px;font:800 84px/1 'Figtree',sans-serif;letter-spacing:-2.5px"><span id="eat" style="display:inline-block;transform-origin:0 60%"></span></div><div style="margin-top:34px;font:600 40px/1 'Figtree',sans-serif;color:var(--dim)" id="eas"></div></div>
+<div id="no1" class="abs nob" style="top:330px"><span>Alerts<i></i></span></div>
+<div id="no2" class="abs nob" style="top:520px"><span>Charts<i></i></span></div>
+<div id="no3" class="abs nob" style="top:710px"><span>Screen time<i></i></span></div>
+<div id="dev" class="abs card"><div class="hd">Before</div><div class="b">Staring at a screen.<br>All night.</div></div>
+<svg id="devx" class="abs" width="900" height="330" viewBox="0 0 900 330" style="left:90px;top:330px"><line id="devl" x1="40" y1="290" x2="40" y2="290" stroke="#F0505A" stroke-width="22" stroke-linecap="round"/></svg>
+<div id="now" class="abs card"><div class="hd">Now</div><div class="b">1 sentence</div></div>
+
+<!-- 9 rehook -->
+<div id="crazy" class="abs"><span>The craziest part</span></div>
+<div id="acct" class="abs"></div>
+
+<!-- 10-11 accounts -->
+<div id="main" class="abs card acc" style="left:80px;top:300px"><div class="hd">Your main account</div>
+<svg width="150" height="170" viewBox="0 0 150 170" style="margin:26px auto 0"><rect x="15" y="72" width="120" height="92" rx="20" fill="#F6F3EA"/><path d="M40 74V50a35 35 0 0170 0v24" fill="none" stroke="#F6F3EA" stroke-width="16" stroke-linecap="round"/><circle cx="75" cy="112" r="12" fill="#131B3E"/><rect x="70" y="112" width="10" height="26" rx="5" fill="#131B3E"/></svg>
+<div class="big">No key<br>for the AI</div></div>
+<div id="sub" class="abs card acc" style="left:570px;top:300px;border-color:var(--amber);box-shadow:0 34px 90px rgba(2,4,16,.62),0 0 0 6px rgba(247,166,0,.22)"><div class="hd" style="color:var(--amber2)">AI sub-account</div>
+<div style="width:150px;height:150px;border-radius:44px;background:var(--amber);margin:36px auto 0;display:flex;align-items:center;justify-content:center"><svg width="92" height="92" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div class="big">Your AI<br>trades here</div></div>
+<div id="capbox" class="abs card"><div class="top"><div class="hd">Cap limit <span id="dft" style="display:inline-block;margin-left:14px;color:var(--on);background:var(--amber2);border-radius:8px;padding:6px 10px 5px;letter-spacing:.12em">DEFAULT</span></div><div class="v">5,000 USD</div></div><div class="trk"><div class="fill" id="capfill"></div></div></div>
+<div id="hdl" class="abs"></div>
+<div id="ai" class="abs" style="width:96px;height:96px;border-radius:30px;background:var(--amber);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(2,4,16,.6)"><svg width="58" height="58" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div id="n1" class="abs note r">✕ The AI can’t raise it</div>
+<div id="n2" class="abs note g">✓ Only you can</div>
+
+<!-- 12 confirm -->
+<div id="cf" class="abs card"><div class="hd" style="margin-top:26px">Order summary</div><div class="tagx">EXAMPLE</div>
+<div style="margin-top:18px"><div class="row"><span>Action</span><span class="pill g">OPEN LONG</span></div><div class="row"><span>Symbol</span><span class="mono">BTCUSDT</span></div><div class="row"><span>Size</span><span class="mono">0.01 BTC</span></div></div>
+<div class="ask">Real money. Type <b>CONFIRM</b> to send it.</div><div class="inp" id="cfin"></div></div>
+<div id="cfok" class="abs note g">✓ Order sent</div>
+<div id="realtag" class="abs note w">REAL ORDER</div>
+
+<!-- 13 honest -->
+<div id="hon1" class="abs card"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#23C78E"/><path d="M24 43l12 12 24-26" fill="none" stroke="#04170F" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Does the boring part</span></div>
+<div id="hon2" class="abs card"><div class="t">Won’t predict the market</div><svg id="fut" width="812" height="380" viewBox="0 0 812 380" style="margin-top:14px"></svg></div>
+
+<!-- 14 setup -->
+<div id="paste" class="abs chat" style="min-height:330px;align-items:flex-start"><div class="ic"><svg width="56" height="56" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div><div class="tx" id="pastex"></div></div>
+<div id="oneline" class="abs badge">1 line</div>
+<div id="toast" class="abs"><span>✓ Skill saved · 15 modules</span></div>
+
+<!-- 15 cta -->
+<div id="prof" class="abs card"><div class="av">A</div><div><div class="nm">ahead.learn</div><div class="sb">Claude × Trading</div></div><div id="fol"></div></div>
+<div id="cin" class="abs"><span id="cint"></span><span class="post" id="cpostb">Post</span></div>
+<div id="cm1" class="abs cm" style="left:110px;top:752px"><div class="a2"></div><div class="bd" style="background:#F6F3EA;color:#14182B"><small>you</small><span id="cm1t"></span></div></div>
+<div id="cm2" class="abs cm" style="left:150px;top:916px"><div class="av" style="width:96px;height:96px;font-size:58px;line-height:96px">A</div><div class="bd" style="background:var(--amber);color:var(--on);font-size:62px;padding:26px 38px 28px"><small style="font-size:26px">ahead.learn</small>Here you go ✅<br>the whole setup</div></div>
+
+<div id="cap" class="abs"></div>
+<div id="endline" class="abs">Comment<b id="endkw"></b></div>
+<div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+"use strict";
+const TI = window.TIMING, SEN = TI.sentences, WORDS = TI.words, DUR = TI.duration + 1.25; window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+const S = i => SEN[i - 1].s, EN = i => SEN[i - 1].e;
+function W(si, word, k) { const ws = WORDS.filter(w => w.si === si && norm(w.t) === norm(word)); const w = ws[k || 0] || ws[0]; if (!w) throw new Error('no word ' + word + ' in sentence ' + si); return w.s; }
+const cl = (x, a, b) => Math.max(a === undefined ? 0 : a, Math.min(b === undefined ? 1 : b, x));
+const pr = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3), eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+function put(el, o, x, y, s, r) { o = cl(o); el.style.visibility = o <= .002 ? 'hidden' : 'visible'; el.style.opacity = o.toFixed(3); el.style.transform = `translate(${(x || 0).toFixed(1)}px,${(y || 0).toFixed(1)}px) scale(${(s === undefined ? 1 : s).toFixed(4)}) rotate(${(r || 0).toFixed(2)}deg)`; }
+const vis = (t, a, b, fi, fo) => cl((t - a) / (fi || .16)) * cl((b - t) / (fo || .16));           // 1 inside [a, b], with short fades
+function popIn(t, t0, d) { const p = pr(t, t0, d || .34); return p <= 0 ? [0, .6] : [cl(p * 4), .6 + .4 * eb(p)]; }
+function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+const CUES = []; window.CUES = CUES; const cue = (t, k, v) => CUES.push({ t: +t.toFixed(3), k: k, v: v === undefined ? 1 : v });
+
+// ---- times
+const tKill = W(1, 'killed');
+const T = {
+  slash: tKill - .02, boom: tKill + .12, chatIn: tKill + .56, type2: tKill + .74, ord: Math.min(2.5, S(2) + .1), one: W(2, 'gone.') - .05, nod: W(2, 'text') - .04,
+  s3: S(3) - .12, st1: W(3, 'built') + .02, count: W(3, 'Four') - .12, diff: W(3, 'one') - .05,
+  s4: S(4) - .1, s5: S(5) - .08, tw: W(4, 'exit') - .05, s6: S(6) - .08, sch: W(5, 'hits.') - .05, reb: W(6, 'step', 0) - .05,
+  s7: S(7) - .08, hit7: W(7, 'dip.') - .05,
+  s8: S(8) - .08, stop: W(8, 'new') - .05,
+  s9: S(9) - .1, s10: S(10) - .08, pick: W(10, 'watching.') - .05, coffee: W(10, 'dinner,') - .1, fill: W(10, 'exchange') - .05, filled: W(10, 'trigger') + .12,
+  s11: S(11) - .1, no1: W(11, 'No', 0) - .04, no2: W(11, 'No', 1) - .04, no3: W(11, 'No', 2) - .04,
+  s12: S(12) - .1, devx: W(12, 'night.') + .12, now: W(12, 'Now') - .06, onep: W(12, 'one') - .04,
+  s13: S(13) - .1, paste: W(13, 'Paste') - .02, tst: W(13, 'into') - .04,
+  s14: S(14) - .1, fol: W(14, 'Follow,') + .12, ctype: W(14, 'comment') + .05, ckw: W(14, 'TRADER,') + .3, send: W(14, 'send') - .05, end: DUR
+};
+T.cpost = T.ckw + .28;
+T.rows = [T.ord + .2, T.ord + .28, T.ord + .36, T.ord + .56, T.ord + .78];
+T.g1 = T.s4 + .6; T.dc = T.s5 + .6; T.cb = T.s6 + .55; T.dp = T.s7 + .55; T.CS = .16;
+['skill', 'st2', 'mk', 'mv', 'cp', 'tf1', 'tf2', 'tf3', 'same', 'main', 'sub', 'capbox', 'hdl', 'ai', 'n1', 'n2', 'cf', 'cfok', 'realtag', 'hon1', 'hon2', 'acct'].forEach(id => { const e = $(id); if (e) e.style.display = 'none'; });
+
+// ---- static content
+$('series').textContent = TI.series || 'Claude × Trading';
+$('h1').innerHTML = (TI.hookLines || ['Claude just', '*killed*', 'the trading app']).map(l => l.replace(/\*([^*]+)\*/g, '<em>$1</em>')).join('<br>');
+$('endkw').textContent = TI.keyword || 'TRADER';
+const CHAT2 = 'if btc drops 5%, get me out';
+// the "trading app" of the hook: an order form with 40 buttons (generic terms, our own drawing), which falls apart on "killed"
+const COINS = ['BTC', 'ETH', 'SOL', 'XRP', 'DOGE', 'ADA', 'LINK', 'AVAX', 'DOT', 'LTC'];
+const KB = []; for (let i = 0; i < 30; i++) KB.push(COINS[(i * 7 + Math.floor(i / 10)) % 10] + (rnd(i * 5 + 2) > .5 ? ' ↑' : ' ↓'));
+const kbEls = KB.map((s, i) => { const d = document.createElement('div'); d.className = 'abs kb' + (/↑/.test(s) ? ' g' : ' r'); d.textContent = s; $('stage').insertBefore(d, $('slash')); return d; });
+const JTX = ['put an exit under every trade', 'sell my btc at my target', 'trail my stop behind the price', 'buy eth if it dips to my price', 'move my target higher'];
+const MODS = ['exit price', 'target', 'trailing stop', 'trigger order'];
+const HUE = ['#23C78E', '#FFC84A', '#7FD7FF', '#F0505A', '#B79CFF'];
+const chipEls = MODS.map((m, i) => { const d = document.createElement('div'); d.className = 'chip'; d.innerHTML = '<i></i>' + m; $('chips').appendChild(d); return d; });
+// market sparkline
+(function () { let p = 'M0 118'; for (let i = 1; i <= 40; i++) p += ' L' + (i * 20.1).toFixed(1) + ' ' + (118 - i * 1.9 - 26 * Math.sin(i * .55) * rnd(i + 3) - 14 * rnd(i * 7)).toFixed(1); $('mksp').innerHTML = '<defs><clipPath id="spc"><rect id="spr" x="0" y="-20" width="0" height="200"/></clipPath></defs><path d="' + p + '" fill="none" stroke="#23C78E" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#spc)"/>'; })();
+// small helpers for the chart panels: a price path, revealed from the left by a clip
+const TXT = (x, y, s, o) => `<text x="${x}" y="${y}" font-family="${o && o.f || 'Inter'}" font-weight="${o && o.w || 700}" font-size="${o && o.z || 26}" fill="${o && o.c || '#9AA3BE'}" letter-spacing="${o && o.ls !== undefined ? o.ls : 6}"${o && o.a ? ' text-anchor="' + o.a + '"' : ''}${o && o.id ? ' id="' + o.id + '"' : ''}>${s}</text>`;
+const PATH = pts => 'M' + pts.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L');
+const MARK = (id, col, ink, ch) => `<g id="${id}"><circle r="34" fill="${col}" stroke="#0E1532" stroke-width="6"/><text y="13" text-anchor="middle" font-family="JBM" font-weight="800" font-size="38" fill="${ink}">${ch}</text></g>`;
+function setMark(id, x, y, t, t0) { const u = pr(t, t0, .3), g = $(id); g.style.opacity = cl(u * 4).toFixed(2); g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(u <= 0 ? .1 : .5 + .5 * eb(u)).toFixed(3)})`); }
+// 5 the target: the price climbs to a line, and the order sells there
+const TP = (function () { const N = 60, pts = []; for (let i = 0; i <= N; i++) { const f = i / N; pts.push([i * 11.6, 440 - 320 * f + (34 * Math.sin(i * .5) + 14 * Math.sin(i * 1.3)) * (1 - f)]); }
+  const e = pts[N]; $('tpc').innerHTML = `<path d="M0 120H804" stroke="#23C78E" stroke-width="5" stroke-dasharray="14 12"/>` + TXT(0, 96, 'YOUR TARGET', { c: '#23C78E' })
+    + `<defs><clipPath id="tpcl"><rect id="tpr" x="0" y="0" width="0" height="560"/></clipPath></defs><path d="${PATH(pts)}" fill="none" stroke="#F4F2ED" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#tpcl)"/>` + MARK('tpm', '#F0505A', '#fff', 'S');
+  return { x: e[0], y: e[1] }; })();
+// 6 the trailing stop: the price climbs in waves, the stop line only ever moves up behind it
+const TR = (function () { const N = 70, pts = [], st = []; let best = 1e9; for (let i = 0; i <= N; i++) { const x = i * 11.4, y = 430 - 300 * (i / N) + 34 * Math.sin(i * .42 + 1); best = Math.min(best, y); pts.push([x, y]); if (st.length) st.push([x, st[st.length - 1][1]]); st.push([x, best + 96]); }
+  $('trc').innerHTML = TXT(0, 40, 'PRICE', { c: '#F4F2ED' }) + TXT(804, 540, 'YOUR STOP', { c: '#FFC84A', a: 'end' })
+    + `<defs><clipPath id="trcl"><rect id="trr" x="0" y="0" width="0" height="560"/></clipPath></defs><g clip-path="url(#trcl)"><path d="${PATH(st)}" fill="none" stroke="#FFC84A" stroke-width="7" stroke-dasharray="14 10" stroke-linejoin="round"/><path d="${PATH(pts)}" fill="none" stroke="#F4F2ED" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g><circle id="trd" r="13" fill="#FFC84A"/>`;
+  return { st: st, N: N }; })();
+// 7 the buy order that waits: the price falls to your line, and the buy lands
+const DP = (function () { const N = 56, pts = []; for (let i = 0; i <= N; i++) { const f = i / N; pts.push([i * 11.6, 120 + 300 * f + (30 * Math.sin(i * .55 + 2) + 12 * Math.sin(i * 1.4)) * (1 - f)]); }
+  const e = pts[N]; $('dpc').innerHTML = `<path d="M0 420H804" stroke="#FFC84A" stroke-width="5" stroke-dasharray="14 12"/>` + TXT(0, 470, 'YOUR PRICE', { c: '#FFC84A' })
+    + `<defs><clipPath id="dpcl"><rect id="dpr" x="0" y="0" width="0" height="560"/></clipPath></defs><path d="${PATH(pts)}" fill="none" stroke="#F4F2ED" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#dpcl)"/>` + MARK('dpm', '#23C78E', '#04170F', 'B');
+  return { x: e[0], y: e[1] }; })();
+// 10 the dinner scene: a plate, your phone face down, and on the exchange the price reaches your line by itself
+const NB = (function () { let h = '';
+  h += '<circle cx="150" cy="140" r="104" fill="#F6F3EA"/><circle cx="150" cy="140" r="70" fill="none" stroke="#D5D2C6" stroke-width="6"/>';
+  h += '<path d="M14 40v70m-14-70v44a14 14 0 0028 0V40M14 110v130" fill="none" stroke="#C9CBD6" stroke-width="9" stroke-linecap="round"/><path d="M292 240V40c22 16 26 70 0 104" fill="none" stroke="#C9CBD6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>';
+  h += '<g id="cup"><rect x="356" y="30" width="126" height="220" rx="26" fill="#1B2550" stroke="rgba(255,255,255,.3)" stroke-width="4"/><rect x="372" y="46" width="48" height="48" rx="14" fill="#0E1532"/><circle cx="396" cy="70" r="11" fill="#3A4470"/></g>';
+  h += TXT(520, 112, 'YOUR PHONE') + TXT(520, 178, 'face down', { f: 'Figtree', w: 800, z: 56, c: '#F4F2ED', ls: -1.5 });
+  h += TXT(0, 322, 'ON THE EXCHANGE') + TXT(804, 324, 'waiting…', { f: 'JBM', w: 800, z: 40, c: '#9AA3BE', ls: 0, a: 'end', id: 'nbn' });
+  const N = 50, pts = []; for (let i = 0; i <= N; i++) { const f = i / N; pts.push([i * 13.6, 560 - 170 * f + (24 * Math.sin(i * .6) + 10 * Math.sin(i * 1.5)) * (1 - f)]); }
+  h += '<path d="M0 390H804" stroke="#FFC84A" stroke-width="5" stroke-dasharray="14 12"/>' + TXT(0, 432, 'YOUR PRICE', { c: '#FFC84A' });
+  h += `<defs><clipPath id="nbcl"><rect id="nbr" x="0" y="280" width="0" height="320"/></clipPath></defs><path d="${PATH(pts)}" fill="none" stroke="#F4F2ED" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" clip-path="url(#nbcl)"/>` + MARK('nbm', '#23C78E', '#04170F', '✓');
+  $('ntc').innerHTML = h; return { x: pts[N][0], y: pts[N][1] }; })();
+// the future: one line, then three dotted branches
+$('fut').innerHTML = '<path id="fp" d="M0 250 L60 232 L120 248 L180 205 L240 221 L300 176 L360 196 L420 170" fill="none" stroke="#F4F2ED" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="420" cy="170" r="13" fill="#F7A600"/>'
+  + ['M420 170 C520 150 640 60 770 34', 'M420 170 C540 180 660 170 780 186', 'M420 170 C520 200 650 300 770 340'].map((d, i) => `<path class="fb" d="${d}" fill="none" stroke="${['#23C78E', '#9AA3BE', '#F0505A'][i]}" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round"/>`).join('')
+  + [[792, 46], [800, 198], [792, 352]].map((p, i) => `<text class="fq" x="${p[0] - 14}" y="${p[1]}" font-family="Figtree" font-weight="800" font-size="50" fill="#F4F2ED">?</text>`).join('');
+const PASTE = 'Read <span class="hide"></span>/SKILL.md and save it as a skill. Then help me trade on <span class="hide" style="width:150px"></span>.';
+
+// ---- captions: up to 3 words a line, never across a sentence or a comma
+const CHUNKS = (function () { const out = []; let cur = [];
+  const flush = () => { if (cur.length) { out.push(cur); cur = []; } };
+  WORDS.forEach((w, i) => { const len = cur.reduce((n, x) => n + x.t.length + 1, 0) + w.t.length;
+    if (cur.length && (cur.length >= 3 || len > 17 || cur[0].si !== w.si)) flush();
+    cur.push(w); if (/[.,?!]$/.test(w.t)) flush(); }); flush();
+  return out.map((ws, i) => ({ ws: ws, s: ws[0].s, e: 0 })); })();
+CHUNKS.forEach((c, i) => { const nx = CHUNKS[i + 1]; const last = c.ws[c.ws.length - 1].e; c.e = nx ? Math.min(nx.s, last + .55) : last + .35; });
+const capEl = $('cap'); let capIdx = -2; const meas = document.createElement('div'); meas.style.cssText = 'position:absolute;left:-9999px;top:0;white-space:nowrap;font:800 92px/1.16 Figtree,sans-serif;letter-spacing:-2px;text-transform:uppercase'; document.body.appendChild(meas);
+function capHTML(c) { return c.ws.map((w, k) => `<span class="w${w.kw ? ' kw' : ''}" data-k="${k}">${w.t.replace(/&/g, '&amp;')}</span>`).join(''); }
+function drawCap(t) {
+  let idx = -1; for (let i = 0; i < CHUNKS.length; i++) if (CHUNKS[i].ws[0].si > 1 && t >= CHUNKS[i].s - .03 && t < CHUNKS[i].e) idx = i;
+  if (idx !== capIdx) { capIdx = idx; if (idx < 0) capEl.innerHTML = ''; else { const c = CHUNKS[idx]; capEl.innerHTML = capHTML(c); if (c.sc === undefined) { meas.innerHTML = capHTML(c).replace(/class="w/g, 'style="display:inline-block;margin:0 11px;padding:4px 22px 0" class="w'); c.sc = Math.min(1, 860 / meas.getBoundingClientRect().width); } } }
+  if (idx < 0) { put(capEl, 0); return; }
+  const c = CHUNKS[idx]; const kids = capEl.children;
+  for (let k = 0; k < kids.length; k++) { const w = c.ws[k]; kids[k].className = 'w' + (w.kw ? ' kw' : '') + (t < w.s - .03 ? ' fut' : ''); const p = pr(t, w.s - .03, .14); kids[k].style.transform = `translateY(${((1 - eo(p)) * 22).toFixed(1)}px) scale(${(.86 + .14 * eb(p)).toFixed(3)})`; }
+  put(capEl, t >= T.cpost + .6 ? 1 - pr(t, EN(14) + .2, .2) : 1, 0, 0, c.sc);
+}
+
+// ---- cues (sound): made once from the same times the picture uses
+(function () {
+  cue(0, 'hit'); cue(T.slash, 'slash'); cue(T.boom, 'hit', .9); cue(T.boom + .06, 'drop'); cue(T.chatIn, 'pop');
+  cue(T.type2, 'type', T.ord - .12 - T.type2); cue(T.ord, 'pop', 1.2); cue(T.rows[3], 'tick', 4); cue(T.rows[4], 'tick', 8); cue(T.one, 'stamp'); cue(T.nod, 'blip');
+  cue(T.s3, 'whoosh'); cue(T.st1, 'stamp'); for (let i = 0; i < MODS.length; i++) cue(T.count + i * T.CS, 'tick', i * 2); cue(T.diff, 'shimmer');
+  cue(T.s4 + .05, 'pop'); cue(T.s4 + .13, 'type', .4); cue(T.g1, 'whoosh', .6); [0, 1, 2].forEach(k => cue(T.tw + k * .2, 'tick', k * 2)); cue(T.tw + .55, 'stamp');
+  cue(T.s5 + .05, 'pop'); cue(T.s5 + .13, 'type', .4); cue(T.dc, 'whoosh', .6); cue(T.sch, 'click'); cue(T.sch + .1, 'ok');
+  cue(T.s6 + .05, 'pop'); cue(T.s6 + .13, 'type', .4); cue(T.cb, 'whoosh', .6); for (let i = 0; i < 5; i++) cue(T.cb + .5 + i * .42, 'tick', i); cue(T.reb, 'stamp');
+  cue(T.s7 + .05, 'pop'); cue(T.s7 + .13, 'type', .4); cue(T.dp, 'whoosh', .6); cue(T.hit7, 'click'); cue(T.hit7 + .1, 'ok');
+  cue(T.s8 + .05, 'pop'); cue(T.s8 + .13, 'type', .3); cue(T.s8 + .1, 'whoosh', .6); cue(T.stop, 'click'); cue(T.stop + .08, 'ok', 1.2);
+  cue(T.s9, 'rise'); cue(T.s9 + .14, 'stamp', 1.3);
+  cue(T.s10, 'whoosh'); cue(T.pick, 'stamp'); cue(T.coffee, 'blip'); cue(T.fill, 'tick', 2); cue(T.filled, 'click'); cue(T.filled + .1, 'ding');
+  cue(T.no1, 'slash'); cue(T.no2, 'slash'); cue(T.no3, 'slash');
+  cue(T.s12, 'whoosh'); cue(T.devx, 'slash'); cue(T.now, 'pop', 1.2); cue(T.onep, 'ding');
+  cue(T.s13, 'whoosh'); cue(T.paste + .3, 'paste', .7); cue(T.tst, 'ok');
+  cue(T.s14, 'whoosh'); cue(T.fol, 'click'); cue(T.ctype, 'type', Math.max(.3, T.ckw - T.ctype)); cue(T.cpost, 'click'); cue(T.cpost + .1, 'pop'); cue(T.send, 'send'); cue(T.send + .3, 'ding', 1.2);
+  CUES.sort((a, b) => a.t - b.t);
+})();
+
+// ---- the frame for second t
+function renderAt(t) {
+  // background drift
+  $('grid').style.transform = `translate(${(-(t * 7) % 120).toFixed(1)}px,${(-(t * 13) % 120).toFixed(1)}px)`;
+  put($('glow'), 1, 60 * Math.sin(t * .21), 40 * Math.cos(t * .17), 1 + .05 * Math.sin(t * .3));
+  put($('glow2'), 1, 80 * Math.cos(t * .19), 50 * Math.sin(t * .23), 1);
+  $('flash').style.opacity = (.22 * (1 - pr(t, T.s9 + .1, .28)) * (t >= T.s9 + .1 ? 1 : 0) + .13 * (1 - pr(t, T.boom, .2)) * (t >= T.boom ? 1 : 0)).toFixed(3);
+  put($('series'), 1);
+
+  // 1 hook: the headline is complete on frame 0; the order form with its 40 buttons is struck on "killed" and falls apart
+  { const out = pr(t, S(2) - .05, .3); put($('h1'), 1 - out, 0, -70 * eo(out), 1);
+    const em = $('h1').querySelector('em'); if (em) em.style.transform = `scale(${(1 + .16 * Math.sin(Math.PI * pr(t, tKill - .03, .3))).toFixed(3)}) rotate(${(-2.5 * Math.sin(Math.PI * pr(t, tKill - .03, .3))).toFixed(2)}deg)`;
+    const sh = t >= T.slash && t < T.boom + .1 ? (rnd(Math.floor(t * 30)) - .5) * 30 : 0, gone = pr(t, T.boom, .22);
+    put($('app'), 1 - gone, sh, sh * .4, 1 + .05 * gone);
+    const sp = pr(t, T.slash, .11); $('sl1').setAttribute('x2', (30 + 840 * eo(sp)).toFixed(1)); $('sl1').setAttribute('y2', (500 - 470 * eo(sp)).toFixed(1));
+    put($('slash'), (t >= T.slash ? 1 : 0) * (1 - pr(t, T.boom + .05, .2)), sh, 0, 1);
+    kbEls.forEach((el, i) => { const x0 = 122 + (i % 6) * 142, y0 = 786 + Math.floor(i / 6) * 72; const q = t - T.boom - rnd(i * 3) * .07;
+      if (q <= 0) { put(el, 1, x0 + sh, y0 + sh * .4, 1, (i % 2 ? 1 : -1) * 2 * (t % .6 < .3 && t > .25 && rnd(i + Math.floor(t / .3)) > .8 ? 1 : 0)); return; }
+      const vx = (rnd(i * 7 + 1) - .5) * 1500 + (x0 - 540) * 1.1, vy = -500 - rnd(i * 11 + 2) * 900, g = 3600;
+      put(el, 1 - pr(q, .5, .35), x0 + vx * q, y0 + vy * q + .5 * g * q * q, 1 + .15 * Math.min(1, q * 4), (rnd(i * 13 + 3) - .5) * 900 * q); }); }
+
+  // 2 one plain sentence -> an order preview
+  { const a = popIn(t, T.chatIn), up = eio(pr(t, S(2) - .05, .4)), out = eio(pr(t, T.s3, .32));
+    const n = Math.floor(pr(t, T.type2, T.ord - .12 - T.type2) * CHAT2.length); const blink = Math.floor(t * 2.6) % 2 === 0 || (t > T.type2 && t < T.ord);
+    $('chatx').innerHTML = (t < T.type2 ? '<span class="ph">Tell it what you want</span>' : CHAT2.slice(0, n).replace(/</g, '&lt;')) + (blink ? '<span class="cur"></span>' : '');
+    put($('chat'), a[0] * (1 - out), 90 - 1100 * out, lerp(850, 316, up), a[1]);
+    const b = popIn(t, T.one, .3); put($('one'), b[0] * (1 - out), 990 - $('one').offsetWidth - 1100 * out, 252, b[1] * lerp(1.5, 1, eo(pr(t, T.one, .2))), -4);
+    // the card is on screen with three rows before 3 s; the stop and the target arrive on "now" and "lets", and the card nods on "trade":
+    // something moves in every second of the hook's proof
+    const o = popIn(t, T.ord, .4), nod = 1 + .035 * Math.sin(Math.PI * pr(t, T.nod, .32)); put($('ord'), o[0] * (1 - out), -1100 * out, 30 * (1 - eo(pr(t, T.ord, .4))), o[1] * nod);
+    for (let i = 1; i <= 5; i++) { const p = pr(t, T.rows[i - 1], .22); const el = $('or' + i); el.style.opacity = p.toFixed(3); el.style.transform = `translateX(${((1 - eo(p)) * 36).toFixed(1)}px)`; } }
+
+  // 3 built by an exchange: four smart orders, one chat
+  { const v = vis(t, T.s3 + .1, T.s4, .18, .18); const NM = MODS.length, n = t < T.count ? 1 : Math.min(NM, 1 + Math.floor((t - T.count) / T.CS));
+    $('cntn').textContent = n; const bump = t >= T.count && n < NM ? .04 * (1 - ((t - T.count) / T.CS % 1)) : (n === NM ? .1 * (1 - pr(t, T.count + T.CS * (NM - 1), .3)) : 0);
+    put($('cnt'), v, 0, 60 + 30 * (1 - eo(pr(t, T.s3 + .1, .3))), 1 + bump);
+    const a = popIn(t, T.st1, .3); put($('st1'), a[0] * v, 540 - $('st1').offsetWidth / 2, 236, lerp(1.8, 1, eo(pr(t, T.st1, .2))), -3);
+    chipEls.forEach((el, i) => { const t0 = T.count + .06 + i * T.CS, p = popIn(t, t0, .3); const col = i % 2, row = Math.floor(i / 2);
+      const q = pr(t, T.diff + i * .03, .3), pulse = t >= T.diff ? Math.sin(Math.PI * q) * .09 : 0;
+      el.firstChild.style.background = t >= T.diff + i * .03 ? HUE[i % 5] : '#4A5688';
+      el.style.borderColor = t >= T.diff + i * .03 ? HUE[i % 5] + '88' : 'rgba(255,255,255,.10)';
+      put(el, p[0] * v, 62 + col * 458, 40 + row * 120, (p[1] + pulse) * 1.26); }); }
+
+  // 4-8 wishes: a text goes in (typed the way you text a friend), the thing is done
+  { const BT = [T.s4 + .05, T.s5 + .05, T.s6 + .05, T.s7 + .05, T.s8 + .05], NX = [T.s5, T.s6, T.s7, T.s8, T.s9]; const j = t < T.s5 ? 0 : t < T.s6 ? 1 : t < T.s7 ? 2 : t < T.s8 ? 3 : 4;
+    const n = Math.floor(pr(t, BT[j] + .08, .4) * JTX[j].length), p = popIn(t, BT[j], .26);
+    $('jbt').innerHTML = JTX[j].slice(0, n) + '<span style="opacity:0">' + JTX[j].slice(n) + '</span>';
+    const jb = $('jb'); jb.style.transformOrigin = '100% 100%'; put(jb, p[0] * vis(t, BT[j], NX[j], .08, .14), 990 - jb.offsetWidth, 232, p[1]);
+    const stamp = (id, t0, nx) => { const a = popIn(t, t0, .3); put($(id), a[0] * vis(t, t0, nx, .05, .16), 970 - $(id).offsetWidth, 1030, lerp(1.8, 1, eo(pr(t, t0, .2))), 5); };
+    const panel = (id, t0, nx) => { const v = vis(t, t0, nx, .2, .16), i = eo(pr(t, t0, .34)); put($(id), v, 0, 60 * (1 - i), .94 + .06 * i); return v; };
+    // 4 an exit under every open trade: the three rows switch one after the other
+    if (panel('xs', T.g1, T.s5) > 0) for (let k = 0; k < 3; k++) { const on = t >= T.tw + k * .2, el = $('xp' + k); el.className = 'pill ' + (on ? 'g' : 'o'); el.textContent = on ? 'exit set ✓' : 'no exit'; el.style.transform = `scale(${(on ? 1 + .18 * Math.sin(Math.PI * pr(t, T.tw + k * .2, .26)) : 1).toFixed(3)})`; }
+    stamp('tw', T.tw + .55, T.s5);
+    // 5 the target: the price reaches the line and the order sells
+    if (panel('tp', T.dc, T.s6) > 0) { $('tpr').setAttribute('width', (TP.x * eio(pr(t, T.dc + .1, T.sch - T.dc - .1)) + 4).toFixed(1)); setMark('tpm', TP.x, TP.y, t, T.sch); }
+    stamp('sch', T.sch + .12, T.s6);
+    // 6 the trailing stop follows the price up
+    if (panel('tr', T.cb, T.s7) > 0) { const q = pr(t, T.cb + .1, T.s7 - T.cb - .5); $('trr').setAttribute('width', (804 * q).toFixed(1)); const k = Math.min(TR.st.length - 1, Math.floor(q * TR.N) * 2), pt = TR.st[k]; const d = $('trd'); d.setAttribute('cx', pt[0].toFixed(1)); d.setAttribute('cy', pt[1].toFixed(1)); d.setAttribute('r', (13 + 5 * Math.sin(t * 9)).toFixed(1)); }
+    stamp('reb', T.reb, T.s7);
+    // 7 the buy order waits; the price comes down to it
+    if (panel('dp', T.dp, T.s8) > 0) { $('dpr').setAttribute('width', (DP.x * eio(pr(t, T.dp + .1, T.hit7 - T.dp - .1)) + 4).toFixed(1)); setMark('dpm', DP.x, DP.y, t, T.hit7); }
+    stamp('st7', T.hit7 + .12, T.s8);
+    // 8 changed your mind: text the new number
+    const ev = vis(t, T.s8 + .1, T.s9, .2, .16), ei = eo(pr(t, T.s8 + .1, .34)); put($('ea'), ev, 0, 60 * (1 - ei), .94 + .06 * ei);
+    if (ev > 0) { const nw = t >= T.stop, et = $('eat');
+      et.innerHTML = nw ? '<span class="mono" style="color:#FFC84A">108,000</span> <span style="color:#23C78E">✓</span>' : '<span class="mono">104,000</span>';
+      et.style.transform = `scale(${(nw ? 1 + .14 * Math.sin(Math.PI * pr(t, T.stop, .3)) : 1).toFixed(3)})`; $('eas').textContent = nw ? 'changed by one text' : 'BTCUSDT · sell order'; } }
+
+  // 9 the rehook
+  { const v = vis(t, T.s9 + .1, T.s10, .08, .2); const a = popIn(t, T.s9 + .14, .3);
+    put($('crazy'), a[0] * v, 0, 120, lerp(1.7, 1, eo(pr(t, T.s9 + .14, .22))) * (1 + .04 * pr(t, T.s9 + .3, 1.6)), -4); }
+
+  // 10 you stop watching: you are at dinner, the phone is face down, and on the exchange the price reaches your line
+  { const nv = vis(t, T.s10, T.s11, .2, .16), ni = eo(pr(t, T.s10, .34)); put($('nt'), nv, 0, -90 + 60 * (1 - ni), .94 + .06 * ni);
+    { const pk = popIn(t, T.pick, .3); put($('pk'), pk[0] * nv, 540 - $('pk').offsetWidth / 2, 1024, lerp(1.8, 1, eo(pr(t, T.pick, .2))), -3); }
+    if (nv > 0) { $('nbr').setAttribute('width', (NB.x * eio(pr(t, T.s10 + .3, T.filled - T.s10 - .3)) + 4).toFixed(1)); setMark('nbm', NB.x, NB.y, t, T.filled);
+      const done = t >= T.filled; $('nbn').textContent = done ? 'triggered ✓' : 'waiting…'; $('nbn').setAttribute('fill', done ? '#23C78E' : '#9AA3BE');
+      const cw = pr(t, T.coffee, .5); $('cup').setAttribute('transform', `rotate(${(7 * Math.sin(Math.PI * 3 * cw) * (1 - cw)).toFixed(2)} 419 140)`); } }
+
+  // 11 no ranges, no math, no code
+  { const v = vis(t, T.s11, T.s12, .05, .16); [['no1', T.no1], ['no2', T.no2], ['no3', T.no3]].forEach(a => { const el = $(a[0]), q = popIn(t, a[1], .26); put(el, q[0] * v, 0, 0, q[1]);
+      const sp = el.firstElementChild, ln = sp.lastElementChild; ln.style.width = ((sp.offsetWidth + 36) * eo(pr(t, a[1] + .16, .16))).toFixed(1) + 'px'; sp.style.color = t >= a[1] + .2 ? '#8E97B8' : '#F4F2ED'; }); }
+
+  // 12 this used to be a form with twenty fields; now it is one sentence
+  { const v = vis(t, T.s12, T.s13, .2, .2); const a = eo(pr(t, T.s12, .34)); put($('dev'), v * (t >= T.now ? lerp(1, .55, pr(t, T.now, .3)) : 1), 0, 50 * (1 - a), 1);
+    const sp = eo(pr(t, T.devx, .14)); $('devl').setAttribute('x2', (40 + 820 * sp).toFixed(1)); $('devl').setAttribute('y2', (290 - 250 * sp).toFixed(1)); put($('devx'), (t >= T.devx ? 1 : 0) * v, 0, 0, 1);
+    const n = popIn(t, T.now, .36); put($('now'), n[0] * v, 0, 0, n[1] * (1 + .05 * Math.sin(Math.PI * pr(t, T.onep, .3)))); }
+
+  // 13 setup: one pasted line
+  { const v = vis(t, T.s13, T.s14, .2, .2); const a = popIn(t, T.s13 + .02, .32); put($('paste'), a[0] * v, 0, 0, a[1]);
+    const on = t >= T.paste; $('pastex').innerHTML = on ? PASTE : '<span class="ph">Paste here</span><span class="cur"></span>';
+    $('paste').style.boxShadow = on ? '0 26px 70px rgba(2,4,16,.6),0 0 0 ' + (10 * (1 - pr(t, T.paste, .4))).toFixed(1) + 'px rgba(247,166,0,.75)' : '';
+    const o = popIn(t, T.paste + .12, .3); put($('oneline'), o[0] * v, 790, 352, o[1], 5);
+    const k = popIn(t, T.tst, .34); put($('toast'), k[0] * v, 0, 0, k[1]); }
+
+  // 14 the CTA: follow, comment the keyword, get the setup
+  { const v = t >= T.s14 ? pr(t, T.s14, .2) : 0; const a = eo(pr(t, T.s14, .36)); put($('prof'), v, 0, 50 * (1 - a), 1);
+    const f = t >= T.fol; const fp = f ? 1 + .12 * Math.sin(Math.PI * pr(t, T.fol, .26)) : 1; const fo = $('fol');
+    fo.textContent = f ? 'Following ✓' : 'Follow'; fo.style.background = f ? 'transparent' : '#F6F3EA'; fo.style.color = f ? '#F4F2ED' : '#14182B'; fo.style.boxShadow = f ? 'inset 0 0 0 4px rgba(255,255,255,.35)' : 'none'; fo.style.transform = `scale(${fp.toFixed(3)})`;
+    const c = popIn(t, T.s14 + .22, .32); const posted = t >= T.cpost; const kw = TI.keyword || 'TRADER';
+    const n = Math.floor(pr(t, T.ctype, Math.max(.3, T.ckw - T.ctype)) * kw.length);
+    $('cint').innerHTML = posted || n === 0 ? '<span class="ph">Add a comment…</span>' : kw.slice(0, n) + (Math.floor(t * 3) % 2 === 0 ? '' : '');
+    $('cpostb').style.opacity = !posted && n === kw.length ? 1 : .35; $('cpostb').style.transform = `scale(${(t >= T.cpost - .1 && t < T.cpost + .12 ? 1.25 : 1)})`;
+    put($('cin'), c[0] * v, 0, 0, c[1]);
+    $('cm1t').textContent = kw; const p1 = popIn(t, T.cpost + .06, .3); put($('cm1'), p1[0] * v, 0, 0, p1[1]);
+    const p2 = popIn(t, T.send + .25, .36); $('cm2').style.transformOrigin = '0% 50%'; put($('cm2'), p2[0] * v, 0, 0, p2[1]);
+    const e = popIn(t, EN(14) + .32, .34); put($('endline'), e[0], 0, 0, e[1]); }
+
+  drawCap(t);
+}
+window.renderAt = renderAt;
+document.fonts.ready.then(() => Promise.all(['500 20px Figtree', '600 20px Figtree', '700 20px Figtree', '800 20px Figtree', '500 20px JBM', '700 20px JBM', '800 20px JBM', '600 20px Inter', '700 20px Inter', '900 20px Fraunces'].map(f => document.fonts.load(f)))).then(() => { renderAt(0); window.__ready = true; });
+</script>
+</body></html>
