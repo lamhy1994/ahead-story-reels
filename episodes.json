@@ -1772,7 +1772,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-11",
-  "posted": null,
+  "posted": "2026-12-11",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1781,6 +1781,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgyPPNEAKtn/",
+  "length_s": 48.0,
+  "wpm": 158,
+  "lesson": "You're not bad at guessing. The jar is just that good. Before your next trade: what do you know that the crowd doesn't?",
+  "pointer": false,
+  "sources": [
+   "K. F. Wallis, 'Revisiting Francis Galton's Forecasting Competition', Statistical Science 29(3), 2014, pp. 420-424 (https://arxiv.org/pdf/1410.3989): 787 usable guesses of the ox's weight (13 of about 800 cards rejected); the ox 1,197 lb (Galton printed 1,198, a transcription error); the mean of the guesses 1,197 lb ('The Ballot-Box', Nature, 28 Mar 1907: 'the correct mean of all the figures as 1197 pounds'); median 1,208 lb, quartiles 1,162 and 1,236 lb",
+   "Galton, 'Vox Populi', Nature 75, 7 Mar 1907 (via Wallis); The Marginalian, 6 Aug 2012 (https://www.themarginalian.org/2012/08/06/wisdom-of-crowds/, quoting Surowiecki: eight hundred people, the crowd guessed 1,197 lb); Futility Closet, 31 Dec 2014 (https://www.futilitycloset.com/2014/12/31/the-wisdom-of-the-crowd/): about 800 tickets, Plymouth",
+   "Michael Mauboussin, Tim Ferriss Show #659 transcript, 3 Mar 2023 (https://tim.blog/2023/03/03/michael-mauboussin-transcript/): his class's jelly-bean jar every year, the collective guess usually 2-10% off, a random individual about 50%; Treynor 'was trying to explain market efficiency through this wisdom of crowds'",
+   "Barber, Lee, Liu & Odean, 'The cross-section of speculator skill: Evidence from day trading', Journal of Financial Markets 18, 2014, pp. 1-24 (https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html): Taiwan 1992-2006, 'Less than 1% of the day trader population is able to predictably and reliably earn positive abnormal returns net of fees'; restated in Barber, Lee, Liu, Odean & Zhang, 'Learning Fast or Slow' (2018)",
+   "odds.py: the made-up jar at our fair (1,140 beans, 27 guesses, everyone's average 1,164, your guess 1,800) and a simulation (60 guessers, a typical single miss of 48%: the average misses by about 8%)"
+  ]
  }
 ]

@@ -1080,3 +1080,34 @@ export function dog(col = 0xB07A4E) {
   b.box(0.22, 0.05, 0.05, col, -0.38, 0.55, 0, 0, 0, 0.7);
   return b.mesh();
 }
+
+// ───────── a country fair (episode 62): an ox for a weight-guessing pen, a string of bunting, a glass sweet jar full of jelly beans
+export function ox(col = 0x8A5A3A) {                                          // origin at ground centre, facing +x, about 2.9 m long and 1.8 m tall
+  const b = new GB(), dk = 0x4A3020, hoof = 0x2A2220, horn = 0xF2EAD6, pink = 0xE8B8A8;
+  b.box(2.2, 1.0, 0.95, col, 0, 1.15, 0); b.box(0.9, 0.95, 1.0, col, 0.72, 1.24, 0); b.box(0.5, 0.4, 0.5, col, 1.1, 1.5, 0);     // body, shoulders, neck
+  b.box(0.62, 0.6, 0.58, col, 1.42, 1.42, 0); b.box(0.34, 0.36, 0.5, pink, 1.8, 1.24, 0);                                       // head, muzzle
+  b.box(0.04, 0.06, 0.1, 0x3A2020, 1.98, 1.27, 0.1); b.box(0.04, 0.06, 0.1, 0x3A2020, 1.98, 1.27, -0.1);                         // nostrils
+  for (const s of [-1, 1]) { b.box(0.1, 0.1, 0.06, 0x1C1C22, 1.6, 1.56, s * 0.29); b.box(0.12, 0.08, 0.06, 0xFFFFFF, 1.57, 1.57, s * 0.3);   // eyes
+    b.cone(0.085, 0.5, 6, horn, 1.38, 1.86, s * 0.42, s * 1.05, 0, 0.25); b.box(0.08, 0.18, 0.3, dk, 1.3, 1.62, s * 0.4, s * 0.5, 0, 0); }   // horns, ears
+  for (const [x, z] of [[0.75, 0.3], [0.75, -0.3], [-0.8, 0.3], [-0.8, -0.3]]) { b.box(0.2, 0.7, 0.2, col, x, 0.35, z); b.box(0.22, 0.1, 0.22, hoof, x, 0.05, z); }
+  b.box(0.06, 0.7, 0.06, dk, -1.12, 1.0, 0, 0, 0, -0.25); b.ball(0.09, 0, dk, -1.2, 0.62, 0);                                    // tail
+  b.box(1.0, 0.12, 0.97, 0xF2E8D8, -0.25, 1.62, 0); b.box(0.5, 0.5, 0.97, 0xF2E8D8, 0.2, 0.92, 0);                                // pale patches
+  return b.mesh();
+}
+export function bunting(a, c, n = 14, sag = 0.5, cols = [0xE0342C, 0xF7D24A, 0x3FA7E0, 0x4CC38A, 0xE8508A, 0xF2EEE2]) {   // a string from point a to point c with n flags
+  const b = new GB(), d = [c[0] - a[0], c[1] - a[1], c[2] - a[2]], L = Math.hypot(d[0], d[2]), ry = -Math.atan2(d[2], d[0]);
+  for (let i = 0; i <= n; i++) { const u = i / n, x = a[0] + d[0] * u, z = a[2] + d[2] * u, y = a[1] + d[1] * u - sag * Math.sin(Math.PI * u);
+    if (i < n) { const u2 = (i + 1) / n, y2 = a[1] + d[1] * u2 - sag * Math.sin(Math.PI * u2); b.box(L / n * 1.02, 0.02, 0.02, 0xEDEDED, x + d[0] / n / 2, (y + y2) / 2, z + d[2] / n / 2, 0, ry, Math.atan2(y2 - y, L / n)); }
+    if (i > 0 && i < n) b.add(new THREE.ConeGeometry(0.17, 0.34, 3), cols[i % cols.length], M(x, y - 0.18, z, Math.PI, ry, 0, 1, 1, 0.12)); }
+  return b.mesh();
+}
+export function beanJar(R = 0.55, H = 1.25, seed = 62) {                    // origin at the jar's base; a glass jar, a red lid, about 500 beans inside
+  const g = new THREE.Group(), b = new GB(), r = rng(seed), cols = [0xE0342C, 0xF7D24A, 0x3FA7E0, 0x4CC38A, 0xE8508A, 0xFF8A2A, 0x8A5CD6, 0xF2EEE2];
+  for (let i = 0; i < 520; i++) { const a = r() * Math.PI * 2, rr = Math.sqrt(r()) * (R - 0.07), y = 0.06 + r() * (H * 0.86);
+    b.add(new THREE.IcosahedronGeometry(0.05, 0), cols[i % cols.length], M(Math.cos(a) * rr, y, Math.sin(a) * rr, r() * 3, r() * 3, 0, 1.35, 0.8, 0.8)); }
+  b.cyl(R + 0.02, R + 0.02, 0.05, 20, 0xDDE6EC, 0, 0.025, 0);                                              // the glass base
+  b.cyl(R * 0.92, R * 0.92, 0.18, 20, 0xD8302C, 0, H + 0.12, 0); b.cyl(R * 0.96, R * 0.96, 0.05, 20, 0xB8241E, 0, H + 0.03, 0);   // lid
+  g.add(b.mesh());
+  const gl = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 24, 1, true), new THREE.MeshLambertMaterial({ color: 0xDFF3FA, transparent: true, opacity: 0.16, depthWrite: false })); gl.position.y = H / 2; gl.renderOrder = 2; g.add(gl);
+  return g;
+}
