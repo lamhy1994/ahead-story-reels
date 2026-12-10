@@ -1739,7 +1739,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-10",
-  "posted": null,
+  "posted": "2026-12-10",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1748,6 +1748,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgxZ7wpqHmi/",
+  "length_s": 47.7,
+  "wpm": 156,
+  "lesson": "You didn't get better. You just forgot the D's. Before your next trade: check your statement, not your memory.",
+  "pointer": false,
+  "sources": [
+   "Bahrick, Hall & Berger, 'Accuracy and Distortion in Memory for High School Grades', Psychological Science 7(5), 1996; abstract (https://www.psychologicalscience.org/journals/psychological-science/j.1467-9280.1996.tb00372.x/): 'verifying 3,220 high school grades recalled by 99 college students'; 'from 89% for grades of A to 29% for grades of D'; 'Most errors inflated the verified grade'",
+   "Bahrick, Hall & Da Costa, 'Fifty Years of Memory of College Grades: Accuracy and Distortions', Emotion 8(1), 2008 (https://digitalcommons.owu.edu/psyc_pubs/18): 276 alumni recalled 3,025 of 3,967 college grades correctly; 81% of commission errors inflated the actual grade",
+   "Walters & Fernbach, 'Investor memory of past performance is positively biased and predicts overconfidence', PNAS 118(36), 2021 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8433511): study 2, average return from memory 29.6% against 21.6% on statements; 'more likely to recall winners than losers'; 'larger memory biases were associated with greater overconfidence and trading frequency'",
+   "CU Boulder Today, 7 Sep 2021 (https://www.colorado.edu/today/2021/09/07/overconfidence-bad-your-wealth) and INSEAD news, 7 Sep 2021 (https://www.insead.edu/news/insead-research-overconfident-investor-trust-memory-can-result-bad-investments): investors remember winning investments more than losing ones; overconfidence fell when investors saw their true past returns"
+  ]
  }
 ]

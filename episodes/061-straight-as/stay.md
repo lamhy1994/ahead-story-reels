@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | Class reunion, and everyone at your table got straight |  | Frame 0: the courtyard under the ★ REUNION ★ banner, the class photo on the school's screen, A bubbles already over heads; more pop, at 1.5 s an A lands on every face in the photo and on the rest of the crowd; at 2.1 s the camera swoops to your table as your three friends' A's pop | Why is everyone at this party an A student? Which one is you (the amber one with the YOU tag)? |  |
+| 3–6 s | hook | A's. You remember your trades the same way. |  | your own bubble pops (an A, with 'you' on it); at 4.1 s the camera flies to the school's screen, which now shows a trading chart; chip 'same thing · your trades' | What do school grades have to do with my trades? (the turn makes no sense yet) |  |
+| 6–9 s | lock | Here's why. Researchers checked thousands |  | the screen turns into a REPORT CARD and six remembered A's pop down a column; at 8.1 s the chip 'one study · 3,220 grades' and a counter start climbing | What did they find when they checked the grades? |  |
+| 9–12 s | body1 | of remembered grades against the real ones. |  | the counter reaches 3,220; at 10.7 s the REAL column fills (A, B, D, A, C, D) and each wrong A is struck through | Payoff: memory was wrong. How often, and which way? |  |
+| 12–15 s | body1 | The A's came back right nine times in ten. The D's, | dense (11 words) | the camera rises over the tables and the panel slides in: nine of ten amber dots fill for the A's; at 14.7 s red D bubbles appear over a table of classmates | The A's were remembered. What happened to the D's? | dense: the two sentences are one contrast (A's against D's) carried by one panel, so there is one thing to read; kept |
+| 15–18 s | body1 | three in ten. And most mistakes moved a grade up. |  | three red dots fill for the D's, then the other seven turn into amber up-arrows while the D bubbles over four classmates flip up to C and B with an arrow | Payoff: the D's were moved up. Now what does that do to my trades? |  |
+| 18–21 s | body1 | Your trades get the same edit. The winning trades |  | back on the school's screen: YOUR TRADES, twenty green and red tiles pop one by one; chip 'your trades · same edit'; the green tiles start to glow | Which of my trades will my memory keep? |  |
+| 21–24 s | body1 | stay sharp. The losing ones fade. But |  | the green tiles glow, then at 22.9 s the red ones fade to shadows and the title becomes YOUR TRADES · REMEMBERED; chip 'the losses fade' | Payoff: the losses vanish. 'But' opens the next question |  |
+| 24–27 s | rehook | remembering winning feels like proof you're good. |  | the camera flies down to you; at 25.5 s a gold star pops over your head; chip 'feels like proof' | Is it proof? (the rehook: it feels like proof and is not) |  |
+| 27–30 s | rehook | In one study, investors remembered their trades making |  | the camera lifts over the courtyard; the panel 'one study · investors' average return' slides in; at 29.9 s the amber REMEMBERED bar fills to 30% | They remembered 30%. What did their statements say? |  |
+| 30–33 s | body2 | 30%. Their statements said 22%. |  | the white STATEMENTS bar fills only to 22%, a clear step shorter than the amber one | Payoff: the number that teaches (30 against 22). What does the gap do? |  |
+| 33–36 s | body2 | And the bigger the gap, the more they traded. |  | 'the gap: 8 points' appears; the camera drops in among the tables; phones light up and green and red trade tickets fly up, faster and faster | Payoff: a bigger gap, more trading. So what about me? |  |
+| 36–39 s | body2 | A remembered A is harmless. A remembered win places |  | back at your table: your friends' A bubbles pop again and they laugh; your own A returns; at 38.4 s your phone lights up | Why is a remembered win not harmless? |  |
+| 39–42 s | lesson | your next trade. Maybe you didn't get better |  | a green 'NEXT TRADE ▸' ticket pops beside you; dusk falls; at 40.8 s the last card arrives: 'Maybe / You didn't get better.' | The felt line starts: is this me? |  |
+| 42–45 s | lesson | at trading. Maybe you just forgot the D's. |  | night; the card's second line 'You just forgot the D's.' fades in; the screen shows the statement again (the red tiles are back); at 43.9 s the A over your head turns into a D | Payoff: the ending lands on you, your own D |  |
+| 45–46 s | lesson | (no words) |  | the check line fades in under the card: 'Before your next trade: check your statement, not your memory.' | The check the viewer can use; the card holds |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45 frames/k`
