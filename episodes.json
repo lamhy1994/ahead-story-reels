@@ -1694,5 +1694,27 @@
    "Chague, De-Losso & Giovannetti, 'Day Trading for a Living?', FEA-USP working paper 2019_47 (IDEAS abstract, read 10 Dec 2026: individuals in the Brazilian equity futures market who began to day trade between 2013 and 2015 and persisted for at least 300 days, '97% of them lost money') https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html ; Quantpedia, 4 Sep 2019 (mini-Ibovespa futures, 19,646 individuals, 1,551 over 300 days, 97% lost money, 17 (1.1%) earned more than the minimum wage) https://quantpedia.com/retail-day-trading-is-an-uphill-battle/ ; Bloomberg via BloombergQuint (1,551 traders, 1.1% above the minimum wage) https://www.bloombergquint.com/onweb/day-traders-in-brazil-study-would-ve-done-better-with-9-to-5-job",
    "The analogy to investors (commentary, not data): Firstlinks, Mariana Araujo, 11 Jul 2014, 'Dive or stay: the biases of goalkeepers and portfolio managers' https://www.firstlinks.com.au/dive-stay-biases-goalkeepers-portfolio-managers ; Wealth Professional, James Burton, 31 Jul 2018, 'Why action bias is a danger for investors' https://www.wealthprofessional.ca/news/industry-news/why-action-bias-is-a-danger-for-investors/245937"
   ]
+ },
+ {
+  "n": 60,
+  "slug": "060-stuck-in-your-head",
+  "title": "Stuck in Your Head",
+  "event": "Evergreen (no news event): a week ago a song was just noise, now you're singing along. The more often we meet something, the more we like it, though we know nothing more about it (the mere exposure effect: in Zajonc's classic test, words in a language people didn't know, shown up to 25 times, were guessed to mean something better the more often they had been seen). Picking coins the same way: the coin you see in your feed every day starts to feel like one you know; in one study, people were more than twice as likely to own shares in the company whose car they drove, and customers picked no better than anyone (Keloharju, Knüpfer & Linnainmaa, Review of Financial Studies 2012).",
+  "story": "a week ago a song was just noise, now you're singing along (the more often you hear it, the more you like it: the mere exposure effect)",
+  "angle": "the coin you see in your feed every day starts to feel like a coin you know, so you buy it (familiarity bias): knowing its name feels like knowing it, but car owners were more than twice as likely to own the carmaker's shares and customers picked no better (Keloharju, Knüpfer & Linnainmaa 2012)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-10",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "clock",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
