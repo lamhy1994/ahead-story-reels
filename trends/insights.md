@@ -47,36 +47,38 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 42 | Everyone's Shortcut | turn | 47.7 | 139 | 12.5 | 26.2 | 31.7 | 37% | 0 | 0 | 1 | 151 |
 | 43 | Just Missed It | turn | 47.7 | 144 | 11.9 | 25.0 | 37.2 | 35% | 0 | 0 | 0 | 143 |
 | 44 | Still in the Pipe | turn | 48.5 | 1309 | 16.8 | 34.6 | 20.6 | 49% | 11 | 0 | 0 | 159 |
-| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 135 |
-| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 127 |
-| 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 119 |
-| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 111 |
-| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 103 |
-| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 95 |
-| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 87 |
-| 52 | Too Small to Count | turn | 47.4 | 439 | 19.4 | 40.9 | 26.6 | 53% | 1 | 0 | 0 | 79 |
-| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 71 |
-| 54 | The Claw | turn | 46.2 | 141 | 11.2 | 24.2 | 36.7 | 34% | 0 | 0 | 0 | 63 |
-| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 55 |
-| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 47 |
-| 57 | The First Bus | turn | 47.3 | 205 | 15.9 | 33.5 | 33.2 | 44% | 0 | 0 | 0 | 39 |
-| 58 | The Neighbour's Cheer | turn | 46.8 | 144 | 13.5 | 29.0 | 34.6 | 39% | 1 | 0 | 0 | 31 |
-| 59 | Down the Middle | turn | 47.4 | 122 | 11.4 | 24.1 | 33.0 | 35% | 0 | 0 | 0 | 23 (too new) |
-| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 15 (too new) |
-| 61 | Straight A's | turn | 47.7 | 19 | 8.1 | 16.9 | 66.7 | 21% | 0 | 0 | 0 | 7 (too new) |
-| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 59 |
-| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 44 |
-| 903 | W3 Claude just killed the price alert | wave | 47.6 | 23 | 2.8 | 5.8 | 76.2 | 4% | 0 | 0 | 0 | 20 (too new) |
+| 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 143 |
+| 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 135 |
+| 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 127 |
+| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 119 |
+| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 111 |
+| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 103 |
+| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 95 |
+| 52 | Too Small to Count | turn | 47.4 | 439 | 19.4 | 40.9 | 26.6 | 53% | 1 | 0 | 0 | 87 |
+| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 79 |
+| 54 | The Claw | turn | 46.2 | 141 | 11.2 | 24.2 | 36.7 | 34% | 0 | 0 | 0 | 71 |
+| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 63 |
+| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 55 |
+| 57 | The First Bus | turn | 47.3 | 205 | 15.9 | 33.5 | 33.2 | 44% | 0 | 0 | 0 | 47 |
+| 58 | The Neighbour's Cheer | turn | 46.8 | 144 | 13.5 | 29.0 | 34.6 | 39% | 1 | 0 | 0 | 39 |
+| 59 | Down the Middle | turn | 47.4 | 122 | 11.4 | 24.1 | 33.0 | 35% | 0 | 0 | 0 | 31 |
+| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 23 (too new) |
+| 61 | Straight A's | turn | 47.7 | 23 | 12.3 | 25.8 | 56.3 | 31% | 0 | 0 | 0 | 15 (too new) |
+| 62 | Guess the Jar | turn | 48.0 | 2 | 1.5 | 3.2 | 100.0 | 0% | 0 | 0 | 0 | 7 (too new) |
+| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 67 |
+| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 52 |
+| 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 28 |
+| 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 3 | 7.6 | 15.4 | 33.3 | 23% | 0 | 0 | 0 | 4 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 31 | 14.7 | 31.2 | 32.8 | 41% | 179 | 122 | 3 | 14 |
+| turn | 32 | 14.6 | 31.0 | 32.8 | 41% | 179 | 122 | 3 | 14 |
 | turn+news | 1 | 20.1 | 40.9 | 25.7 | 53% | 1220 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
-| wave | 2 | 4.7 | 9.7 | 73.0 | 11% | 112 | 2 | 0 | 0 |
+| wave | 3 | 4.0 | 8.4 | 73.0 | 9% | 42 | 2 | 0 | 0 |
 
-As of 11 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 11 Dec 2026 13:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 

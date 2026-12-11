@@ -1,6 +1,6 @@
 # Hook lab: which opening keeps people to 10 seconds
 
-As of 11 Dec 2026 05:52 Malaysia time. 51 Reels scored (36 made by the lab, 19 different openings tried out of 2,016).
+As of 11 Dec 2026 13:53 Malaysia time. 51 Reels scored (37 made by the lab, 19 different openings tried out of 2,016).
 
 **Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 38%** (estimated; 66% get past 3 s, measured).
 
@@ -26,7 +26,7 @@ What the hook says: the card text (if there is a card) and the first spoken sent
 | number | +3 | 2 | 2 | 44% | 72% | +6.2 | 53% |  |
 | question | +2 | 4 | 4 | 41% | 67% | +0.1 | 8% |  |
 | you | +2 | 7 | 7 | 44% | 69% | +2.5 | 16% |  |
-| scene | +0 | 14 | 12 | 44% | 68% | +3.4 | 20% |  |
+| scene | +0 | 15 | 12 | 44% | 68% | +3.4 | 20% |  |
 | whatif | +3 | 6 | 6 | 38% | 68% | -3.6 | – | retired |
 | mystery | +2 | 0 | 0 | – | – | – | – |  |
 | wrong | +1 | 2 | 2 | 33% | 59% | -8.2 | 2% |  |
@@ -39,7 +39,7 @@ What is written on the first frame (it is also the cover).
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
 | card | -3 | 17 | 17 | 38% | 59% | -0.3 | 23% |  |
-| captions | +0 | 21 | 19 | 41% | 67% | +0.3 | 41% |  |
+| captions | +0 | 22 | 19 | 41% | 67% | +0.3 | 41% |  |
 | banner | +4 | 15 | 15 | 41% | 68% | -0.2 | 36% |  |
 
 ## picture
@@ -48,7 +48,7 @@ What the camera shows from frame 0 to 1.5 s. Whatever the level, something moves
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| place | -2 | 23 | 22 | 40% | 61% | +0.3 | 23% |  |
+| place | -2 | 24 | 22 | 40% | 61% | +0.3 | 23% |  |
 | action | +2 | 24 | 23 | 42% | 69% | +0.5 | 31% |  |
 | object | +2 | 2 | 2 | 39% | 62% | -0.7 | 40% |  |
 | person | +1 | 1 | 1 | 23% | 69% | -15.4 | 6% |  |
@@ -61,7 +61,7 @@ What happens at 1.5-3 s.
 |---|---|---|---|---|---|---|---|---|
 | dark | -2 | 16 | 16 | 38% | 59% | -0.5 | 39% |  |
 | world | +1 | 0 | 0 | – | – | – | – |  |
-| event | +1 | 36 | 34 | 41% | 68% | +0.1 | 61% |  |
+| event | +1 | 37 | 34 | 41% | 68% | +0.1 | 61% |  |
 
 ## lock
 
@@ -76,7 +76,7 @@ The lock-in, 3-10 s (sentences 2-3): why the rest is worth watching. It ends on 
 | proof | +0 | 0 | 0 | – | – | – | – |  |
 | yours | +3 | 0 | 0 | – | – | – | – |  |
 | tease | +2 | 0 | 0 | – | – | – | – |  |
-| turn | +0 | 36 | 34 | 41% | 68% | +0.1 | 57% |  |
+| turn | +0 | 37 | 34 | 41% | 68% | +0.1 | 57% |  |
 
 ## CTA test (Keith, 28 Nov 2026: alternate the two for about two weeks)
 
@@ -86,7 +86,7 @@ K = "Comment WORD and I'll reply with the cheat sheet" (even episodes). O = the 
 |---|---|---|---|---|---|
 | K | 0 | | | | |
 | O | 0 | | | | |
-| N (turn format: no CTA) | 35 | 163 | 3 | 0.18 | 16 |
+| N (turn format: no CTA) | 36 | 163 | 3 | 0.18 | 16 |
 | before (one-word poll) | 25 | 134 | 1 | 0.22 | 13 |
 
 The K and O test is paused: since 2026-11-28 every episode is made in the turn format, which has no CTA (Keith). Compare the N row with the rows above.
@@ -95,8 +95,8 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 
 ## The long road
 
-- Views so far: 21,334 of 100,000,000. Followers: 11 of 100,000.
-- Typical Reel now: 141 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 0 of 5.
+- Views so far: 21,348 of 100,000,000. Followers: 11 of 100,000.
+- Typical Reel now: 131 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 0 of 5.
 - At 3 Reels a day, 100 million views in a year needs about 91,000 views a Reel. So the job is not more Reels: it is Reels that Instagram keeps showing, and that starts with the first 10 seconds.
 
 ## To do for the next run
@@ -159,7 +159,8 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 58 | clock | captions | action | event | turn | N | 144 | 65% | 39% |
 | 59 | clock | captions | place | event | turn | N | 122 | 67% | 35% |
 | 60 | clock | banner | action | event | turn | N | 138 | 74% | 31% |
-| 61 | scene | captions | action | event | turn | N | 19 | too new | |
+| 61 | scene | captions | action | event | turn | N | 23 | too new | |
+| 62 | scene | captions | place | event | turn | N | 2 | too new | |
 
 \* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.
 

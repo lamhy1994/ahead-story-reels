@@ -1794,5 +1794,27 @@
    "Barber, Lee, Liu & Odean, 'The cross-section of speculator skill: Evidence from day trading', Journal of Financial Markets 18, 2014, pp. 1-24 (https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html): Taiwan 1992-2006, 'Less than 1% of the day trader population is able to predictably and reliably earn positive abnormal returns net of fees'; restated in Barber, Lee, Liu, Odean & Zhang, 'Learning Fast or Slow' (2018)",
    "odds.py: the made-up jar at our fair (1,140 beans, 27 guesses, everyone's average 1,164, your guess 1,800) and a simulation (60 guessers, a typical single miss of 48%: the average misses by about 8%)"
   ]
+ },
+ {
+  "n": 63,
+  "slug": "063-nobody-called",
+  "title": "Nobody Called",
+  "event": "Evergreen (no news event): you feel your phone buzz in your pocket, check it, and nobody called (phantom vibration: a brain that hates missing a call sets its bar so low that a twitch or a shirt rubbing sets it off)",
+  "story": "you feel your phone buzz and nobody called (phantom vibration: in one hospital two in three staff felt buzzes that never happened; a brain that hates missing a call accepts false alarms)",
+  "angle": "waiting for a breakout, every new high feels like that buzz and you pick up (you buy); but a chart drawn by a coin flip still makes a new one-month high about three days a month, so a new high alone is a buzz a coin could make",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-11",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "question",
+   "text": "banner",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
