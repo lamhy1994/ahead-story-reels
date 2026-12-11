@@ -1839,7 +1839,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-11",
-  "posted": null,
+  "posted": "2026-12-11",
   "format": "turn",
   "open": {
    "words": "you",
@@ -1848,6 +1848,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dgz_kGdTRp6/",
+  "length_s": 48.4,
+  "wpm": 161,
+  "lesson": "Nobody fooled you. Nobody can see that far. Before you trust a price target: how many days away is it?",
+  "pointer": false,
+  "sources": [
+   "NOAA NESDIS, 'How Reliable Are Weather Forecasts?', 26 Aug 2025 (https://www.nesdis.noaa.gov/about/k-12-education/weather-forecasting/how-reliable-are-weather-forecasts): 'a five-day forecast can accurately predict the weather approximately 90 percent of the time', seven-day 'about 80 percent', 'a 10-day—or longer—forecast is only right about half the time'; the same paragraph on NOAA SciJinks (https://scijinks.gov/forecast-reliability)",
+   "Penn State METEO 3, 'Assessing Forecast Accuracy' (https://courses.ems.psu.edu/meteo3/node/2285): 'the further into the future the forecast goes, generally the less accurate it will be'; 'often by 9 or 10 days into the future, forecasts lose skill completely'",
+   "APS News, 'Circa January 1961: Lorenz and the Butterfly Effect', Jan 2003 (https://aps.org/publications/apsnews/200301/history.cfm) and Peter Dizikes, 'When the Butterfly Effect Took Flight', MIT Technology Review, 22 Feb 2011 (https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/): Lorenz rounded .506127 to .506 and the simulated weather came out completely different",
+   "odds.py: independent normal daily log-returns, 3% a day, no trend, 365 days; the best possible target lands within 10% of the price a year later 13.9% of the time (1 in 7.2, exact; simulated 14.1%); a week out 79%, a month 46%; 2% a day 20.7%, 4% a day 10.4%"
+  ]
  }
 ]
