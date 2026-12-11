@@ -1872,7 +1872,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-12",
-  "posted": null,
+  "posted": "2026-12-12",
   "format": "turn",
   "open": {
    "words": "you",
@@ -1881,6 +1881,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg02d3gBew_/",
+  "length_s": 47.5,
+  "wpm": 161,
+  "lesson": "You didn't sell too early. You compared it with gold. Before you call a sale a mistake: what did you know when you sold?",
+  "pointer": false,
+  "sources": [
+   "Medvec, Madey & Gilovich, 'When less is more: counterfactual thinking and satisfaction among Olympic medalists', JPSP 69(4):603-610, 1995 (https://pubmed.ncbi.nlm.nih.gov/7473022/): 1992 Games on TV, bronze medalists judged happier than silver; silver's nearest alternative is gold, bronze's is no medal; ratings via Scientific American (Jason G. Goldman): 7.1 vs 4.8 right after the event, 5.7 vs 4.3 on the podium (not said)",
+   "Hedgcock, Luangrath & Webster, J Exp Psych: General 2021 (doi 10.1037/xge0000992): facial-expression software on medal-stand photos of 413 athletes, 142 events, 67 countries, five Summer Games 2000-2016: bronze more likely to smile than silver (University of Minnesota release via Neuroscience News, 23 Jul 2021; the authors in The Conversation via Medical Xpress, 26 Jun 2024; NPR, 29 Jul 2021)",
+   "Counterpoint, why the hook says 'often': McGraw, Mellers & Tetlock, JESP 41:438-446, 2005 (Sydney 2000 means: gold 7.9, silver 6.6, bronze 6.3; expectations explain the 1992 result better)",
+   "odds.py: daily closes, independent symmetric moves (no trend): P(at least one of the next 7 closes above the day you sold) = 1 - C(14,7)/4^7 = 79.05%, whatever the size of the moves (Sparre Andersen); simulated 79.0% (normal 3% a day), 79.1% (1% a day), 79.1% (fat tails); falling 0.3% a day 72.9%, rising 84.6%; 30 days 89.7%"
+  ]
  }
 ]

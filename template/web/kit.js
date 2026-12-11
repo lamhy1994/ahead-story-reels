@@ -1141,3 +1141,40 @@ export function stationClock(R = 0.55) {
   g.userData = { hour: hand(R * 0.5, 0.06, 0x1C1C22), min: hand(R * 0.78, 0.04, 0x1C1C22) };
   return g;
 }
+
+// ───────── stadium (episode 65, Compared With Gold): an athlete in a vest and shorts, facing +x, origin at the feet. Parts that move:
+// g.userData = { body (lean with rotation.z), head (nod with rotation.z: negative = looking down), armL, armR (shoulder pivots: rotation.x = -s * angle
+// raises the arm out and up; s = -1 for armL, +1 for armR), mouths: { smile, frown, flat } (show one), medal (if o.medal) }.
+export function athlete(o = {}) {
+  const g = new THREE.Group(), top = o.top ?? 0x3B6FB8, skin = o.skin ?? 0x8D5E3F, mat = o.mat ?? MAT;
+  const body = new THREE.Group(); g.add(body);
+  const b = new GB();
+  for (const s of [-1, 1]) { b.cyl(0.078, 0.066, 0.8, 6, skin, 0, 0.4, s * 0.11); b.box(0.26, 0.1, 0.13, o.shoe ?? 0xF4F4F4, 0.05, 0.05, s * 0.11); }
+  b.cyl(0.235, 0.215, 0.26, 8, o.shorts ?? 0x1E2433, 0, 0.88, 0);
+  b.cyl(0.2, 0.24, 0.62, 8, top, 0, 1.3, 0);
+  b.box(0.04, 0.6, 0.06, o.stripe ?? 0xFFFFFF, 0.2, 1.3, 0.12, 0, 0, 0.06);
+  b.cyl(0.075, 0.085, 0.12, 6, skin, 0, 1.64, 0);
+  body.add(b.mesh(mat));
+  const head = new THREE.Group(); head.position.set(0, 1.68, 0); body.add(head);
+  const hb = new GB(); hb.ball(0.21, 1, skin, 0, 0.18, 0);
+  if (o.hair !== null) hb.ball(0.215, 1, o.hair ?? 0x2A1E16, -0.06, 0.27, 0, 0.94, 0.6, 1.03);
+  for (const s of [-1, 1]) hb.box(0.04, 0.055, 0.045, 0x15161E, 0.195, 0.22, s * 0.075);
+  head.add(hb.mesh(mat));
+  const mouth = ys => { const m = new GB(); ys.forEach((y, i) => m.box(0.035, 0.03, 0.05, 0x5A1E1E, 0.2 - Math.abs(i - 2) * 0.006, 0.075 + y, (i - 2) * 0.042)); const mm = m.mesh(mat); mm.castShadow = false; mm.visible = false; head.add(mm); return mm; };
+  const mouths = { smile: mouth([0.035, 0.008, 0, 0.008, 0.035]), frown: mouth([-0.03, -0.006, 0, -0.006, -0.03]), flat: mouth([0, 0, 0, 0, 0]) };
+  mouths[o.mood ?? 'flat'].visible = true;
+  const arm = s => { const p = new THREE.Group(); p.position.set(0, 1.52, s * 0.285); const a = new GB(); a.cyl(0.06, 0.052, 0.62, 6, skin, 0, -0.31, 0); a.ball(0.07, 0, skin, 0, -0.64, 0); p.add(a.mesh(mat)); body.add(p); return p; };
+  const armL = arm(-1), armR = arm(1);
+  let medal = null;
+  if (o.medal != null) { const md = new GB(); md.cyl(0.1, 0.1, 0.035, 14, 0xFFFFFF, 0.245, 1.2, 0, 0, 0, Math.PI / 2); md.cyl(0.07, 0.07, 0.04, 14, 0xFFFFFF, 0.25, 1.2, 0, 0, 0, Math.PI / 2);
+    medal = new THREE.Mesh(md.geo(), new THREE.MeshLambertMaterial({ color: o.medal, emissive: o.medal, emissiveIntensity: 0.35 })); medal.castShadow = true; body.add(medal);
+    const rb = new GB(); for (const s of [-1, 1]) rb.box(0.03, 0.36, 0.05, o.ribbon ?? 0xC8423A, 0.225, 1.43, s * 0.06, s * 0.3, 0, 0.06); body.add(rb.mesh(mat)); }
+  g.userData = { body, head, armL, armR, mouths, medal };
+  return g;
+}
+// the podium: three blocks along x (gold in the middle), fronts facing +z; returns the mesh and the top heights
+export function podiumGeo(o = {}) {
+  const b = new GB(), w = o.w ?? 1.66, d = o.d ?? 1.5, H = o.h ?? [1.15, 0.8, 0.56], X = [0, -w, w], body = o.body ?? 0xF5F1E6, band = [0xE8B23A, 0xC9CED6, 0xC98A4E];
+  for (let i = 0; i < 3; i++) { b.box(w, H[i], d, body, X[i], H[i] / 2, 0); b.box(w + 0.02, 0.14, d + 0.02, band[i], X[i], H[i] - 0.07, 0); b.box(w + 0.04, 0.06, d + 0.04, 0xD9D3C4, X[i], 0.03, 0); }
+  return { mesh: b.mesh(), H, X, w, d };
+}
