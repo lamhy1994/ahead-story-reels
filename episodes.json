@@ -1860,5 +1860,27 @@
    "APS News, 'Circa January 1961: Lorenz and the Butterfly Effect', Jan 2003 (https://aps.org/publications/apsnews/200301/history.cfm) and Peter Dizikes, 'When the Butterfly Effect Took Flight', MIT Technology Review, 22 Feb 2011 (https://www.technologyreview.com/2011/02/22/196987/when-the-butterfly-effect-took-flight/): Lorenz rounded .506127 to .506 and the simulated weather came out completely different",
    "odds.py: independent normal daily log-returns, 3% a day, no trend, 365 days; the best possible target lands within 10% of the price a year later 13.9% of the time (1 in 7.2, exact; simulated 14.1%); a week out 79%, a month 46%; 2% a day 20.7%, 4% a day 10.4%"
   ]
+ },
+ {
+  "n": 65,
+  "slug": "065-compared-with-gold",
+  "title": "Compared With Gold",
+  "event": "Evergreen (no news event): win silver and you often look sadder than the one who got bronze (silver compares itself with gold, bronze with no medal at all)",
+  "story": "win silver and you often look sadder than the one who got bronze (Medvec, Madey & Gilovich 1995: bronze medallists rated happier than silver; Hedgcock, Luangrath & Webster 2021: software read 413 medallists' faces on the podium, and on average bronze smiled more)",
+  "angle": "taking a profit and calling it a mistake when the price climbs after you sell: you compare the sale with the top, and a higher price after you sell is the normal case (a coin with no trend closes higher within a week about four times in five, whatever day you sell: odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-12",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
