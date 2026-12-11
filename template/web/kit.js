@@ -1111,3 +1111,33 @@ export function beanJar(R = 0.55, H = 1.25, seed = 62) {                    // o
   const gl = new THREE.Mesh(new THREE.CylinderGeometry(R, R, H, 24, 1, true), new THREE.MeshLambertMaterial({ color: 0xDFF3FA, transparent: true, opacity: 0.16, depthWrite: false })); gl.position.y = H / 2; gl.renderOrder = 2; g.add(gl);
   return g;
 }
+
+// ───────── a train platform (episode 63, Nobody Called): a commuter train car (origin at ground centre under the car, facing +x; L long, a cab at
+// the +x end when o.cab = 1, at the -x end when o.cab = -1; doors and windows on both sides), and a station clock (a round face on a short rod; its
+// hands are userData.hour and userData.min, rotate them about x; the face looks along -x).
+export function commuterCar(L = 16, o = {}) {
+  const b = new GB(), Wd = 3.0, body = o.body ?? 0xEEF1F4, stripe = o.stripe ?? 0x18A39A, glass = 0x2B3A4A, door = 0xD9DEE4;
+  b.box(L - 1.6, 0.36, Wd - 0.5, 0x2A2C30, 0, 0.62, 0);                                         // underframe
+  for (const s of [-1, 1]) { b.box(2.6, 0.46, Wd - 0.7, 0x1E2024, s * (L / 2 - 2.8), 0.33, 0); for (const w of [-0.75, 0.75]) b.cyl(0.36, 0.36, Wd - 0.55, 10, 0x3A3C42, s * (L / 2 - 2.8) + w, 0.4, 0, Math.PI / 2, 0, 0); }
+  b.box(L, 2.9, Wd, body, 0, 2.25, 0);                                                         // body, from 0.8 to 3.7
+  b.box(L - 0.3, 0.24, Wd - 0.4, 0xB9C0C8, 0, 3.82, 0);                                        // roof
+  b.box(L + 0.02, 0.3, Wd + 0.02, stripe, 0, 1.3, 0);                                           // the stripe under the windows
+  b.box(L - 0.8, 0.95, Wd + 0.03, glass, 0, 2.55, 0);                                           // window band
+  const nd = Math.max(2, Math.round(L / 6));
+  for (let k = 0; k < nd; k++) { const x = -L / 2 + (k + 0.5) * L / nd; b.box(1.35, 2.3, Wd + 0.05, door, x, 1.95, 0); b.box(0.95, 0.95, Wd + 0.07, glass, x, 2.5, 0); b.box(0.04, 2.1, Wd + 0.08, 0x9AA2AA, x, 1.95, 0); }
+  if (o.cab) { const s = o.cab, cx = s * (L / 2 + 0.9);
+    b.box(1.8, 2.5, Wd - 0.1, body, cx, 2.05, 0); b.box(0.08, 1.05, Wd - 0.6, glass, cx + s * 0.9, 2.75, 0);   // the cab and its windscreen
+    b.box(1.8, 0.3, Wd - 0.08, stripe, cx, 1.3, 0); b.box(1.6, 0.3, Wd - 0.5, 0xB9C0C8, cx - s * 0.1, 3.42, 0);
+    for (const z of [-0.95, 0.95]) b.box(0.06, 0.18, 0.34, 0xFFF4C8, cx + s * 0.91, 1.62, z); }
+  return b.mesh();
+}
+export function stationClock(R = 0.55) {
+  const g = new THREE.Group(), b = new GB();
+  b.cyl(R, R, 0.14, 24, 0x2A2E36, 0, 0, 0, 0, 0, Math.PI / 2); b.cyl(R * 0.9, R * 0.9, 0.16, 24, 0xFBFAF4, 0, 0, 0, 0, 0, Math.PI / 2);
+  for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; b.box(0.04, k % 3 ? 0.07 : 0.13, 0.035, 0x1C1C22, -0.09, Math.cos(a) * R * 0.74, Math.sin(a) * R * 0.74, a, 0, 0); }
+  b.cyl(0.035, 0.035, 0.9, 6, 0x5A5F66, 0, R + 0.45, 0);                                       // the rod it hangs from
+  g.add(b.mesh());
+  const hand = (len, w, col) => { const h = new GB(); h.box(0.03, len, w, col, 0, len / 2 - 0.04, 0); const m = h.mesh(); m.position.x = -0.11; g.add(m); return m; };
+  g.userData = { hour: hand(R * 0.5, 0.06, 0x1C1C22), min: hand(R * 0.78, 0.04, 0x1C1C22) };
+  return g;
+}

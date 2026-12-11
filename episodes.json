@@ -1806,7 +1806,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-11",
-  "posted": null,
+  "posted": "2026-12-11",
   "format": "turn",
   "open": {
    "words": "question",
@@ -1815,6 +1815,17 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/DgzG-aKBU4N/",
+  "length_s": 48.0,
+  "wpm": 159,
+  "lesson": "The market never called. You were waiting by the phone. Before you act on a new high: could a coin have made it?",
+  "pointer": false,
+  "sources": [
+   "Rothberg, Arora, Hermann, Kleppel, St Marie & Visintainer, 'Phantom vibration syndrome among medical staff: a cross sectional survey', BMJ 2010;341:c6914, 15 Dec 2010 (https://www.bmj.com/content/341/bmj.c6914.long): Baystate Medical Center, May 2010; '115/169 (68%, 95% confidence interval 61% to 75%) reported having experienced phantom vibrations'; 'because the brain is anticipating a call, it misinterprets sensory input'; candidate sensations: pressure from clothing, muscle contractions",
+   "Chen, Wu, Chang & Lin, 'Possible association between phantom vibration syndrome and occupational burnout', Neuropsychiatric Disease and Treatment 10:2307-2314, 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4310551): 'A 2010 study by Rothberg et al found that 68% of the medical staff at an acute care hospital had experienced PVS'",
+   "Tom Stafford, 'Why you think your phone is vibrating when it is not', BBC Future 1 Jul 2013, on Mind Hacks 16 Jul 2013 (https://mindhacks.com/2013/07/16/why-you-think-your-phone-is-vibrating-when-it-is-not/): signal detection; 'most people hate missing a call ... adjusted their bias to a level that makes misses unlikely. The unavoidable cost is a raised likelihood of false alarms'",
+   "odds.py: a random walk with symmetric continuous daily steps makes a new 30-day high on C(60,30)/4^30 = 10.26% of days (Sparre Andersen), about 3 days in 30; simulated 10.21% and 10.23% over 1,000,000 days; the board's coin chart is seed 14160 (new highs on days 37, 44, 54)"
+  ]
  }
 ]
