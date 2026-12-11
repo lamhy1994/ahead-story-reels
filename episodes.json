@@ -1827,5 +1827,27 @@
    "Tom Stafford, 'Why you think your phone is vibrating when it is not', BBC Future 1 Jul 2013, on Mind Hacks 16 Jul 2013 (https://mindhacks.com/2013/07/16/why-you-think-your-phone-is-vibrating-when-it-is-not/): signal detection; 'most people hate missing a call ... adjusted their bias to a level that makes misses unlikely. The unavoidable cost is a raised likelihood of false alarms'",
    "odds.py: a random walk with symmetric continuous daily steps makes a new 30-day high on C(60,30)/4^30 = 10.26% of days (Sparre Andersen), about 3 days in 30; simulated 10.21% and 10.23% over 1,000,000 days; the board's coin chart is seed 14160 (new highs on days 37, 44, 54)"
   ]
+ },
+ {
+  "n": 64,
+  "slug": "064-ten-days-out",
+  "title": "Ten Days Out",
+  "event": "Evergreen (no news event): you plan a picnic ten days out and the forecast changes every time you look (a ten-day forecast is right about half the time, a five-day one about nine times in ten: every day ahead adds its own small errors and they pile up)",
+  "story": "you plan a picnic ten days out and the forecast changes every time you look (NOAA: a five-day forecast is right about 90% of the time, a ten-day one only about half; tiny errors grow day by day: Lorenz's rounded number)",
+  "angle": "trusting a price target a year away: every day adds its own unknown move and a year stacks 365 of them; for a coin that moves about 3% on a normal day, even the best possible target lands within 10% of the price a year later only about one time in seven (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-11",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "banner",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
