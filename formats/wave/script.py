@@ -1,41 +1,50 @@
-# Special 001: "Claude just killed the trading app"  (8 Dec 2026; version 3 after Keith: bolder, more imagination, sell the convenience)
-# Keith, 8 Dec 2026, with two Reels (instagram.com/reel/DgqOLVaod7E and /DgqmslBNvn7, two creators reading almost the same script
-# about a US-stocks "Trader skill"): "Use this present formula and hook cta to make our own video, but change abit he is selling
-# course I'm crypto affiliate".
-# The formula (README.md has the beat-by-beat table): "Claude just killed ___" -> what you can now do -> what it is ->
-# "it's not one, it's N" -> three jobs, one line each -> "the craziest part is ..." -> how to set it up -> follow + comment KEYWORD.
-# Our subject is different and true for a crypto exchange: the exchange's own open-source skill for AI assistants and its
-# AI Subaccount (sources.md). The video never says or shows the exchange's name (ai-reel-formula §0): the name is on the guide page.
-# Each sentence: (spoken text, keywords shown in amber in the captions). [WORD](/phonemes/) forces how the voice says a word.
+# Wave 5: "Gold on a Sunday, by text?" (11 Dec 2026). The first wave video written as open and close loops (Keith, 11 Dec 2026:
+# "use this strategy please", about @seo.bros's Reel Dgv6I7KR4gw; WAVE.md). Every line answers what the viewer was just wondering
+# and leaves a new question; the wishes (gold, oil, stocks, say a name and it finds the contract) come inside that chain.
+# Facts: sources.md. Each sentence: (spoken text, keywords shown in amber in the captions). [WORD](/phonemes/) forces a pronunciation.
 
-FORMAT = "wave"          # a skill-wave Reel (ai-reel-formula), not an episode: no hook lab, no lesson card
-VOICE_WPM = 176          # these Reels are read fast (the references: about 190 to 240 words a minute); our voice stays clear up to about 180
+FORMAT = "wave"          # a skill-wave Reel, not an episode: no hook lab, no lesson card
+VOICE_WPM = 156          # short questions and answers need their beat: the voice at 1.2 (the list videos ran 176 at 1.22)
 KEYWORD = "TRADER"       # the comment keyword: capitals, 3-7 letters, said once, in the last sentence only
 
 S = [
- ("Claude just killed the trading app.", ["killed", "app."]),                                                        # 1  hook: a wall of 40 buttons falls apart
- ("Forty buttons, gone. Now you just text it, like a friend.", ["Forty", "text", "friend."]),                        # 2  one text -> an order card
- ("A major exchange built this itself. Fifteen modules, one chat.", ["exchange", "Fifteen", "one"]),                 # 3  what it is, how much
- ("One text, and it scans the whole market for you.", ["One", "whole", "market"]),                                   # 4  wishes, each done with one text
- ("One text, and a bot trades every dip and every pump, around the clock.", ["bot", "every", "clock."]),             # 5
- ("One text, and you're copying one of the top pros.", ["copying", "top"]),                                                 # 6
- ("Gold. Oil. Even stocks. Same chat.", ["Gold.", "Oil.", "stocks."]),                                               # 7
- ("Idle coins? Tell it to put them to work.", ["Idle", "work."]),                                                    # 8
- ("But here's the craziest part.", ["craziest"]),                                                                    # 9  rehook
- ("It never sleeps. At three in the morning, your bots are still trading while you snore.", ["never", "three", "snore."]),  # 10 the surprise
- ("No charts. No code. No finance degree.", ["charts.", "code.", "degree."]),                                        # 11
- ("This used to take a developer. Now it takes one sentence.", ["developer.", "one", "sentence."]),                  # 12
- ("Setup is one line. Paste it into Claude.", ["one", "line."]),                                                     # 13 setup
- ("Want it? Follow, comment [TRADER](/tɹˈAdəɹ/), and I'll send you the whole setup.", ["Follow,", "TRADER,", "send"]),  # 14 CTA, once
+ ("It's Sunday, and you just traded gold.", ["Sunday,", "gold."]),                                                  # 1  hook: a lock screen, Claude's note "gold long opened"
+ ("From bed, with one text.", ["bed,", "one", "text."]),                                                             # 2  the chat: the text, then the order card
+ ("Not to a broker. To Claude.", ["broker.", "Claude."]),                                                            # 3  BROKER struck out, Claude's face
+ ("A major exchange wrote Claude a trading skill. Fifteen modules.", ["exchange", "skill.", "Fifteen"]),             # 4  the skill card, then 15 module chips
+ ("Its gold contract runs twenty-four seven. Sundays too.", ["gold", "twenty-four", "Sundays"]),                     # 5  the week board: gold, all seven days
+ ("Oil? Same. Even stocks, while Wall Street sleeps.", ["Oil?", "stocks,", "sleeps."]),                               # 6  oil and stocks join; Wall Street greys out at the weekend
+ ("You don't even need the symbol. Say gold, and it finds it.", ["symbol.", "gold,", "finds"]),                      # 7  "gold" typed, the finder lands on the gold contract
+ ("But here's the strangest part.", ["strangest"]),                                                                  # 8  rehook
+ ("Monday morning, the opening bell rings. And you were already in.", ["Monday", "bell", "already", "in."]),          # 9  the surprise: a timeline, your dot on Sunday, the bell on Monday
+ ("This used to take a broker and office hours. Now it takes one sentence.", ["broker", "hours.", "one", "sentence."]),  # 10 before and now
+ ("Setup is one line. Paste it into Claude.", ["one", "line."]),                                                     # 11 setup
+ ("Want it? Follow, comment [TRADER](/tɹˈAdəɹ/), and I'll send you the whole setup.", ["Follow,", "TRADER,", "send"]),  # 12 CTA, once
 ]
-PARAS = [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13]]       # sentence indices spoken in one breath
-PAUSE = [0.14, 0.14, 0.12, 0.10, 0.10, 0.10, 0.12, 0.18, 0.12, 0.18, 0.14, 0.18, 0.14, 0.0]   # silence after each paragraph (s)
-TAIL = 2.1                                                                                # seconds held after the last word: the reply has to be read
-PARTS = {"hook": [0], "what": [1], "many": [2], "jobs": [3, 4, 5, 6, 7], "rehook": [8], "surprise": [9, 10], "honest": [11], "setup": [12], "cta": [13]}
+PARAS = [[0], [1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11]]       # sentence indices spoken in one breath
+PAUSE = [0.22, 0.20, 0.20, 0.18, 0.18, 0.18, 0.20, 0.16, 0.24, 0.18, 0.16, 0.0]   # silence after each paragraph (s): a beat after each question is raised
+TAIL = 2.1                                                                   # seconds held after the last word: the reply has to be read
+PARTS = {"hook": [0], "chain": [1, 2, 3, 4, 5, 6], "rehook": [7], "surprise": [8], "honest": [9], "setup": [10], "cta": [11]}
 
-# The headline on the first frame (also the cover): the hook sentence, one amber word.
-HOOK = ["Claude just", "*killed*", "the trading app"]
-SERIES = "Claude × Trading #1"
+# Open and close loops (WAVE.md): for each sentence, what the viewer was wondering that it answers, and the new question it leaves.
+LOOPS = [
+ ("", "gold, on a Sunday? how?"),                                                    # 1
+ ("how?", "a text? to who?"),                                                        # 2
+ ("to who?", "Claude can trade?"),                                                   # 3
+ ("how can Claude trade?", "but what's even open on a Sunday?"),                     # 4
+ ("what's open on a Sunday?", "only gold?"),                                         # 5
+ ("only gold?", "how would I know which one to pick?"),                              # 6
+ ("which one do I pick?", "is that all it does?"),                                   # 7
+ ("is that all?", "what could be stranger than that?"),                              # 8  rehook
+ ("what's stranger? (and the hook: why trade on a Sunday)", "how hard was that to set up?"),   # 9
+ ("how hard was it?", "which sentence?"),                                            # 10
+ ("which sentence?", "which line?"),                                                 # 11
+ ("which line? (the setup comes to you)", ""),                                       # 12
+]
+
+# The headline on the first frame (also the cover): the hook as a question, one amber word.
+HOOK = ["Gold on a", "*Sunday*", "by text?"]
+SERIES = "Claude × Trading #5"
 
 import re
 def plain(s): return re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)

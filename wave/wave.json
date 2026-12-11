@@ -86,5 +86,28 @@
   "permalink": "https://www.instagram.com/reel/Dgyl9kfpmzm/",
   "length_s": 49.4,
   "wpm": 171
+ },
+ {
+  "n": 5,
+  "slug": "005-gold-sunday",
+  "folder": "wave/005-gold-sunday",
+  "format": "loops",
+  "title": "Gold on a Sunday, by text?",
+  "hook": "It's Sunday, and you just traded gold.",
+  "keyword": "TRADER",
+  "guide": "https://aheadlearn.app/claude/",
+  "made": "2026-12-11",
+  "posted": null,
+  "ready": true,
+  "wishes": [
+   "a gold long from one text",
+   "oil and stocks, 24/7, weekends too",
+   "say gold and it finds the contract"
+  ],
+  "surprise": "Monday morning, the opening bell rings, and you were already in",
+  "permalink": null,
+  "length_s": 40.8,
+  "wpm": 159,
+  "note": "Made in the chat on 11 Dec 2026 as the first loop video, for Keith to see; the 12 Dec 9:37 run posts it (WAVE.md, Posting)"
  }
 ]

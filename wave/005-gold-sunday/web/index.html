@@ -1,0 +1,432 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Wave 5 "Gold on a Sunday, by text?": the first wave video written as open and close loops (WAVE.md). Interface animation, our own
+     drawings only: no exchange name, no real logo, no real app screen; every invented result is under an EXAMPLE tag.
+     render.mjs films it: window.renderAt(t) draws the frame for second t, window.DUR is the length, window.CUES the sound cues. -->
+<style>
+@font-face{font-family:'Figtree';font-weight:500;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:600;src:url(fonts/figtree-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:700;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Figtree';font-weight:800;src:url(fonts/figtree-latin-800-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:500;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:700;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'JBM';font-weight:800;src:url(fonts/jetbrains-mono-latin-800-normal.woff2) format('woff2');}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format('woff2');}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Fraunces';font-weight:900;src:url(fonts/fraunces-latin-900-normal.woff2) format('woff2');}
+:root{--bg:#070B24;--card:#131B3E;--card2:#0E1532;--line:rgba(255,255,255,.10);--ink:#F4F2ED;--dim:#9AA3BE;--amber:#F7A600;--amber2:#FFC84A;--grn:#23C78E;--red:#F0505A;--on:#1C1300;}
+html,body{margin:0;padding:0;background:var(--bg);overflow:hidden;}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:'Figtree',sans-serif;color:var(--ink);}
+#glow{position:absolute;left:-200px;top:-100px;width:1480px;height:1500px;background:radial-gradient(closest-side,rgba(247,166,0,.16),rgba(247,166,0,0) 70%);}
+#glow2{position:absolute;left:-300px;top:700px;width:1100px;height:1100px;background:radial-gradient(closest-side,rgba(60,90,255,.20),rgba(60,90,255,0) 70%);}
+#grid{position:absolute;left:0;top:-160px;width:1080px;height:2240px;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:120px 120px;}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,rgba(7,11,36,0) 40%,rgba(4,6,20,.72) 100%);}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;}
+.abs{position:absolute;left:0;top:0;will-change:transform,opacity;transform-origin:50% 50%;}
+.card{background:linear-gradient(180deg,#151E45,#0E1532);border:2px solid var(--line);border-radius:40px;box-shadow:0 34px 90px rgba(2,4,16,.62),inset 0 1px 0 rgba(255,255,255,.06);box-sizing:border-box;}
+.mono{font-family:'JBM',monospace;}
+.tagx{position:absolute;right:30px;top:28px;font:700 22px/1 'Inter',sans-serif;letter-spacing:.2em;color:var(--dim);border:2px solid rgba(154,163,190,.45);border-radius:10px;padding:8px 12px 7px;}
+#series{left:70px;top:150px;font:700 24px/1 'Inter',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#FFE1A0;background:rgba(8,10,26,.72);border:2px solid rgba(255,225,160,.45);padding:14px 22px 13px;border-radius:999px;white-space:nowrap;}
+/* 1 hook: the headline and a Sunday lock screen with Claude's note */
+#h1{left:70px;top:258px;width:940px;font:800 110px/1.07 'Figtree',sans-serif;letter-spacing:-3.5px;text-transform:uppercase;white-space:nowrap;text-shadow:0 6px 0 rgba(4,6,20,.55),0 0 40px rgba(4,6,20,.8);}
+#h1 em{display:inline-block;font-style:normal;color:var(--on);background:var(--amber);border-radius:18px;padding:2px 22px 0;margin:4px 0 4px -6px;text-shadow:none;transform-origin:0 60%;}
+#lock{left:130px;top:650px;width:820px;height:490px;padding:34px 44px;overflow:hidden;background:radial-gradient(120% 95% at 25% 0%,#2C3C8C,#101838 72%);}
+#lock .dy{font:700 30px/1 'Inter',sans-serif;letter-spacing:.32em;color:#C9D1F0;}
+#lock .tm{margin-top:4px;font:800 168px/1 'JBM',monospace;letter-spacing:-8px;color:#F4F2ED;}
+#lock .tm i{font-style:normal;}
+#ntf{left:28px;top:300px;width:764px;height:164px;border-radius:34px;background:#F6F3EA;color:#14182B;display:flex;align-items:center;gap:24px;padding:0 28px;box-sizing:border-box;box-shadow:0 20px 50px rgba(2,4,16,.55);transform-origin:50% 0;}
+#ntf .ic{flex:none;width:96px;height:96px;border-radius:28px;background:var(--amber);display:flex;align-items:center;justify-content:center;}
+#ntf small{display:block;font:700 24px/1 'Inter',sans-serif;letter-spacing:.05em;color:#6A7090;}
+#ntf b{display:block;margin-top:10px;font:800 48px/1 'Figtree',sans-serif;letter-spacing:-1px;white-space:nowrap;}
+#ntf span{display:block;margin-top:10px;height:28px;font:700 28px/1 'JBM',monospace;color:#5B6280;white-space:nowrap;}
+#ntf .tg{position:absolute;right:20px;top:18px;font:700 20px/1 'Inter',sans-serif;letter-spacing:.18em;color:#6A7090;border:2px solid rgba(106,112,144,.45);border-radius:9px;padding:6px 10px 5px;}
+/* chat bar */
+.chat{width:900px;min-height:150px;border-radius:46px;background:#F6F3EA;color:#14182B;box-shadow:0 26px 70px rgba(2,4,16,.6);display:flex;align-items:center;gap:26px;padding:26px 34px;box-sizing:border-box;}
+.chat .ic{flex:none;width:92px;height:92px;border-radius:28px;background:var(--amber);display:flex;align-items:center;justify-content:center;}
+.chat .tx{font:600 52px/1.22 'Figtree',sans-serif;letter-spacing:-.8px;}
+.chat .tx .ph{color:#9A9CA8;}
+.chat .cur{display:inline-block;width:6px;height:56px;background:#14182B;vertical-align:-10px;margin-left:4px;}
+.badge{font:800 42px/1 'Figtree',sans-serif;color:var(--on);background:var(--amber);border-radius:999px;padding:18px 28px 15px;box-shadow:0 12px 30px rgba(2,4,16,.5);white-space:nowrap;}
+.hd{font:700 26px/1 'Inter',sans-serif;letter-spacing:.24em;color:var(--dim);text-transform:uppercase;}
+.row{display:flex;justify-content:space-between;align-items:center;font:600 42px/1 'Figtree',sans-serif;padding:19px 0;border-bottom:2px solid rgba(255,255,255,.07);}
+.row:last-child{border-bottom:0;}
+.row span:first-child{color:var(--dim);font-weight:500;}
+.row .mono{font-weight:700;font-size:40px;}
+.pill{display:inline-block;font:800 32px/1 'Figtree',sans-serif;border-radius:999px;padding:11px 22px 10px;}
+.pill.g{background:var(--grn);color:#04170F;} .pill.a{background:var(--amber);color:var(--on);}
+.pill.o{background:transparent;color:var(--dim);box-shadow:inset 0 0 0 3px rgba(154,163,190,.4);}
+/* 3 broker or Claude */
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;font:800 66px/1 'Figtree',sans-serif;letter-spacing:-1.5px;}
+#cld{border-color:var(--amber);}
+/* 4 the skill and its modules */
+#skill{left:120px;top:420px;width:840px;height:470px;padding:50px 54px;}
+#skill .doc{width:150px;height:186px;border-radius:26px;background:#F6F3EA;position:relative;box-shadow:0 14px 30px rgba(2,4,16,.5);}
+#skill .doc:before{content:"";position:absolute;left:28px;top:40px;width:94px;height:10px;border-radius:5px;background:#C9CBD6;box-shadow:0 30px 0 #C9CBD6,0 60px 0 #C9CBD6,0 90px 0 #DADBE3;}
+#skill .doc b{position:absolute;left:0;right:0;bottom:-46px;text-align:center;font:700 26px/1 'JBM',monospace;color:var(--dim);}
+#skill h2{margin:-6px 0 0;font:800 92px/.98 'Figtree',sans-serif;letter-spacing:-3px;}
+#skill p{margin:18px 0 0;font:500 40px/1.22 'Figtree',sans-serif;color:var(--dim);}
+#skill .ft{position:absolute;left:54px;bottom:38px;font:500 30px/1 'JBM',monospace;color:#7480A8;}
+.stamp{font:800 62px/1 'Figtree',sans-serif;letter-spacing:.03em;text-transform:uppercase;padding:22px 34px 18px;border-radius:22px;border:7px solid;white-space:nowrap;background:rgba(7,11,36,.9);box-shadow:0 20px 50px rgba(2,4,16,.55);}
+.stamp.g{color:var(--grn);border-color:var(--grn);} .stamp.a{color:var(--amber2);border-color:var(--amber2);}
+#cnt{left:0;top:300px;width:1080px;text-align:center;}
+#cnt .n{font:800 300px/1 'JBM',monospace;letter-spacing:-14px;color:var(--amber2);text-shadow:0 0 70px rgba(247,166,0,.45),0 8px 0 rgba(4,6,20,.6);}
+#cnt .l{margin-top:4px;font:700 44px/1 'Inter',sans-serif;letter-spacing:.42em;padding-left:.42em;color:var(--ink);}
+.chip{position:absolute;left:0;top:0;width:292px;height:74px;border-radius:22px;background:#151E45;border:2px solid var(--line);box-sizing:border-box;display:flex;align-items:center;gap:14px;padding:0 20px;font:700 30px/1 'JBM',monospace;color:var(--ink);box-shadow:0 12px 28px rgba(2,4,16,.5);white-space:nowrap;will-change:transform,opacity;}
+.chip i{flex:none;width:16px;height:16px;border-radius:50%;background:#4A5688;display:block;}
+/* 5-6 the week board */
+.panel{left:90px;top:390px;width:900px;height:700px;padding:44px 48px;overflow:hidden;}
+svg{display:block;overflow:visible;}
+/* 7 the symbol, the text, the finder */
+.nob{left:0;width:1080px;text-align:center;} .nob span{position:relative;display:inline-block;font:800 124px/1 'Figtree',sans-serif;letter-spacing:-4px;text-transform:uppercase;color:var(--ink);}
+.nob i{position:absolute;left:-18px;top:46%;height:20px;width:0;border-radius:10px;background:var(--red);box-shadow:0 6px 18px rgba(240,80,90,.5);}
+.bub{max-width:880px;border-radius:50px;padding:36px 46px 34px;font:700 56px/1.15 'Figtree',sans-serif;letter-spacing:-1px;box-shadow:0 22px 60px rgba(2,4,16,.55);white-space:nowrap;}
+.bub.me{background:#F6F3EA;color:#14182B;border-bottom-right-radius:12px;}
+.trk2{height:16px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:22px;} .trk2 div{height:100%;width:0;background:var(--amber);border-radius:8px;}
+#fd .row{border-radius:22px;padding:24px 24px;margin-top:12px;border-bottom:0;background:rgba(255,255,255,.04);}
+#fd .row .mono{color:var(--ink);font-size:44px;}
+#fd .row em{font-style:normal;font:600 38px/1 'Figtree',sans-serif;color:var(--dim);}
+/* 8 rehook */
+#crazy{left:0;top:470px;width:1080px;text-align:center;}
+#crazy span{display:inline-block;font:800 92px/1 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;color:var(--on);background:var(--amber);border-radius:26px;padding:26px 40px 20px;box-shadow:0 26px 70px rgba(2,4,16,.6);}
+/* 10 before and now */
+#dev{left:90px;top:330px;width:900px;height:330px;padding:44px 48px;} #dev .b{margin-top:22px;font:800 76px/1.05 'Figtree',sans-serif;letter-spacing:-2px;color:var(--dim);}
+#now{left:90px;top:710px;width:900px;height:330px;padding:44px 48px;border-color:var(--amber);box-shadow:0 34px 90px rgba(2,4,16,.62),0 0 0 6px rgba(247,166,0,.22);} #now .hd{color:var(--amber2);} #now .b{margin-top:22px;font:800 130px/1 'Figtree',sans-serif;letter-spacing:-5px;color:var(--amber2);}
+/* 11 setup */
+#paste{left:90px;top:400px;}
+#paste .tx{font-size:56px;line-height:1.26;}
+#paste .hide{display:inline-block;width:270px;height:50px;border-radius:14px;background:repeating-linear-gradient(90deg,#B9BCC9 0 14px,#D5D7E0 14px 26px);vertical-align:-8px;margin:0 6px;}
+#toast{left:0;top:830px;width:1080px;text-align:center;}
+#toast span{display:inline-block;font:800 54px/1 'Figtree',sans-serif;background:var(--grn);color:#04170F;border-radius:999px;padding:24px 40px 21px;box-shadow:0 22px 60px rgba(2,4,16,.6);}
+/* 12 cta */
+#prof{left:110px;top:320px;width:860px;height:180px;padding:0 34px;display:flex;align-items:center;gap:26px;}
+.av{flex:none;width:112px;height:112px;border-radius:50%;background:var(--amber);color:var(--on);font:900 68px/112px 'Fraunces',serif;text-align:center;}
+#prof .nm{font:800 50px/1 'Figtree',sans-serif;letter-spacing:-1px;} #prof .sb{margin-top:10px;font:600 28px/1 'Inter',sans-serif;color:var(--dim);}
+#fol{margin-left:auto;font:800 40px/1 'Figtree',sans-serif;border-radius:22px;padding:24px 34px 21px;white-space:nowrap;}
+#cin{left:110px;top:560px;width:860px;height:150px;border-radius:40px;background:#F6F3EA;color:#14182B;display:flex;align-items:center;padding:0 36px;box-sizing:border-box;font:800 62px/1 'Figtree',sans-serif;letter-spacing:2px;box-shadow:0 22px 60px rgba(2,4,16,.55);}
+#cin .ph{font:600 44px/1 'Figtree',sans-serif;letter-spacing:0;color:#9A9CA8;}
+#cin .post{margin-left:auto;font:800 40px/1 'Figtree',sans-serif;letter-spacing:0;color:#2F6BFF;}
+.cm{display:flex;gap:22px;align-items:flex-start;}
+.cm .a2{flex:none;width:84px;height:84px;border-radius:50%;background:#3A4470;}
+.cm .bd{border-radius:34px;padding:22px 32px 24px;font:800 52px/1.12 'Figtree',sans-serif;letter-spacing:-.5px;box-shadow:0 18px 46px rgba(2,4,16,.5);}
+.cm .bd small{display:block;font:700 24px/1 'Inter',sans-serif;letter-spacing:.06em;margin-bottom:10px;opacity:.7;}
+/* captions */
+#cap{left:0;top:1196px;width:1080px;text-align:center;white-space:nowrap;font:800 92px/1.16 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;text-shadow:0 5px 0 rgba(4,6,20,.6),0 0 36px rgba(4,6,20,.85);}
+#cap .w{display:inline-block;margin:0 11px;padding:4px 6px 0;border-radius:18px;}
+#cap .w.fut{visibility:hidden;}
+#cap .w.kw{color:var(--on);background:var(--amber);padding:4px 22px 0;text-shadow:none;box-shadow:0 10px 28px rgba(4,6,20,.5);}
+#endline{left:0;top:1196px;width:1080px;text-align:center;font:800 92px/1.16 'Figtree',sans-serif;letter-spacing:-2px;text-transform:uppercase;text-shadow:0 5px 0 rgba(4,6,20,.6);}
+#endline b{color:var(--on);background:var(--amber);border-radius:18px;padding:4px 24px 0;margin-left:14px;}
+</style></head>
+<body><div id="stage">
+<div id="glow" class="abs"></div><div id="glow2" class="abs"></div><div id="grid" class="abs"></div><div id="vig"></div>
+
+<div id="series" class="abs"></div>
+
+<!-- 1 hook -->
+<div id="h1" class="abs"></div>
+<div id="lock" class="abs card"><div class="dy">SUNDAY</div><div class="tm">9<i id="colon">:</i>41</div>
+<div id="ntf" class="abs"><div class="ic"><svg width="58" height="58" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div>
+<div><small>Claude · now</small><b>Gold · long opened ✓</b><span id="ntf2"></span></div><div class="tg">EXAMPLE</div></div></div>
+
+<!-- 2 the text, then the order -->
+<div id="chat" class="abs chat"><div class="ic"><svg width="56" height="56" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div><div class="tx" id="chatx"></div></div>
+<div id="ord" class="abs card" style="left:130px;top:580px;width:820px;height:520px;padding:40px 46px"><div class="hd">Order</div><div class="tagx">EXAMPLE</div>
+<div style="margin-top:20px">
+<div class="row" id="or1"><span>Market</span><span class="mono">XAUUSDT perp</span></div>
+<div class="row" id="or2"><span>Side</span><span class="pill g">LONG</span></div>
+<div class="row" id="or3"><span>Size</span><span class="mono">small</span></div>
+<div class="row" id="or4"><span>Status</span><span class="mono" style="color:var(--grn)">filled ✓</span></div>
+</div></div>
+<div id="tsun" class="abs badge">Sun · 9:40</div>
+
+<!-- 3 not a broker: Claude -->
+<div id="brk" class="abs card tile" style="left:90px;top:560px;width:410px;height:440px"><svg width="190" height="170" viewBox="0 0 190 170"><path d="M95 6L182 52H8z" fill="#9AA3BE"/><rect x="18" y="56" width="154" height="14" rx="4" fill="#9AA3BE"/><rect x="30" y="78" width="18" height="62" rx="5" fill="#9AA3BE"/><rect x="68" y="78" width="18" height="62" rx="5" fill="#9AA3BE"/><rect x="104" y="78" width="18" height="62" rx="5" fill="#9AA3BE"/><rect x="142" y="78" width="18" height="62" rx="5" fill="#9AA3BE"/><rect x="10" y="146" width="170" height="18" rx="5" fill="#9AA3BE"/></svg><span style="color:var(--dim)">Broker</span></div>
+<svg id="brkx" class="abs" width="410" height="440" viewBox="0 0 410 440" style="left:90px;top:560px"><line id="brkl" x1="40" y1="400" x2="40" y2="400" stroke="#F0505A" stroke-width="24" stroke-linecap="round"/></svg>
+<div id="cld" class="abs card tile" style="left:580px;top:560px;width:410px;height:440px"><div style="width:190px;height:190px;border-radius:56px;background:var(--amber);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 12px rgba(247,166,0,.18)"><svg width="118" height="118" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div><span style="color:var(--amber2)">Claude</span></div>
+
+<!-- 4 the skill, fifteen modules -->
+<div id="skill" class="abs card"><div style="display:flex;gap:44px;align-items:flex-start"><div class="doc"><b>SKILL.md</b></div><div><h2>Trading<br>skill</h2><p>written by the<br>exchange itself</p></div></div><div class="ft">v1.7.14 · 15 modules</div></div>
+<div id="st1" class="abs stamp g">✓ Built by an exchange</div>
+<div id="cnt" class="abs"><div class="n" id="cntn">1</div><div class="l">MODULES · ONE CHAT</div></div>
+<div id="chips" class="abs" style="left:84px;top:740px;width:912px;height:400px"></div>
+
+<!-- 5-6 the week board -->
+<div id="hb" class="abs card panel" style="top:300px;height:740px"><div class="hd">When it trades</div><svg id="hbc" width="804" height="660" viewBox="0 0 804 660" style="margin-top:30px"></svg></div>
+<div id="tw" class="abs stamp a">24 / 7</div>
+
+<!-- 7 no symbol needed -->
+<div id="sy" class="abs nob" style="top:420px"><span class="mono" style="font-family:'JBM',monospace;letter-spacing:-6px">XAUUSDT?<i></i></span></div>
+<div id="jb" class="abs bub me"><span id="jbt"></span></div>
+<div id="fd" class="abs card panel" style="height:520px"><div class="tagx">EXAMPLE</div><div class="hd" id="fdh">Finding the contract…</div><div class="trk2"><div id="fdbar"></div></div>
+<div style="margin-top:22px">
+<div class="row" id="fr1"><span class="mono">XAGUSDT</span><em>silver</em></div>
+<div class="row" id="fr2"><span class="mono">CLUSDT</span><em>crude oil</em></div>
+<div class="row" id="fr3"><span class="mono">XAUUSDT</span><em id="fr3e">gold</em></div>
+</div></div>
+
+<!-- 8 rehook -->
+<div id="crazy" class="abs"><span>The strangest part</span></div>
+
+<!-- 9 the weekend: you on Sunday, the opening bell on Monday -->
+<div id="tl" class="abs card panel" style="top:330px;height:760px"><div class="hd">This weekend</div><svg id="tlc" width="804" height="560" viewBox="0 0 804 560" style="margin-top:34px"></svg></div>
+<div id="ain" class="abs stamp g">✓ Already in</div>
+
+<!-- 10 before and now -->
+<div id="dev" class="abs card"><div class="hd">Before</div><div class="b">A broker.<br>Office hours.</div></div>
+<svg id="devx" class="abs" width="900" height="330" viewBox="0 0 900 330" style="left:90px;top:330px"><line id="devl" x1="40" y1="290" x2="40" y2="290" stroke="#F0505A" stroke-width="22" stroke-linecap="round"/></svg>
+<div id="now" class="abs card"><div class="hd">Now</div><div class="b">1 sentence</div></div>
+
+<!-- 11 setup -->
+<div id="paste" class="abs chat" style="min-height:330px;align-items:flex-start"><div class="ic"><svg width="56" height="56" viewBox="0 0 56 56"><circle cx="19" cy="23" r="5" fill="#1C1300"/><circle cx="37" cy="23" r="5" fill="#1C1300"/><path d="M17 35c4 6 18 6 22 0" fill="none" stroke="#1C1300" stroke-width="5" stroke-linecap="round"/></svg></div><div class="tx" id="pastex"></div></div>
+<div id="oneline" class="abs badge">1 line</div>
+<div id="toast" class="abs"><span>✓ Skill saved · 15 modules</span></div>
+
+<!-- 12 cta -->
+<div id="prof" class="abs card"><div class="av">A</div><div><div class="nm">ahead.learn</div><div class="sb">Claude × Trading</div></div><div id="fol"></div></div>
+<div id="cin" class="abs"><span id="cint"></span><span class="post" id="cpostb">Post</span></div>
+<div id="cm1" class="abs cm" style="left:110px;top:752px"><div class="a2"></div><div class="bd" style="background:#F6F3EA;color:#14182B"><small>you</small><span id="cm1t"></span></div></div>
+<div id="cm2" class="abs cm" style="left:150px;top:916px"><div class="av" style="width:96px;height:96px;font-size:58px;line-height:96px">A</div><div class="bd" style="background:var(--amber);color:var(--on);font-size:62px;padding:26px 38px 28px"><small style="font-size:26px">ahead.learn</small>Here you go ✅<br>the whole setup</div></div>
+
+<div id="cap" class="abs"></div>
+<div id="endline" class="abs">Comment<b id="endkw"></b></div>
+<div id="flash"></div>
+</div>
+<script src="timing.js"></script>
+<script>
+"use strict";
+const TI = window.TIMING, SEN = TI.sentences, WORDS = TI.words, DUR = TI.duration + 1.25; window.DUR = DUR;
+const $ = id => document.getElementById(id);
+const norm = x => x.toLowerCase().replace(/[^a-z0-9]/g, '');
+const S = i => SEN[i - 1].s, EN = i => SEN[i - 1].e;
+function W(si, word, k) { const ws = WORDS.filter(w => w.si === si && norm(w.t) === norm(word)); const w = ws[k || 0] || ws[0]; if (!w) throw new Error('no word ' + word + ' in sentence ' + si); return w.s; }
+const cl = (x, a, b) => Math.max(a === undefined ? 0 : a, Math.min(b === undefined ? 1 : b, x));
+const pr = (t, a, d) => cl((t - a) / d);
+const eo = x => 1 - Math.pow(1 - x, 3), eio = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const eb = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+const lerp = (a, b, x) => a + (b - a) * x;
+function put(el, o, x, y, s, r) { o = cl(o); el.style.visibility = o <= .002 ? 'hidden' : 'visible'; el.style.opacity = o.toFixed(3); el.style.transform = `translate(${(x || 0).toFixed(1)}px,${(y || 0).toFixed(1)}px) scale(${(s === undefined ? 1 : s).toFixed(4)}) rotate(${(r || 0).toFixed(2)}deg)`; }
+const vis = (t, a, b, fi, fo) => cl((t - a) / (fi || .16)) * cl((b - t) / (fo || .16));           // 1 inside [a, b], with short fades
+function popIn(t, t0, d) { const p = pr(t, t0, d || .34); return p <= 0 ? [0, .6] : [cl(p * 4), .6 + .4 * eb(p)]; }
+function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+const CUES = []; window.CUES = CUES; const cue = (t, k, v) => CUES.push({ t: +t.toFixed(3), k: k, v: v === undefined ? 1 : v });
+const sat = (id, a, v) => $(id).setAttribute(a, typeof v === 'number' ? v.toFixed(1) : v);
+
+// ---- times (all from spoken words)
+const T = {
+  sun: W(1, 'Sunday,'), gold1: W(1, 'gold.'), ntf2: .95,
+  s2: S(2), type2: W(2, 'From') + .05, ord: W(2, 'text.') + .02,
+  s3: S(3), brk: W(3, 'broker.') + .1, cld: W(3, 'Claude.') - .06,
+  s4: S(4), st1: W(4, 'exchange') + .02, count: W(4, 'Fifteen') - .12, diff: W(4, 'modules.') + .05,
+  s5: S(5) - .06, gold: W(5, 'gold'), tw: W(5, 'twenty-four') - .04, sun5: W(5, 'Sundays') - .04,
+  s6: S(6), oil: W(6, 'Oil?') - .04, stk: W(6, 'stocks,') - .04, wall: W(6, 'Wall') - .04, slp: W(6, 'sleeps.') - .04,
+  s7: S(7), sym: W(7, 'symbol.') + .05, say: W(7, 'Say') - .08, g7: W(7, 'gold,') + .1, finds: W(7, 'finds') - .04,
+  s8: S(8), s9: S(9), mon: W(9, 'Monday') - .04, opens: W(9, 'rings.') - .02, alr: W(9, 'already') - .04, ain: W(9, 'in.') + .02,
+  s10: S(10), devx: W(10, 'hours.') + .3, now: W(10, 'Now') - .06, onep: W(10, 'one') - .04,
+  s11: S(11), paste: W(11, 'Paste') - .02, tst: W(11, 'into') - .04,
+  s12: S(12), fol: W(12, 'Follow,') + .12, ctype: W(12, 'comment') + .05, ckw: W(12, 'TRADER,') + .3, send: W(12, 'send') - .05, end: DUR
+};
+T.cpost = T.ckw + .28;
+T.rows = [T.ord + .16, T.ord + .26, T.ord + .36, T.ord + .5];
+
+// ---- static content
+$('series').textContent = TI.series || 'Claude × Trading';
+$('h1').innerHTML = (TI.hookLines || ['Gold on a', '*Sunday*', 'by text?']).map(l => l.replace(/\*([^*]+)\*/g, '<em>$1</em>')).join('<br>');
+$('endkw').textContent = TI.keyword || 'TRADER';
+const CHAT2 = 'go long gold, small';
+const NTF2 = 'XAUUSDT perp · small';
+const MODS = ['market', 'spot', 'derivatives', 'earn', 'account', 'advanced', 'fiat', 'copy-trading', 'trading-bot', 'alpha-trade', 'strategy', 'tradfi', 'card', 'activity', 'oauth'];
+const HUE = ['#23C78E', '#FFC84A', '#7FD7FF', '#F0505A', '#B79CFF'];
+const chipEls = MODS.map((m, i) => { const d = document.createElement('div'); d.className = 'chip'; d.innerHTML = '<i></i>' + m; $('chips').appendChild(d); return d; });
+const PASTE = 'Read <span class="hide"></span>/SKILL.md and save it as a skill. Then help me trade on <span class="hide" style="width:150px"></span>.';
+
+// the week board: three contracts that trade all seven days, and Wall Street, which stops for the weekend (our drawing)
+const DX = 214, DW = 84;   // first day column and column width
+(function () { let h = '';
+  'MTWTFSS'.split('').forEach((d, i) => { h += `<text x="${DX + DW * i + DW / 2 - 4}" y="34" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="${i > 4 ? '#FFE1A0' : '#9AA3BE'}" letter-spacing="2">${d}</text>`; });
+  h += `<rect x="${DX + DW * 5 - 4}" y="0" width="${DW * 2}" height="560" rx="22" fill="rgba(247,166,0,.06)"/>`;
+  h += `<rect id="hbsun" x="${DX + DW * 6 - 2}" y="-8" width="${DW - 4}" height="452" rx="22" fill="rgba(247,166,0,.12)" stroke="#FFC84A" stroke-width="6" opacity="0"/>`;
+  const ICON = {
+    gold: '<path d="M10 34h44l8 26H2z" fill="#F7A600"/><path d="M19 8h26l6 22H13z" fill="#FFC84A"/>',
+    oil: '<path d="M32 4C32 4 8 32 8 46a24 20 0 0048 0C56 32 32 4 32 4z" fill="#7FD7FF"/><path d="M19 46a13 11 0 0010 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>',
+    stocks: '<rect x="4" y="34" width="12" height="26" rx="4" fill="#23C78E"/><rect x="20" y="20" width="12" height="40" rx="4" fill="#23C78E"/><rect x="36" y="28" width="12" height="32" rx="4" fill="#F0505A"/><rect x="52" y="6" width="12" height="54" rx="4" fill="#23C78E"/>',
+    wall: '<path d="M32 2L62 18H2z" fill="#6A7398"/><rect x="6" y="20" width="52" height="5" rx="2" fill="#6A7398"/><rect x="10" y="28" width="7" height="22" rx="2" fill="#6A7398"/><rect x="23" y="28" width="7" height="22" rx="2" fill="#6A7398"/><rect x="36" y="28" width="7" height="22" rx="2" fill="#6A7398"/><rect x="48" y="28" width="7" height="22" rx="2" fill="#6A7398"/><rect x="4" y="53" width="56" height="7" rx="2" fill="#6A7398"/>'
+  };
+  [['gold', 'Gold', 110], ['oil', 'Oil', 240], ['stocks', 'Stocks', 370]].forEach((r, k) => { const y = r[2];
+    h += `<g id="hbl${k}" opacity="0"><g transform="translate(0 ${y - 32})">${ICON[r[0]]}</g><text x="80" y="${y + 15}" font-family="Figtree" font-weight="800" font-size="44" fill="#F4F2ED" letter-spacing="-1">${r[1]}</text></g>`;
+    h += `<rect x="${DX}" y="${y - 32}" width="${DW * 7 - 8}" height="64" rx="32" fill="rgba(255,255,255,.05)"/>`;
+    h += `<rect id="hbb${k}" x="${DX}" y="${y - 32}" width="0" height="64" rx="32" fill="url(#amg)"/>`;
+    h += `<text id="hbt${k}" x="${DX + DW * 7 - 26}" y="${y + 12}" text-anchor="end" font-family="JBM" font-weight="800" font-size="32" fill="#1C1300" opacity="0">24/7</text>`; });
+  h += `<path d="M0 452H804" stroke="rgba(255,255,255,.12)" stroke-width="3"/>`;
+  h += `<g id="hbw" opacity="0"><g transform="translate(0 ${520 - 32})">${ICON.wall}</g><text x="80" y="535" font-family="Figtree" font-weight="800" font-size="40" fill="#9AA3BE" letter-spacing="-1">Wall St.</text>`;
+  for (let i = 0; i < 5; i++) h += `<rect class="hbp" x="${DX + DW * i + 4}" y="${520 - 28}" width="${DW - 16}" height="56" rx="16" fill="#4A5688"/>`;
+  h += `<text x="${DX + DW * 6 - 4}" y="582" text-anchor="middle" font-family="Inter" font-weight="700" font-size="22" fill="#9AA3BE" letter-spacing="3">CLOSED</text></g>`;
+  h += `<g id="hbm" opacity="0"><circle cx="${DX + DW * 6 - 4}" cy="512" r="26" fill="#FFE9A8"/><circle cx="${DX + DW * 6 + 8}" cy="502" r="23" fill="#131B3E"/><text id="hbz" x="${DX + DW * 6 + 34}" y="496" font-family="Figtree" font-weight="800" font-size="30" fill="#9AA3BE">z</text></g>`;
+  $('hbc').innerHTML = '<defs><linearGradient id="amg" x1="0" x2="1"><stop offset="0" stop-color="#C98700"/><stop offset="1" stop-color="#FFC84A"/></linearGradient></defs>' + h; })();
+
+// the weekend timeline: your dot on Sunday morning, the opening bell on Monday 9:30 in New York (our drawing). The grey band ends on Sunday at
+// 9 pm New York time, when NYSE Arca's overnight session starts (nyse.com, hours and calendars)
+const AX = 300, XS = 385, XB = 640, XC = 507;   // you: Sun 9:40; the opening bell: Mon 9:30; every NYSE session closed until Sun 9 pm (all New York time)
+(function () { let h = '';
+  h += `<rect id="tlcl" x="20" y="${AX + 28}" width="${XC - 20}" height="50" rx="16" fill="#26315F"/><text x="${(20 + XC) / 2}" y="${AX + 62}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="24" fill="#9AA3BE" letter-spacing="4">WALL ST. CLOSED</text>`;
+  h += `<path d="M20 ${AX}H792" stroke="rgba(255,255,255,.28)" stroke-width="6" stroke-linecap="round"/>`;
+  [[20, ''], [280, ''], [540, '']].forEach(p => { h += `<path d="M${p[0]} ${AX - 14}V${AX + 14}" stroke="rgba(255,255,255,.4)" stroke-width="5" stroke-linecap="round"/>`; });
+  [['SAT', 150], ['SUN', 410], ['MON', 666]].forEach((d, i) => { h += `<text id="tld${i}" x="${d[1]}" y="${AX + 150}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="34" fill="#9AA3BE" letter-spacing="5">${d[0]}</text>`; });
+  h += `<rect id="tlin" x="${XS}" y="${AX - 9}" width="0" height="18" rx="9" fill="#F7A600"/>`;
+  h += `<g id="tlbell" opacity="0"><path id="tlbl" d="M${XB} ${AX}V${AX}" stroke="#FFC84A" stroke-width="6" stroke-linecap="round"/>`
+    + `<g transform="translate(${XB} 150)"><path d="M-30 18c0-26 10-40 30-40s30 14 30 40l8 10h-76z" fill="#FFC84A"/><circle cx="0" cy="36" r="9" fill="#FFC84A"/><rect x="-5" y="-32" width="10" height="12" rx="4" fill="#FFC84A"/></g>`
+    + `<text x="${XB}" y="40" text-anchor="middle" font-family="Figtree" font-weight="800" font-size="40" fill="#F4F2ED" letter-spacing="-1">Opening bell</text>`
+    + `<text x="${XB}" y="80" text-anchor="middle" font-family="JBM" font-weight="700" font-size="24" fill="#9AA3BE">MON 9:30 · NEW YORK</text></g>`;
+  h += `<g id="tlyou" opacity="0"><circle cx="${XS}" cy="${AX}" r="34" fill="rgba(247,166,0,.25)"/><circle cx="${XS}" cy="${AX}" r="20" fill="#F7A600" stroke="#0E1532" stroke-width="5"/>`
+    + `<text x="${XS - 10}" y="${AX - 120}" text-anchor="middle" font-family="Figtree" font-weight="800" font-size="44" fill="#FFC84A" letter-spacing="-1">you</text>`
+    + `<text x="${XS - 10}" y="${AX - 76}" text-anchor="middle" font-family="JBM" font-weight="700" font-size="24" fill="#9AA3BE">SUN 9:40</text>`
+    + `<path d="M${XS} ${AX - 60}V${AX - 30}" stroke="#FFC84A" stroke-width="5" stroke-linecap="round"/></g>`;
+  $('tlc').innerHTML = h; })();
+
+// ---- captions: up to 3 words a line, never across a sentence or a comma
+const CHUNKS = (function () { const out = []; let cur = [];
+  const flush = () => { if (cur.length) { out.push(cur); cur = []; } };
+  WORDS.forEach((w, i) => { const len = cur.reduce((n, x) => n + x.t.length + 1, 0) + w.t.length;
+    if (cur.length && (cur.length >= 3 || len > 17 || cur[0].si !== w.si)) flush();
+    cur.push(w); if (/[.,?!]$/.test(w.t)) flush(); }); flush();
+  return out.map((ws, i) => ({ ws: ws, s: ws[0].s, e: 0 })); })();
+CHUNKS.forEach((c, i) => { const nx = CHUNKS[i + 1]; const last = c.ws[c.ws.length - 1].e; c.e = nx ? Math.min(nx.s, last + .55) : last + .35; });
+const capEl = $('cap'); let capIdx = -2; const meas = document.createElement('div'); meas.style.cssText = 'position:absolute;left:-9999px;top:0;white-space:nowrap;font:800 92px/1.16 Figtree,sans-serif;letter-spacing:-2px;text-transform:uppercase'; document.body.appendChild(meas);
+function capHTML(c) { return c.ws.map((w, k) => `<span class="w${w.kw ? ' kw' : ''}" data-k="${k}">${w.t.replace(/&/g, '&amp;')}</span>`).join(''); }
+function drawCap(t) {
+  let idx = -1; for (let i = 0; i < CHUNKS.length; i++) if (CHUNKS[i].ws[0].si > 1 && t >= CHUNKS[i].s - .03 && t < CHUNKS[i].e) idx = i;
+  if (idx !== capIdx) { capIdx = idx; if (idx < 0) capEl.innerHTML = ''; else { const c = CHUNKS[idx]; capEl.innerHTML = capHTML(c); if (c.sc === undefined) { meas.innerHTML = capHTML(c).replace(/class="w/g, 'style="display:inline-block;margin:0 11px;padding:4px 22px 0" class="w'); c.sc = Math.min(1, 860 / meas.getBoundingClientRect().width); } } }
+  if (idx < 0) { put(capEl, 0); return; }
+  const c = CHUNKS[idx]; const kids = capEl.children;
+  for (let k = 0; k < kids.length; k++) { const w = c.ws[k]; kids[k].className = 'w' + (w.kw ? ' kw' : '') + (t < w.s - .03 ? ' fut' : ''); const p = pr(t, w.s - .03, .14); kids[k].style.transform = `translateY(${((1 - eo(p)) * 22).toFixed(1)}px) scale(${(.86 + .14 * eb(p)).toFixed(3)})`; }
+  put(capEl, t >= T.cpost + .6 ? 1 - pr(t, EN(12) + .2, .2) : 1, 0, 0, c.sc);
+}
+
+// ---- cues (sound): made once from the same times the picture uses
+(function () {
+  cue(0, 'hit'); cue(.18, 'ding', .9); cue(T.sun, 'blip'); cue(T.ntf2, 'type', .35); cue(T.gold1, 'shimmer');
+  cue(T.s2 - .04, 'whoosh'); cue(T.type2, 'type', T.ord - .1 - T.type2); cue(T.ord, 'pop', 1.2); cue(T.rows[2], 'tick', 4); cue(T.rows[3], 'ok');
+  cue(T.s3, 'whoosh', .7); cue(T.s3 + .1, 'pop', .8); cue(T.brk, 'slash'); cue(T.cld, 'pop', 1.3); cue(T.cld + .08, 'ding');
+  cue(T.s4, 'whoosh'); cue(T.st1, 'stamp'); for (let i = 0; i < 15; i++) cue(T.count + i * .055, 'tick', i % 8); cue(T.diff, 'shimmer');
+  cue(T.s5, 'whoosh'); cue(T.gold, 'rise', .6); cue(T.tw, 'stamp'); cue(T.sun5, 'ding');
+  cue(T.oil, 'pop'); cue(T.oil + .1, 'rise', .4); cue(T.stk, 'pop', 1.1); cue(T.stk + .1, 'rise', .4); cue(T.wall, 'thud'); cue(T.slp, 'blip');
+  cue(T.s7, 'whoosh'); cue(T.sym, 'slash'); cue(T.say, 'pop'); cue(T.say + .08, 'type', .3); cue(T.g7, 'whoosh', .6); for (let i = 0; i < 3; i++) cue(T.g7 + .25 + i * .16, 'tick', i * 3); cue(T.finds, 'ok');
+  cue(T.s8, 'rise'); cue(T.s8 + .14, 'stamp', 1.3);
+  cue(T.s9, 'whoosh'); cue(T.s9 + .2, 'pop'); cue(T.mon, 'blip'); cue(T.opens, 'ding', 1.2); cue(T.alr, 'rise', .5); cue(T.ain, 'stamp');
+  cue(T.s10, 'whoosh'); cue(T.devx, 'slash'); cue(T.now, 'pop', 1.2); cue(T.onep, 'ding');
+  cue(T.s11, 'whoosh'); cue(T.paste + .3, 'paste', .7); cue(T.tst, 'ok');
+  cue(T.s12, 'whoosh'); cue(T.fol, 'click'); cue(T.ctype, 'type', Math.max(.3, T.ckw - T.ctype)); cue(T.cpost, 'click'); cue(T.cpost + .1, 'pop'); cue(T.send, 'send'); cue(T.send + .3, 'ding', 1.2);
+  CUES.sort((a, b) => a.t - b.t);
+})();
+
+// ---- the frame for second t
+function renderAt(t) {
+  // background drift
+  $('grid').style.transform = `translate(${(-(t * 7) % 120).toFixed(1)}px,${(-(t * 13) % 120).toFixed(1)}px)`;
+  put($('glow'), 1, 60 * Math.sin(t * .21), 40 * Math.cos(t * .17), 1 + .05 * Math.sin(t * .3));
+  put($('glow2'), 1, 80 * Math.cos(t * .19), 50 * Math.sin(t * .23), 1);
+  $('flash').style.opacity = (.22 * (1 - pr(t, T.s8 + .1, .28)) * (t >= T.s8 + .1 ? 1 : 0)).toFixed(3);
+  put($('series'), 1);
+
+  // 1 hook: the headline and the lock screen are there on frame 0; Claude's note lands, its second line types, the clock ticks on
+  { const out = pr(t, T.s2 - .05, .3); put($('h1'), 1 - out, 0, -70 * eo(out), 1);
+    const em = $('h1').querySelector('em'); if (em) em.style.transform = `scale(${(1 + .14 * Math.sin(Math.PI * pr(t, T.sun - .03, .3))).toFixed(3)}) rotate(${(-2.5 * Math.sin(Math.PI * pr(t, T.sun - .03, .3))).toFixed(2)}deg)`;
+    const lo = eio(pr(t, T.s2 - .05, .38)); put($('lock'), 1 - lo, -1100 * lo, 0, 1);
+    $('colon').style.opacity = Math.floor(t * 2) % 2 === 0 ? '1' : '.25';
+    const land = pr(t, 0, .32), nb = 1 + .05 * Math.sin(Math.PI * pr(t, T.gold1 - .05, .3));
+    put($('ntf'), 1, 0, -60 * (1 - eo(land)), (.92 + .08 * eb(land)) * nb);
+    $('ntf').style.boxShadow = '0 20px 50px rgba(2,4,16,.55),0 0 0 ' + (12 * (1 - pr(t, .12, .55))).toFixed(1) + 'px rgba(247,166,0,.7)';
+    const n = Math.floor(pr(t, T.ntf2, .5) * NTF2.length); $('ntf2').textContent = NTF2.slice(0, n); }
+
+  // 2 from bed, with one text: the text is typed, the order comes back filled
+  { const a = popIn(t, T.s2 - .02), up = eio(pr(t, T.s2, .4)), out = eio(pr(t, T.s4, .32));
+    const n = Math.floor(pr(t, T.type2, T.ord - .1 - T.type2) * CHAT2.length); const blink = Math.floor(t * 2.6) % 2 === 0 || (t > T.type2 && t < T.ord);
+    $('chatx').innerHTML = (t < T.type2 ? '<span class="ph">Tell it what you want</span>' : CHAT2.slice(0, n)) + (blink && t < T.s3 ? '<span class="cur"></span>' : '');
+    put($('chat'), a[0] * (1 - out), 90 - 1100 * out, lerp(850, 316, up), a[1] * (t >= T.cld ? 1 + .04 * Math.sin(Math.PI * pr(t, T.cld, .3)) : 1));
+    const b = popIn(t, T.s2 + .25, .3); put($('tsun'), b[0] * (1 - eio(pr(t, T.s3, .25))), 990 - $('tsun').offsetWidth, 236, b[1], -3);
+    const oo = eio(pr(t, T.s3, .3)), o = popIn(t, T.ord, .36); put($('ord'), o[0] * (1 - oo), -1100 * oo, 30 * (1 - eo(pr(t, T.ord, .36))), o[1]);
+    for (let i = 1; i <= 4; i++) { const p = pr(t, T.rows[i - 1], .2); const el = $('or' + i); el.style.opacity = p.toFixed(3); el.style.transform = `translateX(${((1 - eo(p)) * 36).toFixed(1)}px)`; } }
+
+  // 3 not to a broker: to Claude
+  { const v = vis(t, T.s3 + .05, T.s4, .16, .2); const a = popIn(t, T.s3 + .08, .3); put($('brk'), a[0] * v * (t >= T.brk + .2 ? .55 : 1), 0, 40 * (1 - eo(pr(t, T.s3 + .08, .3))), a[1]);
+    const sp = eo(pr(t, T.brk, .14)); sat('brkl', 'x2', 40 + 330 * sp); sat('brkl', 'y2', 400 - 360 * sp); put($('brkx'), (t >= T.brk ? 1 : 0) * v, 0, 0, 1);
+    const c = popIn(t, T.cld, .34); put($('cld'), c[0] * v, 0, 40 * (1 - eo(pr(t, T.cld, .34))), c[1] * (1 + .03 * Math.sin((t - T.cld) * 6) * (t > T.cld + .3 ? 1 : 0))); }
+
+  // 4 a major exchange wrote Claude a trading skill; fifteen modules
+  { const v = vis(t, T.s4 + .05, T.count, .18, .14), a = eo(pr(t, T.s4 + .05, .34)); put($('skill'), v, 0, 50 * (1 - a), .96 + .04 * a);
+    const s = popIn(t, T.st1, .3); put($('st1'), s[0] * v, 540 - $('st1').offsetWidth / 2, 236, lerp(1.8, 1, eo(pr(t, T.st1, .2))), -3);
+    const cv = vis(t, T.count, T.s5, .14, .18); const n = t < T.count ? 1 : Math.min(15, 1 + Math.floor((t - T.count) / .055));
+    $('cntn').textContent = n; const bump = t >= T.count && n < 15 ? .04 * (1 - ((t - T.count) / .055 % 1)) : (n === 15 ? .1 * (1 - pr(t, T.count + .78, .3)) : 0);
+    put($('cnt'), cv, 0, 30 * (1 - eo(pr(t, T.count, .3))), 1 + bump);
+    chipEls.forEach((el, i) => { const t0 = T.count + .1 + i * .055, p = popIn(t, t0, .3); const col = i % 3, row = Math.floor(i / 3);
+      const q = pr(t, T.diff + i * .03, .3), pulse = t >= T.diff ? Math.sin(Math.PI * q) * .09 : 0;
+      el.firstChild.style.background = t >= T.diff + i * .03 ? HUE[i % 5] : '#4A5688';
+      el.style.borderColor = t >= T.diff + i * .03 ? HUE[i % 5] + '88' : 'rgba(255,255,255,.10)';
+      put(el, p[0] * cv, col * 310, 40 + row * 80, p[1] + pulse); }); }
+
+  // 5-6 the week board: gold all seven days, Sundays too; oil and stocks join; Wall Street greys out for the weekend
+  { const v = vis(t, T.s5, T.s7, .2, .2), a = eo(pr(t, T.s5, .34)); put($('hb'), v, 0, 60 * (1 - a), .95 + .05 * a);
+    if (v > 0) { [T.gold - .1, T.oil, T.stk].forEach((t0, k) => { const u = eio(pr(t, t0, .55)); sat('hbb' + k, 'width', (DW * 7 - 8) * u); $('hbl' + k).setAttribute('opacity', pr(t, t0 - .12, .2).toFixed(2)); $('hbt' + k).setAttribute('opacity', pr(t, t0 + .5, .2).toFixed(2)); });
+      const sv = pr(t, T.sun5, .2); $('hbsun').setAttribute('opacity', (sv * (.75 + .25 * Math.sin((t - T.sun5) * 7))).toFixed(2));
+      $('hbw').setAttribute('opacity', pr(t, T.wall, .25).toFixed(2)); $('hbm').setAttribute('opacity', pr(t, T.slp, .25).toFixed(2));
+      $('hbz').setAttribute('transform', `translate(${(6 * Math.sin(t * 3)).toFixed(1)} ${(-8 * ((t * 1.2) % 1)).toFixed(1)})`); }
+    const w = popIn(t, T.tw, .3); put($('tw'), w[0] * vis(t, T.tw, T.s6 + .1, .05, .2), 700, 262, lerp(1.6, 1, eo(pr(t, T.tw, .2))), -6); }
+
+  // 7 no symbol needed: say gold, and it finds it
+  { const v = vis(t, T.s7, T.say + .05, .16, .16), q = popIn(t, T.s7 + .02, .3); put($('sy'), q[0] * v, 0, 0, q[1]);
+    const sp = $('sy').firstElementChild, ln = sp.lastElementChild; ln.style.width = ((sp.offsetWidth + 36) * eo(pr(t, T.sym, .16))).toFixed(1) + 'px'; sp.style.color = t >= T.sym + .2 ? '#8E97B8' : '#F4F2ED';
+    const bv = vis(t, T.say, T.s8, .08, .16), b = popIn(t, T.say, .26), n = Math.floor(pr(t, T.say + .08, .3) * 4);
+    $('jbt').innerHTML = 'gold'.slice(0, n) + '<span style="opacity:0">' + 'gold'.slice(n) + '</span>';
+    const jb = $('jb'); jb.style.transformOrigin = '100% 100%'; put(jb, b[0] * bv, 990 - jb.offsetWidth, 232, b[1]);
+    const fv = vis(t, T.g7, T.s8, .2, .16), fi = eo(pr(t, T.g7, .34)); put($('fd'), fv, 0, 60 * (1 - fi), .94 + .06 * fi);
+    if (fv > 0) { $('fdbar').style.width = (100 * eo(pr(t, T.g7 + .2, T.finds - T.g7 - .2))).toFixed(1) + '%';
+      const found = t >= T.finds; $('fdh').textContent = found ? 'Found ✓' : 'Finding the contract…'; $('fdh').style.color = found ? '#23C78E' : '';
+      [1, 2, 3].forEach(i => { const el = $('fr' + i), t0 = T.g7 + .25 + (i - 1) * .16, on = !found && t >= t0 && t < t0 + .16;
+        el.style.background = i === 3 && found ? 'rgba(247,166,0,.22)' : on ? 'rgba(255,255,255,.12)' : 'rgba(255,255,255,.04)';
+        el.style.boxShadow = i === 3 && found ? 'inset 0 0 0 4px #FFC84A' : 'none';
+        el.style.opacity = i === 3 || !found ? '1' : '.45'; el.style.transform = i === 3 && found ? `scale(${(1 + .05 * Math.sin(Math.PI * pr(t, T.finds, .3))).toFixed(3)})` : ''; });
+      $('fr3e').textContent = found ? 'gold ✓' : 'gold'; $('fr3e').style.color = found ? '#FFC84A' : ''; } }
+
+  // 8 the rehook
+  { const v = vis(t, T.s8 + .1, T.s9, .08, .2); const a = popIn(t, T.s8 + .14, .3);
+    put($('crazy'), a[0] * v, 0, 120, lerp(1.7, 1, eo(pr(t, T.s8 + .14, .22))) * (1 + .04 * pr(t, T.s8 + .3, 1.6)), -4); }
+
+  // 9 Monday morning, Wall Street opens, and you were already in
+  { const v = vis(t, T.s9, T.s10, .2, .2), a = eo(pr(t, T.s9, .34)); put($('tl'), v, 0, 60 * (1 - a), .95 + .05 * a);
+    if (v > 0) { const y = popIn(t, T.s9 + .2, .34); $('tlyou').setAttribute('opacity', y[0].toFixed(2));
+      ['tld0', 'tld1', 'tld2'].forEach((id, i) => { const on = (i === 1 && t < T.mon) || (i === 2 && t >= T.mon); $(id).setAttribute('fill', on ? '#FFC84A' : '#9AA3BE'); });
+      $('tlbell').setAttribute('opacity', pr(t, T.opens - .1, .2).toFixed(2)); const bl = eo(pr(t, T.opens - .1, .3)); $('tlbl').setAttribute('d', `M${XB} ${AX}V${(AX - (AX - 200) * bl).toFixed(1)}`);
+      const sw = Math.sin(Math.PI * 4 * pr(t, T.opens, .6)) * 14 * (1 - pr(t, T.opens, .6)); $('tlbell').children[1].setAttribute('transform', `translate(${XB} 150) rotate(${sw.toFixed(1)})`);
+      sat('tlin', 'width', (XB - XS + 152) * eio(pr(t, T.alr, .5))); }
+    const s = popIn(t, T.ain, .3); put($('ain'), s[0] * vis(t, T.ain, T.s10, .05, .2), 540 - $('ain').offsetWidth / 2, 940, lerp(1.7, 1, eo(pr(t, T.ain, .2))), -3); }
+
+  // 10 this used to take a broker and office hours; now it takes one sentence
+  { const v = vis(t, T.s10, T.s11, .2, .2); const a = eo(pr(t, T.s10, .34)); put($('dev'), v * (t >= T.now ? lerp(1, .55, pr(t, T.now, .3)) : 1), 0, 50 * (1 - a), 1);
+    const sp = eo(pr(t, T.devx, .14)); sat('devl', 'x2', 40 + 820 * sp); sat('devl', 'y2', 290 - 250 * sp); put($('devx'), (t >= T.devx ? 1 : 0) * v, 0, 0, 1);
+    const n = popIn(t, T.now, .36); put($('now'), n[0] * v, 0, 0, n[1] * (1 + .05 * Math.sin(Math.PI * pr(t, T.onep, .3)))); }
+
+  // 11 setup: one pasted line
+  { const v = vis(t, T.s11, T.s12, .2, .2); const a = popIn(t, T.s11 + .02, .32); put($('paste'), a[0] * v, 0, 0, a[1]);
+    const on = t >= T.paste; $('pastex').innerHTML = on ? PASTE : '<span class="ph">Paste here</span><span class="cur"></span>';
+    $('paste').style.boxShadow = on ? '0 26px 70px rgba(2,4,16,.6),0 0 0 ' + (10 * (1 - pr(t, T.paste, .4))).toFixed(1) + 'px rgba(247,166,0,.75)' : '';
+    const o = popIn(t, T.paste + .12, .3); put($('oneline'), o[0] * v, 790, 352, o[1], 5);
+    const k = popIn(t, T.tst, .34); put($('toast'), k[0] * v, 0, 0, k[1]); }
+
+  // 12 the CTA: follow, comment the keyword, get the setup
+  { const v = t >= T.s12 ? pr(t, T.s12, .2) : 0; const a = eo(pr(t, T.s12, .36)); put($('prof'), v, 0, 50 * (1 - a), 1);
+    const f = t >= T.fol; const fp = f ? 1 + .12 * Math.sin(Math.PI * pr(t, T.fol, .26)) : 1; const fo = $('fol');
+    fo.textContent = f ? 'Following ✓' : 'Follow'; fo.style.background = f ? 'transparent' : '#F6F3EA'; fo.style.color = f ? '#F4F2ED' : '#14182B'; fo.style.boxShadow = f ? 'inset 0 0 0 4px rgba(255,255,255,.35)' : 'none'; fo.style.transform = `scale(${fp.toFixed(3)})`;
+    const c = popIn(t, T.s12 + .22, .32); const posted = t >= T.cpost; const kw = TI.keyword || 'TRADER';
+    const n = Math.floor(pr(t, T.ctype, Math.max(.3, T.ckw - T.ctype)) * kw.length);
+    $('cint').innerHTML = posted || n === 0 ? '<span class="ph">Add a comment…</span>' : kw.slice(0, n);
+    $('cpostb').style.opacity = !posted && n === kw.length ? 1 : .35; $('cpostb').style.transform = `scale(${(t >= T.cpost - .1 && t < T.cpost + .12 ? 1.25 : 1)})`;
+    put($('cin'), c[0] * v, 0, 0, c[1]);
+    $('cm1t').textContent = kw; const p1 = popIn(t, T.cpost + .06, .3); put($('cm1'), p1[0] * v, 0, 0, p1[1]);
+    const p2 = popIn(t, T.send + .25, .36); $('cm2').style.transformOrigin = '0% 50%'; put($('cm2'), p2[0] * v, 0, 0, p2[1]);
+    const e = popIn(t, EN(12) + .32, .34); put($('endline'), e[0], 0, 0, e[1]); }
+
+  drawCap(t);
+}
+window.renderAt = renderAt;
+document.fonts.ready.then(() => Promise.all(['500 20px Figtree', '600 20px Figtree', '700 20px Figtree', '800 20px Figtree', '500 20px JBM', '700 20px JBM', '800 20px JBM', '600 20px Inter', '700 20px Inter', '900 20px Fraunces'].map(f => document.fonts.load(f)))).then(() => { renderAt(0); window.__ready = true; });
+</script>
+</body></html>

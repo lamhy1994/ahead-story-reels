@@ -29,6 +29,8 @@ def checks(T):
         c = L - P["cta"]["s"]
         if not 4 <= c <= 8.5: print(f"WARN: the CTA takes {c:.1f} s (aim for 4-7 s plus the hold)")
         if P["cta"]["s"] / L < 0.80: print(f"WARN: the CTA starts at {100 * P['cta']['s'] / L:.0f}% of the video; the references start it at about 90%")
+    # open and close loops (Keith, 11 Dec 2026, WAVE.md): LOOPS names what each line answers and what it leaves open
+    import loops; bad += loops.report(S, getattr(script, "LOOPS", None), T, getattr(script, "PARTS", None), plain)
     return bad
 
 if __name__ == "__main__":

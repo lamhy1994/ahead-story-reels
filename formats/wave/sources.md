@@ -1,45 +1,26 @@
-# Sources for special 001 (all read on 8 Dec 2026)
-The exchange is Bybit. Its name is never said or shown in the video or the caption (ai-reel-formula §0).
+# Sources for wave 5, "Gold on a Sunday, by text?" (all read on 11 Dec 2026)
+The exchange is Bybit. Its name is never said or shown in the video or the caption (WAVE.md).
+The first wave video written as open and close loops (Keith, 11 Dec 2026, "use this strategy please", about @seo.bros's Reel
+instagram.com/reel/Dgv6I7KR4gw). The ladder is LOOPS in script.py; tts_wave.py printed it and found no line that opens or answers nothing.
+Repository: github.com/bybit-exchange/skills, fresh clone, commit cb60cd3 (4 Dec 2026), version 1.7.14. We read the files; we have not
+run the skill (the guide page says so).
 
 | what the video says or shows | source |
 |---|---|
-| An exchange lets an AI assistant trade from a plain sentence; "its own skill", open source (MIT); "v1.7.14 · updated 3 Dec 2026" | github.com/bybit-exchange/skills: README and SKILL.md (version 1.7.14, frontmatter `updated: 2026-12-03`, release commit 4 Dec 2026). Bybit's AI Hub page (bybit.com/ai, copy of 21 Nov 2026) links to the repository |
-| 15 modules, and their names on the chips | SKILL.md, "Module Index": market, spot, derivatives, earn, account, advanced, fiat, copy-trading, trading-bot, alpha-trade, strategy, tradfi, card, activity, oauth |
-| One reads live prices and funding rates | README, Market row; SKILL.md index (market) |
-| Another opens a long or a short with a stop and a target | README, Derivatives row (long/short, leverage, TP/SL); modules/derivatives.md |
-| Another sets up grid bots | README, Trading Bot row (spot/futures grid bots, DCA, martingale, combo) |
-| The AI gets its own sub-account, capped at 5,000 USD by default | Help Center, "Introduction to the AI Subaccount" (last updated 20 Nov 2026): Cap Limit, default 5,000 USD |
-| The AI can't raise that limit; only you can | Bybit Learn, "AI subaccount: How to execute your first trade" (3 Jul 2026): permissions are set from the main account and the agent can't change them |
-| Before any real order it asks you to type CONFIRM | SKILL.md, "Structured Operation Confirmation (Mainnet only)": a card, then CONFIRM as a message of its own, from a person, one per operation. This is a rule the skill gives the assistant, so the video says "asks", never "can't" |
-| Paste one line into Claude | README "How It Works" and the AI Hub page: one sentence that points the assistant at SKILL.md. The line on screen is our wording (the guide page's), with the exchange's name covered |
-| "No key for the AI" on the main account | SKILL.md, "Mandatory Key hygiene": a dedicated sub-account for AI trading |
+| "It's Sunday, and you just traded gold." Lock screen: Sunday 9:41, a note "Gold · long opened ✓", "XAUUSDT perp · small" | Bybit Learn, "What are TradFi Perpetuals on Bybit? Trading traditional markets 24/7" (dated 29 Jul 2026): the contracts track gold, silver, crude oil and major stocks, and trading runs 24/7, including weekends and holidays when the underlying market is closed. https://www.bybit.com/en/learn/bybit-tradfi/tradfi-perpetual-contracts. The note is an EXAMPLE (tagged); "small" is the size, no amount |
+| "From bed, with one text." The text "go long gold, small"; the order card (XAUUSDT perp, LONG, small, filled ✓) | modules/tradfi.md, "User might say: ... \"Open a gold perpetual\"", commodity perpetuals `XAUUSDT` (gold); orders through the standard order endpoint. The card is an EXAMPLE. "One text": on the live exchange the skill also shows the order and waits for a word of confirmation; that is on the guide page ("Limits, safety and fine print"), not in the video (WAVE.md, Keith 8 Dec) |
+| "Not to a broker. To Claude." | Our contrast; README: works with Claude (Code, Desktop, API) among other assistants |
+| "A major exchange wrote Claude a trading skill. Fifteen modules." Card "SKILL.md · v1.7.14 · 15 modules"; 15 chips | README ("Bybit AI Trading Skill", MIT); SKILL.md `version: 1.7.14`; modules/: account, activity, advanced, alpha-trade, card, copy-trading, derivatives, earn, fiat, market, oauth, spot, strategy, tradfi, trading-bot (15 .md files, the chip names) |
+| "Its gold contract runs twenty-four seven. Sundays too." The week board, gold bar across all seven days, "24/7" | Bybit Learn (29 Jul 2026), above: "24/7, including weekends and holidays". Bybit Learn, "How to trade TradFi Perpetuals on Bybit" (3 Dec 2026): "Normally available 24/7, including when the underlying market is closed"; trading pauses for stock split adjustments (announced in advance). https://www.bybit.com/en/learn/bybit-tradfi/trade-tradfi-perpetuals-bybit |
+| "Oil? Same. Even stocks, while Wall Street sleeps." Oil and stocks bars; Wall St. Mon-Fri, closed Sat/Sun | Bybit Learn (29 Jul 2026): crude oil and "major US-listed equities", 24/7. modules/tradfi.md: `CLUSDT` (crude oil), equity perpetuals (`symbolType=stock`) and xStocks (tokenized stocks, spot, 24/7 in the same article's table). Wall Street: NYSE core session 9:30 a.m.-4:00 p.m. ET; no session on Saturday; NYSE Arca's overnight session starts Sunday 9 p.m. ET (nyse.com, Holidays and trading hours, read 11 Dec 2026, https://www.nyse.com/markets/hours-calendars). The board is a week-level drawing: its Sunday cell is closed until that evening |
+| "You don't even need the symbol. Say gold, and it finds it." "XAUUSDT?" struck out; the finder lands on XAUUSDT gold | modules/tradfi.md, Disambiguation Rules: commodity names ("go long gold") -> instrument discovery with `symbolType=commodity`, default to the commodity perpetual (`XAUUSDT`); symbols are looked up, never guessed. Rows XAGUSDT (silver), CLUSDT (crude oil), XAUUSDT (gold) are the module's own examples. The skill then shows the symbol for confirmation (guide page, not the video). Panel tagged EXAMPLE |
+| "But here's the strangest part." | rehook |
+| "Monday morning, the opening bell rings. And you were already in." Timeline: you on Sunday 9:40, grey "Wall St. closed" until Sunday 9 pm, the opening bell Monday 9:30, New York | NYSE core open 9:30 a.m. ET (nyse.com, above). A position opened on Sunday is open before Monday's bell: a consequence, not a claim about any result. Not said: "the gold market is closed on Sunday", because CME's 1-Ounce Gold futures now trade 24/7 (cmegroup.com, 1-Ounce Gold, "Trades 24/7"), while standard COMEX gold (GC) trades Sunday-Friday 6:00 p.m.-5:00 p.m. ET (CME gold futures fact card) |
+| "This used to take a broker and office hours. Now it takes one sentence." | Our contrast (a brokerage account and market hours for stocks and gold, against one chat) |
+| "Setup is one line. Paste it into Claude."; toast "Skill saved · 15 modules" | README, "How It Works"; our guide's install line (aheadlearn.app/claude) with the exchange's name covered |
+| CTA: comment TRADER -> the whole setup | aheadlearn.app/claude: install, account, AI Subaccount, first order, and the gold/oil/stocks request (CL_W4: "What are gold (XAUUSDT) and oil (CLUSDT) trading at? Which tokenized stocks can I trade?") |
 
-Examples on screen (all marked EXAMPLE): the order preview (BTCUSDT perp, long, 0.01 BTC, stop -2.0%, target +4.0%), the price card
-(97,458.8), the chart with entry, stop and target, the grid bot, the order summary. None is a real quote or a result.
-
-Not in the video, and on the guide page under "What we couldn't confirm": the key's lifetime (90 days in the Help Center and Bybit
-Learn, 30 in SKILL.md); whether the AI Subaccount is offered everywhere; that we have not run the skill ourselves.
-
-The reference Reels were watched with vidIQ (20 credits, 8 Dec 2026). Their subject: github.com/Jakeschincariol/day-trader-skill
-(11 skills, US stocks, paper trading through Alpaca).
-
-## Added for version 3
-| what the video says or shows | source |
-|---|---|
-| "Forty buttons": the order form in the hook | Our own drawing with exactly 40 buttons, all generic trading terms. It is no real app and claims nothing about one |
-| "Scared of a crash while you sleep? Tell it where to get you out." (a stop that takes you out at -5%, EXAMPLE) | README, Derivatives row: TP/SL, trailing stop, conditional orders. A stop is an order on the exchange, so it does not need the assistant awake |
-| "Too lazy to check the price? Just ask." | README, Market row; SKILL.md: public market data needs no key |
-| "Want a grid bot? One sentence. No code." | README, Trading Bot row; "No packages, no CLI tools, no config files" (README) |
-| "It won't predict the market. It just does the boring part." | SKILL.md is a set of API instructions: nothing in it forecasts prices |
-
-## Added for version 4
-| what the video says or shows | source |
-|---|---|
-| "it scans the whole market for you" (top movers, EXAMPLE figures) | README, Market row: prices and tickers; public market data needs no key (SKILL.md) |
-| "a bot trades every dip and every pump, around the clock" | README, Trading Bot row: spot and futures grid bots, DCA. A grid bot's orders sit on the exchange, so it runs with the chat closed. It says what the bot does, not what it earns |
-| "you're copying one of the top pros" | README, Copy Trading row: follow top traders, classic and TradFi copy trading |
-| "Gold. Oil. Even stocks. Same chat." | SKILL.md index, tradfi: xStocks (tokenized stocks), XAUUSDT, XAGUSDT, CLUSDT |
-| "Idle coins? Tell it to put them to work." | README, Earn row: flexible savings, on-chain staking, dual assets. No rate is shown |
-| "It never sleeps ... your bots are still trading while you snore." (trade counter, EXAMPLE) | as the grid bot above |
-| "No charts. No code." "This used to take a developer." | README: no packages, CLI tools or config files; before, the same calls meant writing code against the API |
-| Not in the video any more | the AI Subaccount's cap, CONFIRM and the honest line: they are on the guide page, in "Limits, safety and fine print" |
+Examples on screen (all tagged EXAMPLE): the lock-screen note, the order card, the finder. No price, no balance, no P&L, no amount.
+Voice: bm_george at 1.22 (at 1.2 the listening check heard "Claude" as "clod"; at 1.22 it heard "claude"). Checks: 40.8 s, 106 words,
+159 wpm, every caption word heard in the final mix, qa PASS (one hard cut at 21.8 s: the rehook flash, by design). The voice-only
+listening check wrote numbers as digits ("15", "24 7"): the same words.

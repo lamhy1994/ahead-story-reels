@@ -161,3 +161,11 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - 新的每日任务：早上 9:37（马来西亚时间）做 1 支并自动发。格式、规则、做法全在 `formats/wave/WAVE.md`；指令在 `WAVE_TASK_PROMPT.md`；题目排队在 `wave/topics.md`；记录在 `wave/wave.json`。
 - 不变的底线：片里不保证赚钱、不出现盈利数字、不提交易所名字；安全内容在 aheadlearn.app/claude 靠后的一节。
 - 留言一律不自动回（Keith 的老规则，他还没说可以）。含关键词（TRADER）的留言，任务在报告里附上一句可直接贴的回复，由 Keith 自己回；报告过的留言记在 `wave/replies.json`。
+
+## 16. 11 Dec：开环、闭环（open and close loops）
+- Keith 发来 @seo.bros 的 Reel（instagram.com/reel/Dgv6I7KR4gw，「怎样让影片科学上不可能被滑走？开环再闭环」），说 "use this strategy please"。
+- 做法：每一句都回答观众上一秒在想的问题，同时留下一个新的、更怪的问题；最后一句才把开头的问题收掉。script.py 多了 `LOOPS`（每句一对：它回答什么、它留下什么）；`template/loops.py` 打印这条问题链，有一句没开新问题、或没回答任何问题，就不让渲染。turn 写在 SKILL.md §0，wave 写在 `formats/wave/WAVE.md`。仍然只有一个旁白（Keith 说过不要第二个声音）。
+- 为什么急：wave 头 4 支是清单式（"One text, and …" 连 4–5 次），前 3 秒走掉 64–82%（turn 约 33%），播放 112 → 42 → 23。
+- 第一支 loop 版 wave 5「Gold on a Sunday, by text?」在 `wave/005-gold-sunday/`，40.8 秒，检查全过，已发给 Keith 看；按「每天 1 支」，由 12 Dec 9:37 的任务重新渲染后自动发（wave.json 里 `"ready": true`）。`formats/wave/` 现在是它的复本。
+- 事实上的一处收窄：不说「黄金市场星期天休市」（CME 的 1 盎司黄金期货现在 24/7）；改用华尔街的开盘钟（NYSE 9:30，周日晚 9 点起有 Arca 夜盘，画面的灰带画到那里）。
+

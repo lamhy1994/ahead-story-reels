@@ -45,7 +45,7 @@ from hooklab import r10
 EP = {e["permalink"].rstrip("/").split("/")[-1]: e for e in json.load(open("episodes.json")) if e.get("permalink")}
 try:                                     # the wave videos (WAVE.md) are logged in wave/wave.json, not in episodes.json: they get their own format row
     for _w in json.load(open("wave/wave.json")):
-        if _w.get("permalink"): EP[_w["permalink"].rstrip("/").split("/")[-1]] = {"n": 900 + _w["n"], "title": f"W{_w['n']} {_w['title']}", "format": "wave", "length_s": _w.get("length_s")}
+        if _w.get("permalink"): EP[_w["permalink"].rstrip("/").split("/")[-1]] = {"n": 900 + _w["n"], "title": f"W{_w['n']} {_w['title']}", "format": "wave-loops" if _w.get("format") == "loops" else "wave", "length_s": _w.get("length_s")}   # loops: from wave 5 (11 Dec 2026)
 except FileNotFoundError: pass
 rows = list(read().values()); num = lambda r, k: float(r[k]) if ok(r.get(k)) else 0.0
 out = ["# Numbers by episode (Instagram owner insights, free)", "",
