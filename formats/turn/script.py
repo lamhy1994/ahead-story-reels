@@ -25,6 +25,22 @@ PAUSE = [0.22, 0.30, 0.22, 0.24, 0.26, 0.30, 0.45, 0.0]               # silence 
 TAIL = 2.9                                                            # seconds held after the last word (default 1.25): the last card needs time to be read
 PARTS = {"hook": [0], "lock": [1, 2], "body1": [3, 4, 5, 6], "rehook": [7], "body2": [8], "lesson": [9, 10]}
 
+# Open and close loops (Keith, 11 Dec 2026, SKILL.md §0): for each sentence, what the viewer was wondering that it answers, and the
+# new question it leaves (ending with ?). Only the last line opens nothing, and it closes the hook's question. tts.sh prints the ladder.
+LOOPS = [
+ ("", "why does the line I leave always start moving?"),                                  # 1
+ ("what has this got to do with me?", "what do I do when I trade?"),                       # 2
+ ("do I really?", "why, then?"),                                                           # 3
+ ("why does the other line move?", "and in trading?"),                                     # 4
+ ("what is trading's version?", "so what happens to my line?"),                            # 5
+ ("what happens to my line?", "so what do I do?"),                                         # 6
+ ("what do I do?", "then how do I know when my line is really bad?"),                      # 7
+ ("how do I know?", "isn't three in a row proof?"),                                        # 8  rehook
+ ("isn't it proof?", "so where am I going wrong?"),                                        # 9
+ ("where am I going wrong?", "why won't I wait?"),                                         # 10
+ ("why does the other line always move? (the hook)", ""),                                  # 11
+]
+
 # The headline that stays on screen (OPEN text = banner): 2 lines, 10 words at most, *one* amber word. HOOK_SUB is the small tag on its top edge.
 HOOK = ["Why the other line", "always moves *faster*"]
 HOOK_SUB = "the checkout-line problem"

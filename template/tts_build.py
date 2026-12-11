@@ -194,7 +194,9 @@ def v3_report(T):
         if re.search(r"\b[Cc]omment:?\s+[A-Z]{3,}\b", cta_text): bad.append("arm O must not ask for a keyword: the cheat sheet is in the comments, then one open question")
         if "?" not in cta_text or not c.get("ask"): bad.append("arm O: the CTA ends on one open question about the lesson (CTA[\"ask\"], and say it)")
         if "comments" not in cta_text.lower(): print("WARN: arm O: say where the cheat sheet is (\"... is in the comments\")")
-    if TURN: pass
+    if TURN:
+        # open and close loops (Keith, 11 Dec 2026, SKILL.md §0): LOOPS names what each line answers and what it leaves open
+        import loops; bad += loops.report(S, getattr(script, "LOOPS", None), T, parts, plain)
     elif not sheet: bad.append("no SHEET in script.py (the cheat sheet a commenter gets)")
     elif len(sheet) > 700: bad.append(f"SHEET has {len(sheet)} characters; 700 at most")
     for name, txt in (("SHEET", sheet), ("the script", " ".join(plain(x[0]) for x in S)), ("LESSON", " ".join(les or []) + " " + (getattr(script, "LESSON_USE", "") or ""))):
