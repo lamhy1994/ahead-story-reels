@@ -1178,3 +1178,24 @@ export function podiumGeo(o = {}) {
   for (let i = 0; i < 3; i++) { b.box(w, H[i], d, body, X[i], H[i] / 2, 0); b.box(w + 0.02, 0.14, d + 0.02, band[i], X[i], H[i] - 0.07, 0); b.box(w + 0.04, 0.06, d + 0.04, 0xD9D3C4, X[i], 0.03, 0); }
   return { mesh: b.mesh(), H, X, w, d };
 }
+// ───────── bedroom (episode 66, Five More Minutes): a twin-bell alarm clock facing +z, origin at its feet, about 0.42 m tall
+// (g.userData = { hr, mn }: the hour and minute hands, rotate with rotation.z = -angle); and a bed with its head at -z (headboard, frame,
+// mattress, pillow; 1.36 x 2.1 m, origin at floor centre). Episode 66's scene.js adds the ring marks, the arm that hits snooze and the Zz.
+export function alarmClock(col = 0xD83A34) {
+  const g = new THREE.Group(), b = new GB();
+  b.cyl(0.17, 0.17, 0.11, 20, col, 0, 0.21, 0, Math.PI / 2, 0, 0);
+  b.cyl(0.145, 0.145, 0.02, 20, 0xFBFAF4, 0, 0.21, 0.056, Math.PI / 2, 0, 0);
+  for (const s of [-1, 1]) { b.ball(0.075, 1, 0xC9CED6, s * 0.105, 0.37, 0, 1, 0.75, 1); b.cyl(0.012, 0.012, 0.1, 4, 0x6A707C, s * 0.1, 0.03, 0, 0, 0, s * 0.35); }
+  b.box(0.03, 0.06, 0.03, 0x6A707C, 0, 0.38, 0); b.cyl(0.03, 0.03, 0.04, 8, 0x2A2E36, 0, 0.405, 0);
+  for (let k = 0; k < 12; k++) { const a = k / 12 * Math.PI * 2; b.box(0.012, k % 3 ? 0.012 : 0.028, 0.01, 0x1C1C22, Math.sin(a) * 0.12, 0.21 + Math.cos(a) * 0.12, 0.068); }
+  g.add(b.mesh());
+  const hand = (len, w) => { const h = new GB(); h.box(w, len, 0.012, 0x1C1C22, 0, len / 2 - 0.015, 0); const m = h.mesh(); m.position.set(0, 0.21, 0.072); g.add(m); return m; };
+  g.userData = { hr: hand(0.07, 0.016), mn: hand(0.105, 0.011) };
+  return g;
+}
+export function bedGeo(o = {}) {
+  const b = new GB();
+  b.box(1.36, 0.36, 2.1, o.frame ?? 0x8A5A3A, 0, 0.18, 0); b.box(1.28, 0.2, 2.0, o.sheet ?? 0xF6F3EC, 0, 0.46, 0); b.box(1.4, 1.0, 0.1, o.head ?? 0x7A4A2E, 0, 0.6, -1.06);
+  b.box(0.9, 0.14, 0.45, 0xFFFFFF, 0, 0.62, -0.73);
+  return b.geo();
+}
