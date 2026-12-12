@@ -24,3 +24,5 @@ Examples on screen (all tagged EXAMPLE): the lock-screen note, the order card, t
 Voice: bm_george at 1.22 (at 1.2 the listening check heard "Claude" as "clod"; at 1.22 it heard "claude"). Checks: 40.8 s, 106 words,
 159 wpm, every caption word heard in the final mix, qa PASS (one hard cut at 21.8 s: the rehook flash, by design). The voice-only
 listening check wrote numbers as digits ("15", "24 7"): the same words.
+
+Posted 12 Dec 2026 (https://www.instagram.com/reel/Dg1KDxJhIsv/). Before posting, the same day: fresh clone of the skills repository (still cb60cd3, version 1.7.14, 15 module .md files, tradfi.md unchanged in the lines used); both Bybit Learn pages and nyse.com's Holidays & Trading Hours read again through stored copies of 11 Dec (24/7 including weekends and holidays; 9:30 a.m. to 4:00 p.m. ET; Arca overnight from Sunday 9:00 p.m.); the guide page's install line and gold request read in the site repository. Not opened again: cmegroup.com (it only backs a line the video does not say). Rendered again at 1.22: 40.8 s, 106 words, every caption word heard in the final mix, qa PASS (one hard cut at 21.8 s, the rehook flash).

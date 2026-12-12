@@ -97,17 +97,17 @@
   "keyword": "TRADER",
   "guide": "https://aheadlearn.app/claude/",
   "made": "2026-12-11",
-  "posted": null,
-  "ready": true,
+  "posted": "2026-12-12",
+  "ready": false,
   "wishes": [
    "a gold long from one text",
    "oil and stocks, 24/7, weekends too",
    "say gold and it finds the contract"
   ],
   "surprise": "Monday morning, the opening bell rings, and you were already in",
-  "permalink": null,
+  "permalink": "https://www.instagram.com/reel/Dg1KDxJhIsv/",
   "length_s": 40.8,
   "wpm": 159,
-  "note": "Made in the chat on 11 Dec 2026 as the first loop video, for Keith to see; the 12 Dec 9:37 run posts it (WAVE.md, Posting)"
+  "note": "Made in the chat on 11 Dec 2026 as the first loop video, for Keith to see; the 12 Dec 9:37 run posts it (WAVE.md, Posting); posted 12 Dec 2026 about 09:50 MYT after its sources were opened again and it was rendered again (same 40.8 s, checks pass)"
  }
 ]
