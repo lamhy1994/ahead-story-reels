@@ -55,6 +55,12 @@ w2 = lambda x: norm(num2words(int(norm(x)))) if norm(x).isdigit() else norm(x)
 heard += [(w2(ws[j][0]) + w2(ws[j + 1][0]) + w2(ws[j + 2][0]), ws[j][1]) for j in range(len(ws) - 2)]   # "seven-in-ten" is written "7 in 10" (episode 38)
 for raw, st in ws:                                                           # Whisper may glue words ("AI-the-next") or write "dot com" as ".com"
     if re.search(r"[a-z][-.][a-z]", raw) or raw.startswith("."): heard.extend((norm(x), st) for x in re.split(r"[-.]", raw) if norm(x)); heard.extend([("dot", st), ("dotcom", st)] if ".com" in raw else [])   # a hyphenated caption word ("dot-com") is heard as two ("dot com")
+for j, (raw, st) in enumerate(ws):                                       # a number word said before a number may come out as one numeral: "one 18-inch" -> "118 inch", "two 12-inch" -> "212 inch" (episode 67)
+    m = re.fullmatch(r"([1-9])([1-9]\d)[.,!?%]?", raw)
+    if m:
+        a1, b1 = m.group(1), m.group(2); heard.append((norm(num2words(int(a1))), st)); heard.append((b1, st))
+        heard.extend((x, st) for x in re.sub(r"[^a-z ]", " ", num2words(int(b1)).replace("-", " ")).split())
+        if j + 1 < len(ws): heard.append((b1 + norm(ws[j + 1][0]), st))
 heard += glued
 print("HEARD:", " ".join(h[0] for h in heard))
 near = lambda x, t: any(h[0] == x and abs(h[1] - t) < 1.5 for h in heard)

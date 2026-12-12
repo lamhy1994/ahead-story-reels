@@ -1939,7 +1939,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-12",
-  "posted": null,
+  "posted": "2026-12-12",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -1948,6 +1948,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg2iaCQuX9_/",
+  "length_s": 42.3,
+  "wpm": 157,
+  "lesson": "Your coin wasn't falling. The swings were eating it. Before a wilder coin: swing × swing = what one round trip costs.",
+  "pointer": false,
+  "sources": [
+   "Michele Debczak, Mental Floss, 14 Jan 2019, 'Want More Pizza in Your Life? Order One 18-Inch Pie Instead of Two 12-Inch Pies': 'the area of an 18-inch pizza is 254 square inches, while the combined area of two 12-inch pies is only 226 inches'; area from the radius squared times pi",
+   "Lucy Rycroft-Smith and Ray Knight, Cambridge Mathematics, 4 Apr 2019, 'How much for a hole pizza': 'the total area of an 18'' large pizza is somewhat larger than two small 12'' pizzas'; 'We are pretty bad at thinking about circles, on the whole'",
+   "Krider, Raghubir & Krishna, 'Pizzas: π or Square? Psychophysical Biases in Area Comparisons', Marketing Science 20(4):405-425, 2001 (INFORMS abstract, RePEc/IDEAS metadata): 'Consumers make an initial comparison between two figures based on a single dimension'; 'a single linear dimension inappropriately dominates the two-dimensional area comparison task'",
+   "Chandon & Ordabayeva, 'Supersize in One Dimension, Downsize in Three Dimensions', Journal of Marketing Research 46(6):739-753, 2009 (EUR RePub abstract): 'changes in size appear smaller when packages and portions change in all three spatial dimensions ... than when they change in only one dimension'",
+   "odds.py: (1 + x)(1 - x) = 1 - x squared: 10% each way 0.99, 20% 0.96, 50% 0.75, either order; 18-inch 254.5 sq in, two 12-inch 226.2 (12.5% more); x1.5 wide = x2.25 the pizza; cross-check, +-5% a day with no trend for 100 days: mean 0.999, median 0.882, 61.9% end below the start (200,000 runs). Framing checked against Wikipedia 'Volatility tax' and Will Morrison, CFA Institute Enterprising Investor, 23 Mar 2015, 'The Myth of Volatility Drag (Part 1)' (the gap is between two averages, not a force)"
+  ]
  }
 ]
