@@ -1905,7 +1905,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-12",
-  "posted": null,
+  "posted": "2026-12-12",
   "format": "turn",
   "open": {
    "words": "question",
@@ -1914,6 +1914,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg1sULFP68g/",
+  "length_s": 46.2,
+  "wpm": 164,
+  "lesson": "You never had a stop-loss. You had a snooze button. Before you move a stop: would the you who set it agree?",
+  "pointer": false,
+  "sources": [
+   "Schelling, Tanner Lecture 'Ethics, Law, and the Exercise of Self-Command', University of Michigan, March 1982 (tannerlectures.org schelling83.pdf), p. 46: 'someone who cannot get up when the alarm goes off' as his first example of 'behaving as if two selves were alternately in command'; putting the alarm clock across the room; pp. 46-47: 'a different choice from what he knows will be his choice on that later occasion'",
+   "Schelling, 'Egonomics, or the art of self-management', AER 68(2):290-294, 1978, p. 290 (quoted at stafforini.com): 'We place the alarm clock across the room so we cannot turn it off without getting out of bed'; 'everybody behaves like two people'",
+   "Pychyl, Psychology Today, March 2009 (an alarm set the night before, shut off in the morning; immediate gratification); MIT OCW 14.13 (2020): 'present bias creates time inconsistency', commitment alarm clocks; Ericson & Laibson, NBER WP 25358 (2018): present-biased preferences are dynamically inconsistent",
+   "Robbins, Saaf, Weaver, Gradisar, Quan & Czeisler, 'Snooze alarm use in a global population of smartphone users', Scientific Reports, May 2025 (doi 10.1038/s41598-025-99563-y), abstract via the Kabale University Library DOAJ record: more than 3 million nights, 'more than half (55.6%) of the sessions ended with a snooze alarm'; Discover Magazine 19 May 2025: 3,017,276 sessions from 21,222 Sleep Cycle users; Mass General Brigham release 19 May 2025 (also EurekAlert, ScienceDaily): 'close to 56%'",
+   "odds.py: a 5% target, a 5% stop moved 5% further each time it is reached, four times (to -25%); a price with no trend and no gaps reaches the target first 25/30 = 5 in 6 (gambler's ruin), average exactly 0 (5/6 x 5% - 1/6 x 25%); simulated 83.0% (0.25% steps), 82.1% (1% days, gaps), 79.9% (3% days, average loss 26.7%), log-price 85.5% exact"
+  ]
  }
 ]
