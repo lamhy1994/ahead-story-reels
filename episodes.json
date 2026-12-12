@@ -1893,5 +1893,27 @@
    "Counterpoint, why the hook says 'often': McGraw, Mellers & Tetlock, JESP 41:438-446, 2005 (Sydney 2000 means: gold 7.9, silver 6.6, bronze 6.3; expectations explain the 1992 result better)",
    "odds.py: daily closes, independent symmetric moves (no trend): P(at least one of the next 7 closes above the day you sold) = 1 - C(14,7)/4^7 = 79.05%, whatever the size of the moves (Sparre Andersen); simulated 79.0% (normal 3% a day), 79.1% (1% a day), 79.1% (fat tails); falling 0.3% a day 72.9%, rising 84.6%; 30 days 89.7%"
   ]
+ },
+ {
+  "n": 66,
+  "slug": "066-five-more-minutes",
+  "title": "Five More Minutes",
+  "event": "Evergreen (no news event): you set an alarm you know you'll snooze, and you snooze it (present bias: getting up is a cost now, being late is a cost later)",
+  "story": "you set an alarm you know you'll snooze, then hit snooze when it rings (present bias: the evening you who sets it and the morning you who hears it want different things; a cost that lands now feels bigger than a bigger one later)",
+  "angle": "moving your stop-loss when the price gets close, 'just a bit more room': the loss is now, so you push it back, and it usually comes back, so the habit sticks; snooze a 5% stop four times and you win about five trades in six, and the sixth costs as much as the five (a coin with no trend: odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-12",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "question",
+   "text": "banner",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
