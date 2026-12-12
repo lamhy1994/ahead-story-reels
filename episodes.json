@@ -1973,7 +1973,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-13",
-  "posted": null,
+  "posted": "2026-12-13",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -1982,6 +1982,20 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg3aLcDz5pb/",
+  "length_s": 43.8,
+  "wpm": 160,
+  "lesson": "They never saw your future. You saw yourself in their words. Before you follow a call: what would prove it wrong?",
+  "pointer": false,
+  "sources": [
+   "Wikipedia, 'Forer effect' (read 13 Dec 2026): in 1948 Forer gave his 'Diagnostic Interest Blank' to 39 of his psychology students, who 'were told that they would each receive a brief personality vignette based on their test results'; 'each student received the same vignette'; 'On average, the students rated its accuracy as 4.30 on a scale of 0 (very poor) to 5 (excellent)'; 'an identical vignette assembled by Forer from a newsstand astrology book'; first statement 'You have a great need for other people to like and admire you.'",
+   "Wikipedia, 'Bertram Forer': 'exactly the same analysis copied from a newspaper astrology column'; 'The average evaluation was 4.26'; 'repeated hundreds of times since 1948, and the average remains about 4.2'",
+   "SciTechDaily, 9 Jul 2022, 'The Barnum Effect: Why Horoscopes Are So Popular': 'the 39 students in his introductory psychology class'; 'exactly the same feedback'; 'an astrology book on a newsstand'; 'on a scale of 0 (poor) to 5 (perfect). They gave it an average score of 4.26.'",
+   "Garth Sundem, Psychology Today, 25 Sep 2010, 'Horoscope for Psychology Today Readers: Explanation': 'In 1948, psychologist Bertram R. Forer'; 'exactly the same horoscope'; 'an average of 4.26 out of five'. Forer's paper (J. Abnormal and Social Psychology 44(1):118-123, 1949) could not be opened from here",
+   "Bailey, Borwein, Salehipour & Lopez de Prado, 'Do Financial Gurus Produce Reliable Forecasts?' (Springer Proceedings in Mathematics & Statistics 313, 2020; SSRN 2944853, 2017, 'Evaluation and ranking of market forecasters'): 'a dataset including 6,627 forecasts made by 68 forecasters'; 'In total, only 48% of all forecasts were correct'; CXO Advisory's Guru Grades, scored against the S&P 500 over each forecast's time frame (escholarship.org and davidhbailey.com copies)",
+   "Larry Swedroe, ETF.com, 28 Jul 2017, 'Grading The Forecasters' (1998-2012; 'Across all forecasts, accuracy was 48%'; 'Two-thirds of forecasters had accuracy scores below 50%') and WealthManagement, 1 Aug 2023, 'The (In)Accuracy of Market Forecasts' ('Only 48% of all forecasts were correct;' '66% ... less than 50%'). 'Worse than a coin flip' not said: a rising market makes 50% the wrong yardstick",
+   "Our own examples: the call 'big move coming' (fits a rise and a fall) and 'up 10% by Friday' (can be wrong); odds.py checks the rounding (4.26 and 4.30 -> 4.3) and the 48-in-100 grid"
+  ]
  }
 ]
