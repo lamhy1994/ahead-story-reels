@@ -1927,5 +1927,27 @@
    "Robbins, Saaf, Weaver, Gradisar, Quan & Czeisler, 'Snooze alarm use in a global population of smartphone users', Scientific Reports, May 2025 (doi 10.1038/s41598-025-99563-y), abstract via the Kabale University Library DOAJ record: more than 3 million nights, 'more than half (55.6%) of the sessions ended with a snooze alarm'; Discover Magazine 19 May 2025: 3,017,276 sessions from 21,222 Sleep Cycle users; Mass General Brigham release 19 May 2025 (also EurekAlert, ScienceDaily): 'close to 56%'",
    "odds.py: a 5% target, a 5% stop moved 5% further each time it is reached, four times (to -25%); a price with no trend and no gaps reaches the target first 25/30 = 5 in 6 (gambler's ruin), average exactly 0 (5/6 x 5% - 1/6 x 25%); simulated 83.0% (0.25% steps), 82.1% (1% days, gaps), 79.9% (3% days, average loss 26.7%), log-price 85.5% exact"
   ]
+ },
+ {
+  "n": 67,
+  "slug": "067-two-small-pizzas",
+  "title": "Two Small Pizzas",
+  "event": "Evergreen (no news event): you're sure two pizzas beat one big one, but one 18-inch pizza holds more than two 12-inch ones (254 against 226 square inches), because a pizza grows with its width times its width while the eye judges it by the width alone",
+  "story": "you're sure two smaller pizzas beat one big one, but one 18-inch pizza holds more than two 12-inch ones: the size grows with the square of the width, and the eye compares the width (one dimension dominates area judgments)",
+  "angle": "thinking a swing up and the same swing down cancel out: money after two moves is one move times the other, so a round trip of x% up and x% down loses x squared (10% each way loses 1%, 20% loses 4%, 50% loses a quarter): twice the swing, four times the loss",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-12",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
