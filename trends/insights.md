@@ -50,39 +50,40 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 45 | The Watched Pot | turn | 48.5 | 182 | 11.6 | 23.8 | 33.7 | 35% | 1 | 0 | 0 | 159 |
 | 46 | The Five-Cent Bag | turn | 48.0 | 1294 | 17.1 | 35.7 | 21.4 | 49% | 5 | 2 | 0 | 151 |
 | 47 | The Picture on the Box | turn | 47.3 | 179 | 9.6 | 20.3 | 31.6 | 30% | 0 | 0 | 0 | 143 |
-| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 143 |
-| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 135 |
-| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 127 |
-| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 119 |
-| 52 | Too Small to Count | turn | 47.4 | 439 | 19.4 | 40.9 | 26.6 | 53% | 1 | 0 | 0 | 111 |
-| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 103 |
-| 54 | The Claw | turn | 46.2 | 141 | 11.2 | 24.2 | 36.7 | 34% | 0 | 0 | 0 | 95 |
-| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 87 |
-| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 79 |
-| 57 | The First Bus | turn | 47.3 | 205 | 15.9 | 33.5 | 33.2 | 44% | 0 | 0 | 0 | 71 |
-| 58 | The Neighbour's Cheer | turn | 46.8 | 144 | 13.5 | 29.0 | 34.6 | 39% | 1 | 0 | 0 | 63 |
-| 59 | Down the Middle | turn | 47.4 | 122 | 11.4 | 24.1 | 33.0 | 35% | 0 | 0 | 0 | 55 |
-| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 47 |
-| 61 | Straight A's | turn | 47.7 | 105 | 15.4 | 32.2 | 35.6 | 43% | 0 | 0 | 0 | 39 |
-| 62 | Guess the Jar | turn | 48.0 | 17 | 18.6 | 38.7 | 50.0 | 43% | 0 | 0 | 0 | 31 |
-| 63 | Nobody Called | turn | 48.0 | 116 | 11.2 | 23.3 | 34.3 | 34% | 0 | 0 | 0 | 23 (too new) |
-| 64 | Ten Days Out | turn | 48.4 | 116 | 8.8 | 18.1 | 38.3 | 27% | 0 | 0 | 0 | 15 (too new) |
-| 65 | Compared With Gold | turn | 47.5 | 127 | 12.6 | 26.6 | 25.8 | 39% | 0 | 0 | 0 | 7 (too new) |
-| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 91 |
-| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 76 |
-| 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 52 |
-| 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 18 | 4.8 | 9.8 | 47.1 | 11% | 0 | 0 | 0 | 28 |
-| 905 | W5 Gold on a Sunday, by text? | wave-loops | 40.8 | 7 | 1.5 | 3.8 | 83.3 | 0% | 0 | 0 | 0 | 4 (too new) |
+| 48 | Nobody Moved | turn | 47.4 | 906 | 15.4 | 32.4 | 33.2 | 43% | 6 | 0 | 0 | 151 |
+| 49 | Everyone's Number | turn | 49.7 | 1237 | 17.0 | 34.2 | 28.1 | 47% | 8 | 0 | 2 | 143 |
+| 50 | Everyone Else Is Winning | turn | 49.4 | 163 | 16.0 | 32.4 | 33.3 | 44% | 2 | 0 | 0 | 135 |
+| 51 | Saw It Coming | turn | 48.2 | 137 | 8.8 | 18.2 | 51.2 | 25% | 0 | 0 | 0 | 127 |
+| 52 | Too Small to Count | turn | 47.4 | 439 | 19.4 | 40.9 | 26.6 | 53% | 1 | 0 | 0 | 119 |
+| 53 | The Second Visit | turn | 47.0 | 151 | 13.0 | 27.7 | 36.8 | 38% | 1 | 0 | 0 | 111 |
+| 54 | The Claw | turn | 46.2 | 141 | 11.2 | 24.2 | 36.7 | 34% | 0 | 0 | 0 | 103 |
+| 55 | Found Money | turn | 47.0 | 142 | 14.8 | 31.5 | 28.0 | 43% | 0 | 0 | 0 | 95 |
+| 56 | Suddenly Everywhere | turn | 47.1 | 131 | 11.5 | 24.4 | 34.5 | 35% | 0 | 0 | 0 | 87 |
+| 57 | The First Bus | turn | 47.3 | 205 | 15.9 | 33.5 | 33.2 | 44% | 0 | 0 | 0 | 79 |
+| 58 | The Neighbour's Cheer | turn | 46.8 | 144 | 13.5 | 29.0 | 34.6 | 39% | 1 | 0 | 0 | 71 |
+| 59 | Down the Middle | turn | 47.4 | 122 | 11.4 | 24.1 | 33.0 | 35% | 0 | 0 | 0 | 63 |
+| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 55 |
+| 61 | Straight A's | turn | 47.7 | 105 | 15.4 | 32.2 | 35.6 | 43% | 0 | 0 | 0 | 47 |
+| 62 | Guess the Jar | turn | 48.0 | 17 | 18.6 | 38.7 | 50.0 | 43% | 0 | 0 | 0 | 39 |
+| 63 | Nobody Called | turn | 48.0 | 116 | 11.2 | 23.3 | 34.3 | 34% | 0 | 0 | 0 | 31 |
+| 64 | Ten Days Out | turn | 48.4 | 119 | 8.6 | 17.8 | 39.1 | 26% | 0 | 0 | 0 | 23 (too new) |
+| 65 | Compared With Gold | turn | 47.5 | 240 | 11.8 | 24.9 | 32.0 | 36% | 2 | 0 | 0 | 15 (too new) |
+| 66 | Five More Minutes | turn | 46.2 | 117 | 8.4 | 18.1 | 43.4 | 25% | 0 | 0 | 0 | 7 (too new) |
+| 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 99 |
+| 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 84 |
+| 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 60 |
+| 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 18 | 4.8 | 9.8 | 47.1 | 11% | 0 | 0 | 0 | 36 |
+| 905 | W5 Gold on a Sunday, by text? | wave-loops | 40.8 | 20 | 1.6 | 4.0 | 83.3 | 0% | 0 | 0 | 0 | 12 (too new) |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 35 | 14.6 | 30.9 | 33.2 | 41% | 151 | 122 | 3 | 14 |
+| turn | 36 | 14.5 | 30.7 | 33.2 | 41% | 151 | 122 | 3 | 14 |
 | turn+news | 1 | 20.1 | 40.9 | 25.7 | 53% | 1220 | 11 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 
-As of 12 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 12 Dec 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -90,14 +91,14 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 37) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.6% |
+| turn (average of 38) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.7% |
 | turn+news (average of 1) | 74% | 53% | 40% | 32% | 22% | 24 s | 3.5% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
-| ep 60 Stuck in Your Head (turn, 48 s) | 74% | 31% | 15% | 8% | 3% | 8 s | 9.1% |
 | ep 61 Straight A's (turn, 48 s) | 64% | 43% | 30% | 22% | 14% | 18 s | 4.4% |
 | ep 63 Nobody Called (turn, 48 s) | 66% | 34% | 19% | 12% | 6% | 10 s | 7.0% |
-| ep 64 Ten Days Out (turn, 48 s) | 62% | 27% | 13% | 7% | 3% | 8 s | 8.8% |
-| ep 65 Compared With Gold (turn, 48 s) | 74% | 39% | 22% | 14% | 7% | 11 s | 6.9% |
+| ep 64 Ten Days Out (turn, 48 s) | 61% | 26% | 12% | 7% | 3% | 8 s | 8.9% |
+| ep 65 Compared With Gold (turn, 48 s) | 68% | 36% | 21% | 13% | 6% | 11 s | 6.8% |
+| ep 66 Five More Minutes (turn, 46 s) | 57% | 25% | 13% | 7% | 3% | 9 s | 8.5% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
