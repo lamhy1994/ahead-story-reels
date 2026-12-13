@@ -1199,3 +1199,52 @@ export function bedGeo(o = {}) {
   b.box(0.9, 0.14, 0.45, 0xFFFFFF, 0, 0.62, -0.73);
   return b.geo();
 }
+
+// Episode 70 (The Medium Cup): a cinema snack counter. sodaCup(h, o): a clear plastic soda cup, origin at its base, h tall (top radius o.r,
+// default 0.28 h + 0.1), a white lid with a straw (o.lid false leaves it open), a red band; the soda inside is a separate mesh whose height
+// follows the fill level: g.userData.set(level 0..1); g.userData.body is the clear body's own material (fade it, tint it grey).
+// popcornMachine(): a red cabinet with a glass case (1.0 x 2.0 m, origin at floor centre); g.userData.corn is an InstancedMesh of 60 kernels
+// the scene moves; g.userData.box = [half width, bottom y, top y] of the glass case. drinkFountain(): a steel tower with four nozzles and a tray.
+// stanchion(): a queue post (1.0 m) and ropeGeo(a, b): a red rope between two post tops (a and b are [x, z]).
+export function sodaCup(h = 1, o = {}) {
+  const g = new THREE.Group(), r = o.r ?? (0.28 * h + 0.1), rb = r * 0.74;
+  const body = new THREE.MeshLambertMaterial({ color: 0xF2F7FB, transparent: true, opacity: o.opacity ?? 0.38, depthWrite: false, side: THREE.DoubleSide });
+  const bm = new THREE.Mesh(new THREE.CylinderGeometry(r, rb, h, 22, 1, true).translate(0, h / 2, 0), body); bm.renderOrder = 2; g.add(bm);
+  const b = new GB();
+  b.cyl(rb, rb, 0.02 * h, 22, 0xE8EEF2, 0, 0.01 * h, 0);
+  b.cyl(r * 0.945 + 0.004, r * 0.915 + 0.004, 0.07 * h, 22, o.band ?? 0xD8302C, 0, 0.74 * h, 0);
+  b.cyl(r * 0.975 + 0.004, r * 0.96 + 0.004, 0.035 * h, 22, 0xF7C23A, 0, 0.665 * h, 0);
+  if (o.lid !== false) {
+    b.cyl(r * 1.04, r * 1.04, 0.05 * h, 22, 0xFFFFFF, 0, h + 0.02 * h, 0); b.cyl(r * 0.8, r * 1.0, 0.05 * h, 22, 0xF2F2F2, 0, h + 0.07 * h, 0);
+    b.cyl(0.05 * r + 0.006, 0.05 * r + 0.006, 0.62 * h, 6, 0xE84A3C, 0.25 * r, h + 0.2 * h, 0.1 * r, 0, 0, -0.22);
+  }
+  const deco = b.mesh(); g.add(deco);
+  const sodaMat = new THREE.MeshLambertMaterial({ color: o.soda ?? 0x6A3418, emissive: 0x2A1206, emissiveIntensity: 0.35 });
+  const soda = new THREE.Mesh(new THREE.CylinderGeometry(rb * 0.97, rb * 0.95, 1, 22).translate(0, 0.5, 0), sodaMat); soda.position.y = 0.02 * h; g.add(soda);
+  const top = new THREE.Mesh(new THREE.CircleGeometry(rb * 0.97, 22).rotateX(-Math.PI / 2), new THREE.MeshLambertMaterial({ color: 0xC9844A, emissive: 0x5A2A10, emissiveIntensity: 0.3 })); g.add(top);
+  const set = (lv) => { const v = Math.max(0, Math.min(1, lv)); soda.visible = top.visible = v > 0.004; soda.scale.y = Math.max(0.001, v * 0.88 * h); top.position.y = 0.02 * h + v * 0.88 * h + 0.002; };
+  set(o.level ?? 1);
+  g.userData = { set, body, sodaMat, h, r, deco };
+  return g;
+}
+export function popcornMachine() {
+  const g = new THREE.Group(), b = new GB();
+  b.box(1.0, 1.0, 0.9, 0xC8302C, 0, 0.5, 0); b.box(1.04, 0.08, 0.94, 0xF7C23A, 0, 1.02, 0); b.box(1.04, 0.22, 0.94, 0xC8302C, 0, 1.96, 0); b.box(1.1, 0.06, 1.0, 0xF7C23A, 0, 2.1, 0);
+  for (const x of [-0.48, 0.48]) for (const z of [-0.43, 0.43]) b.box(0.05, 0.86, 0.05, 0xD8B040, x, 1.49, z);
+  b.cyl(0.22, 0.18, 0.12, 10, 0x9AA0AA, 0, 1.78, 0); b.cyl(0.02, 0.02, 0.2, 5, 0x6A707C, 0, 1.9, 0);
+  g.add(b.mesh());
+  const glass = new THREE.Mesh(new THREE.BoxGeometry(0.96, 0.84, 0.86), new THREE.MeshLambertMaterial({ color: 0xDFF2FF, transparent: true, opacity: 0.16, depthWrite: false })); glass.position.y = 1.47; glass.renderOrder = 2; g.add(glass);
+  const corn = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(0.045, 0), new THREE.MeshLambertMaterial({ color: 0xFFF2C4, emissive: 0x8A6A20, emissiveIntensity: 0.25 }), 60); corn.frustumCulled = false; g.add(corn);
+  const heap = new GB(); for (let i = 0; i < 70; i++) { const a = i * 2.399, rr = 0.36 * Math.sqrt((i + 0.5) / 70); heap.ball(0.05, 0, i % 5 ? 0xFFF4CE : 0xF7D27A, Math.cos(a) * rr, 1.1 + 0.08 * (1 - rr / 0.36) + (i % 3) * 0.02, Math.sin(a) * rr * 0.9); } g.add(heap.mesh());
+  g.userData = { corn, box: [0.44, 1.1, 1.86] };
+  return g;
+}
+export function drinkFountain() {
+  const b = new GB();
+  b.box(0.8, 0.95, 0.7, 0x8A9098, 0, 0.475, 0); b.box(0.82, 1.1, 0.72, 0xC9CED6, 0, 1.5, 0); b.box(0.84, 0.18, 0.74, 0xD8302C, 0, 2.12, 0);
+  for (let i = 0; i < 4; i++) { const z = -0.27 + i * 0.18; b.box(0.12, 0.1, 0.1, 0x3A3F48, -0.38, 1.0, z); b.box(0.04, 0.3, 0.12, [0xE84A3C, 0xF7C23A, 0x3FA7E0, 0x4CC38A][i], -0.42, 1.35, z); }
+  b.box(0.3, 0.04, 0.7, 0x5A5F66, -0.5, 0.96, 0);
+  return b.mesh();
+}
+export function stanchion(col = 0xD8B040) { const b = new GB(); b.cyl(0.2, 0.22, 0.04, 12, 0x5A5F66, 0, 0.02, 0); b.cyl(0.035, 0.035, 0.95, 8, col, 0, 0.5, 0); b.ball(0.06, 1, col, 0, 0.98, 0); return b.mesh(); }
+export function ropeGeo(a, c, y = 0.9, col = 0xB8202A) { const b = new GB(), dx = c[0] - a[0], dz = c[1] - a[1], L = Math.hypot(dx, dz), ang = Math.atan2(dz, dx); for (let k = 0; k < 6; k++) { const u0 = k / 6, u1 = (k + 1) / 6, um = (u0 + u1) / 2, sag = 0.16 * 4 * um * (1 - um); b.box(L / 6 + 0.02, 0.045, 0.045, col, a[0] + dx * um, y - sag, a[1] + dz * um, 0, -ang, 0); } return b.geo(); }

@@ -2046,7 +2046,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-13",
-  "posted": null,
+  "posted": "2026-12-13",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -2055,6 +2055,19 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg5KMxGse_f/",
+  "length_s": 45.2,
+  "wpm": 162,
+  "lesson": "Maybe you never chose 25x. The menu did. Before you pick: 100 ÷ leverage = the % drop that ends it.",
+  "pointer": false,
+  "sources": [
+   "Sharpe, Staelin & Huber, 'Using Extremeness Aversion to Fight Obesity: Policy Implications of Context Dependent Demand', Journal of Consumer Research 35(3):406-422, Oct 2008 (DOI 10.1086/587631; https://people.duke.edu/~jch8/bio/Papers/JCR%20Oct%202008%20Extemeness%20aversion.pdf): abstract ('extremeness aversion and price insensitivity cause consumers to increase their consumption when the smallest drink size is dropped or when a larger drink size is added to a set'); of 102 people who chose the 16-ounce drink with a 12-ounce on the menu, 23% moved up to the 21-ounce once the 12 was gone (online road-trip study, 304 adults)",
+   "Duke Today, 8 Dec 2005 (Staelin: 'People don't want to order either the smallest or the largest sizes offered, no matter what those sizes are.'): https://today.duke.edu/2005/12/fastfoodtip.html",
+   "ScienceDaily / EurekAlert, Aug 2008, 'The Big Gulp: Consumers Avoid Extremes In Soda Sizes': https://www.sciencedaily.com/releases/2008/08/080822160343.htm",
+   "Simonson & Tversky, 'Choice in Context: Tradeoff Contrast and Extremeness Aversion', Journal of Marketing Research 29:281-295, Aug 1992 (cameras: 50/50, then 22/57/21 with a pricier third)",
+   "Lawless, Bender, Oman & Pelletier, Dysphagia 18:196-202, 2003 (PubMed 14506985): about 20-25 ml per cup sip",
+   "odds.py: 25 x 4% = 100% of the margin; a price with no trend moving 3% a day touches -4% within a week 60.7% (exact; 60.2% simulated)"
+  ]
  }
 ]
