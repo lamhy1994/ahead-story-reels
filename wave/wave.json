@@ -115,11 +115,22 @@
   "slug": "006-idle-coins",
   "folder": "wave/006-idle-coins",
   "format": "loops",
-  "title": "Coins that move themselves?",
-  "hook": "Your idle coins just moved into savings. You didn't touch them.",
+  "title": "Your coins moved on their own?",
+  "hook": "Your idle coins just moved. You never touched them.",
   "keyword": "TRADER",
   "guide": "https://aheadlearn.app/claude/",
   "made": "2026-12-13",
-  "posted": null
+  "posted": "2026-12-13",
+  "ready": false,
+  "wishes": [
+   "idle coins into flexible savings by one text",
+   "yield counted every hour, no lock-up",
+   "take it out by text"
+  ],
+  "surprise": "tomorrow's idle coins go in too: you never ask again",
+  "permalink": "https://www.instagram.com/reel/Dg3vFaBuvf3/",
+  "length_s": 42.7,
+  "wpm": 164,
+  "note": "Made and posted 13 Dec 2026 about 09:50 MYT; checks pass (qa PASS, every caption word heard); the hook ends at 3.3 s"
  }
 ]
