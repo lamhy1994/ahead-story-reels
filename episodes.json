@@ -2034,5 +2034,27 @@
    "CoinGecko daily prices (terrausd, 00:00 UTC): $1.0002 on 7 May, $0.1244 on 14 May 2022; The Motley Fool, 17 May 2022: 'just above $0.11'; The Block, 11 May 2022; Wikipedia, 'Terra (blockchain)'",
    "odds.py: one extra pack per household in two days multiplies two-day sales 3.7 to 11.7 times (6- to 24-roll packs); TerraUSD -87.6% from 7 to 14 May 2022, -84.2% within 72 hours (11-14 May)"
   ]
+ },
+ {
+  "n": 70,
+  "slug": "070-the-medium-cup",
+  "title": "The Medium Cup",
+  "event": "Evergreen turn: at the cinema you order the medium, whatever size the medium is: people skip the smallest and the biggest size on a menu (extremeness aversion; Sharpe, Staelin & Huber, Journal of Consumer Research 2008: when their usual cup became the smallest on the menu, 23% of 102 people sized up; Simonson & Tversky 1992), so the menu's range sets what feels medium; a leverage slider that runs to 100x makes 25x feel like a medium, and at 25x a 4% drop takes the margin",
+  "story": "at the cinema you order the medium, whatever size the medium is: people skip the smallest and the biggest size on a menu, so the menu picks your size (extremeness aversion)",
+  "angle": "choosing leverage by its place on the slider: a slider that runs to 100x makes 25x feel like a medium, but at 25x a 4% drop takes everything you put in, and a coin that moves about 3% a day does that within a week six times in ten (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-13",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
