@@ -1997,5 +1997,27 @@
    "Larry Swedroe, ETF.com, 28 Jul 2017, 'Grading The Forecasters' (1998-2012; 'Across all forecasts, accuracy was 48%'; 'Two-thirds of forecasters had accuracy scores below 50%') and WealthManagement, 1 Aug 2023, 'The (In)Accuracy of Market Forecasts' ('Only 48% of all forecasts were correct;' '66% ... less than 50%'). 'Worse than a coin flip' not said: a rising market makes 50% the wrong yardstick",
    "Our own examples: the call 'big move coming' (fits a rise and a fall) and 'up 10% by Friday' (can be wrong); odds.py checks the rounding (4.26 and 4.30 -> 4.3) and the 48-in-100 grid"
   ]
+ },
+ {
+  "n": 69,
+  "slug": "069-one-extra-pack",
+  "title": "One Extra Pack",
+  "event": "News-fed turn (an older, famous collapse): when toilet paper ran out in March 2020, the factories never stopped (running around the clock, AP; machines at 99.8% of capacity, Fortune) and shops keep little of it, so when everyone bought ahead, sales jumped 845% in two days (NCSolutions via AP and AdExchanger) and every empty shelf made the next shopper buy more; in May 2022 TerraUSD, a coin built to stay at one dollar, slipped to 99 cents one weekend and fell to about 12 cents within a week as holders rushed out (a run: Liu, Makarov & Schoar, NBER 2023; CoinGecko; The Block; Fortune; Motley Fool).",
+  "story": "when toilet paper ran out in 2020, you blame the hoarders, but the factories never stopped: shops keep little of it, so everyone buying an extra pack or two emptied the shelves, and every empty shelf made the next shopper buy more",
+  "angle": "a coin that holds its price only while nobody rushes for the exit: TerraUSD, built to stay at one dollar, slipped one cent and everyone ran at once (a run; belief feeding itself)",
+  "window": "older",
+  "news": "terrausd: $1.00 to about $0.12 (-88%) in 7 days, 7-14 May 2022 (largest 72 h move in CoinGecko's daily data: -84%, 11-14 May)",
+  "keyword": null,
+  "made": "2026-12-13",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "versus",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
