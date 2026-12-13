@@ -2009,7 +2009,7 @@
   "news": "terrausd: $1.00 to about $0.12 (-88%) in 7 days, 7-14 May 2022 (largest 72 h move in CoinGecko's daily data: -84%, 11-14 May)",
   "keyword": null,
   "made": "2026-12-13",
-  "posted": null,
+  "posted": "2026-12-13",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -2018,6 +2018,21 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg4S_-Bh2wB/",
+  "length_s": 46.7,
+  "wpm": 157,
+  "lesson": "Nobody panicked. You were all careful at once. Ask: what holds it up if everyone leaves at once?",
+  "pointer": false,
+  "sources": [
+   "Associated Press (Dee-Ann Durbin), 9 Apr 2020, 'Wiped out of toilet paper? Here's why' (KOMO News copy): the big three makers 'were already running their toilet paper plants 24 hours a day'; retailers 'don't keep a lot of inventory on hand'; NCSolutions: US toilet paper sales up 845% on 11 and 12 March 2020",
+   "AdExchanger (James Hercher), 23 Mar 2020, 'NCS: Toilet Paper Hoarding Increased Sales 845%'",
+   "Fortune (Jen Wieczner), 18 May 2020, 'The case of the missing toilet paper': machines at 99.8% of capacity in March (Fastmarkets RISI); 'no more than two or three weeks' worth to sell, anywhere in the supply chain'; 'Persistently bare shelves ... perpetuate the perception that there is a true shortage'; Bain's Pete Guarraia: 'When everybody forward-buys, then you do create a shortage. Perception becomes reality.'",
+   "CBS News Minnesota (WCCO), 14 Apr 2020, 'What's Behind The Toilet Paper Shortage?': 409 rolls a household a year (IRI and Census); Jim Luke on households doubling the hall closet",
+   "Liu, Makarov & Schoar, 'Anatomy of a Run: The Terra Luna Crash', NBER WP 31160 (2023), authors' summary on the Harvard Law School Forum, 22 May 2023: 'the first major run in crypto'",
+   "Fortune (Shen, Lagerkranser, Bloomberg), 11 May 2022: UST fell 'to about 99 cents' over the weekend of 7-8 May 2022",
+   "CoinGecko daily prices (terrausd, 00:00 UTC): $1.0002 on 7 May, $0.1244 on 14 May 2022; The Motley Fool, 17 May 2022: 'just above $0.11'; The Block, 11 May 2022; Wikipedia, 'Terra (blockchain)'",
+   "odds.py: one extra pack per household in two days multiplies two-day sales 3.7 to 11.7 times (6- to 24-roll packs); TerraUSD -87.6% from 7 to 14 May 2022, -84.2% within 72 hours (11-14 May)"
+  ]
  }
 ]

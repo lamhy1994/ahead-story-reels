@@ -65,6 +65,7 @@ heard += glued
 print("HEARD:", " ".join(h[0] for h in heard))
 near = lambda x, t: any(h[0] == x and abs(h[1] - t) < 1.5 for h in heard)
 W_ = T["words"]                                                              # Whisper may write two caption words as one ("next door" -> "nextdoor")
-miss = [(w["t"], w["s"]) for i, w in enumerate(W_) if not (near(norm(w["t"]), w["s"]) or (i > 0 and near(norm(W_[i - 1]["t"]) + norm(w["t"]), w["s"])) or (i + 1 < len(W_) and near(norm(w["t"]) + norm(W_[i + 1]["t"]), w["s"])))]
+numw = lambda x: norm(num2words(int(norm(x)))) if norm(x).isdigit() else None   # a caption numeral may come out as a word: "12" heard as "twelve" (episode 69)
+miss = [(w["t"], w["s"]) for i, w in enumerate(W_) if not (near(norm(w["t"]), w["s"]) or (numw(w["t"]) and near(numw(w["t"]), w["s"])) or (i > 0 and near(norm(W_[i - 1]["t"]) + norm(w["t"]), w["s"])) or (i + 1 < len(W_) and near(norm(w["t"]) + norm(W_[i + 1]["t"]), w["s"])))]
 print("caption words not heard near their time:", miss)
 sys.exit(1 if miss else 0)
