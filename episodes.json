@@ -2069,5 +2069,27 @@
    "Lawless, Bender, Oman & Pelletier, Dysphagia 18:196-202, 2003 (PubMed 14506985): about 20-25 ml per cup sip",
    "odds.py: 25 x 4% = 100% of the margin; a price with no trend moving 3% a day touches -4% within a week 60.7% (exact; 60.2% simulated)"
   ]
+ },
+ {
+  "n": 71,
+  "slug": "071-the-new-manager",
+  "title": "The New Manager",
+  "event": "Evergreen turn: your club sacks the manager, results pick up, and it wasn't the new manager: clubs sack at the bottom of a bad run, and results climb back whoever is in charge (Besters, van Ours & van Tuijl, De Economist 2016: Premier League 2000/01-2014/15, after a sacking +0.28 points a game, the same clubs in a slump as bad with no change +0.26; van Ours 2025, Europe's top five leagues 2017/18-2024/25, 264 replacements: results would have improved anyway; Heuer et al., PLoS ONE 2011: basically no effect); you drop a strategy after its worst week and the next one gets the credit",
+  "story": "your football club sacks the manager after a bad run, results pick up, and fans credit the new manager, but clubs that kept their manager through a run as bad bounced back just as much (regression to the mean)",
+  "angle": "dropping a trading strategy after its worst week and crediting the new one: even a strategy that wins six trades in ten has weeks of three, and the week after averages six with nothing changed (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-15",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
