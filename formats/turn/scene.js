@@ -21,7 +21,8 @@ const hash = x => { const s = Math.sin(x * 127.1 + 311.7) * 43758.5453; return s
 const R = rng(20261128);
 const OPEN = Object.assign({ words: 'you', text: 'banner', picture: 'action', beat2: 'event', lock: 'yours' }, TIM.open || {});
 // text: banner → the headline sits at y 205-430 for the whole video; everything else in the top band moves down by SH so nothing sits under it.
-const BAN = TIM.banner || null, SH = BAN ? 160 : 0;
+// text: board (16 Dec 2026, in place of the retired banner) -> a live scoreboard in the same band; BOARD_PH below holds its phases.
+const BAN = TIM.banner || null, BRD = OPEN.text === 'board' ? (TIM.board || null) : null, SH = (BAN || BRD) ? 160 : 0;
 
 // ───────────────────────── story clock (everything hangs off the narration)
 const T = {
@@ -283,9 +284,9 @@ function setCamera(t) {
 const ui = document.getElementById('ui'); const _v = new THREE.Vector3();
 function proj(x, y, z) { _v.set(x, y, z).project(camera); return [(_v.x * 0.5 + 0.5) * W, (-_v.y * 0.5 + 0.5) * H, _v.z < 1]; }
 function mk(cls, html = '') { const e = document.createElement('div'); e.className = 'abs ' + cls; e.innerHTML = html; e.style.opacity = 0; ui.appendChild(e); return e; }
-let banEl = null;
+let banEl = null, brdEl = null;
 function place(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { e.style.opacity = o.toFixed(3); if (o <= 0.001) return; e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(${ax},${ay}) scale(${sc.toFixed(3)})`; }
-function put(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { if (SH && e !== banEl) y += SH * c01((900 - y) / 300); place(e, x, y, o, sc, ax, ay); }      // screen positions are written as if there were no banner
+function put(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { if (SH && e !== banEl && e !== brdEl) y += SH * c01((900 - y) / 300); place(e, x, y, o, sc, ax, ay); }      // screen positions are written as if there were no banner
 const YMIN = SH ? 700 : 540;
 const putW = (e, p, o, sc = 1, ymin = YMIN, ymax = 1560) => place(e, c01((p[0] - 170) / 740) * 740 + 170, Math.min(ymax, Math.max(ymin, p[1])), p[2] ? o : 0, sc);   // a label pinned to a point in the world (never under the banner or the captions)
 const pop = (t, t0, d = 0.32) => t < t0 ? 0 : 0.82 + 0.18 * back(seg(t, t0, t0 + d));
@@ -309,7 +310,40 @@ function updateCaption(t) {
 }
 const mark = l => l.replace(/\*([^*]+)\*/g, '<em>$1</em>');
 banEl = BAN ? mk('ban', (BAN.sub ? `<div class="s">${BAN.sub}</div>` : '') + `<div class="n">${BAN.lines.map(mark).join('\n')}</div>`) : null;
-const subChip = !BAN && TIM.sub ? mk('chip', TIM.sub) : null;
+// ── the board (OPEN text = board, 16 Dec 2026): a live scoreboard at y 205-365 from frame 0 to the end. BOARD_PH lists its phases
+// ({t, title, cells: [[label, value, cls]]}; a value may be a function of t, e.g. a counter; cls '' white, 'g' green, 'r' red, 'a' amber).
+// A cell whose value or class differs from the phase before flashes for half a second when its phase starts; a new title fades in.
+// Write the story's phases here (episode 74, Four Out of Five, has twenty: the slip, the trade, the sums); put each change on a word,
+// never exactly on a 240-frame segment join (8, 16, 24 ... s: qa.py reads a flash there as a join that jumps), and tick each one in audio_build.py.
+const BOARD_PH = !BRD ? [] : [
+  { t: -9, title: BRD.title, cells: BRD.cells.map(c => [c[0], c[1], '']) },
+];
+if (BRD) { const st = document.createElement('style'); st.textContent = `
+.sbd{z-index:6;width:920px;box-sizing:border-box;padding:16px 22px 18px;text-align:center;background:rgba(9,11,26,.9);border:2.5px solid rgba(255,210,122,.75);border-radius:28px;box-shadow:0 14px 40px rgba(5,7,20,.5);}
+.sbd .t{font:800 22px/1 'Inter',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#FFD27A;white-space:nowrap;}
+.sbd .cs{display:flex;justify-content:center;gap:14px;margin-top:12px;}
+.sbd .c{flex:1;max-width:300px;padding:10px 6px 8px;border-radius:18px;background:rgba(255,255,255,.06);}
+.sbd .c .v{font:800 58px/1 'JBM',monospace;letter-spacing:-2px;color:#FFFFFF;white-space:nowrap;}
+.sbd .c .l{margin-top:8px;font:700 19px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72);white-space:nowrap;}
+.sbd .c.g .v{color:#3BE08E;} .sbd .c.r .v{color:#FF6B5B;} .sbd .c.a{background:#F7A600;} .sbd .c.a .v,.sbd .c.a .l{color:#1C1300;}
+`; document.head.appendChild(st);
+  brdEl = mk('sbd', '<div class="t"></div><div class="cs"></div>'); }
+const brdT = brdEl ? brdEl.querySelector('.t') : null, brdCs = brdEl ? brdEl.querySelector('.cs') : null; let brdN = -1;
+const bval = (v, t) => typeof v === 'function' ? v(t) : v;
+function updateBoard(t) {
+  if (!brdEl) return;
+  let i = 0; while (i < BOARD_PH.length - 1 && t >= BOARD_PH[i + 1].t) i++;
+  const ph = BOARD_PH[i], pv = i ? BOARD_PH[i - 1] : null;
+  if (brdN !== ph.cells.length) { brdN = ph.cells.length; brdCs.innerHTML = ph.cells.map(() => '<div class="c"><div class="v"></div><div class="l"></div></div>').join(''); }
+  if (brdT.textContent !== ph.title) brdT.textContent = ph.title;
+  brdT.style.opacity = (pv && pv.title !== ph.title ? 0.25 + 0.75 * seg(t, ph.t, ph.t + 0.3) : 1).toFixed(2);
+  [...brdCs.children].forEach((e, k) => { const c = ph.cells[k], v = bval(c[1], t), cls = 'c' + (c[2] ? ' ' + c[2] : ''); if (e.className !== cls) e.className = cls;
+    const ve = e.children[0], le = e.children[1]; if (ve.textContent !== v) ve.textContent = v; if (le.textContent !== c[0]) le.textContent = c[0];
+    const pc = pv && pv.cells.length === ph.cells.length ? pv.cells[k] : null, changed = !pc || bval(pc[1], ph.t - 0.01) !== bval(c[1], ph.t) || pc[2] !== c[2] || pc[0] !== c[0];
+    const f = changed && pv ? 1 - seg(t, ph.t, ph.t + 0.5) : 0;
+    e.style.transform = `scale(${(1 + 0.12 * f * f).toFixed(3)})`; e.style.boxShadow = f > 0.01 ? `0 0 0 ${(4 * f).toFixed(1)}px rgba(255,255,255,${(0.8 * f).toFixed(2)})` : 'none'; });
+}
+const subChip = !BAN && !BRD && TIM.sub ? mk('chip', TIM.sub) : null;
 const chip = mk('chip', ''), chipA = mk('chip am', 'same thing · when you trade');
 const youTag = mk('tag am', 'you'), leftTag = mk('tag gr', 'the line you left'), stuckTag = mk('tag grey', 'price check…'), mineB = mk('tag am', 'your line');
 const b13 = mk('board', '<div class="t">3 lines · same speed on average</div><div class="row"><b>1</b>time in<b>3</b></div><div class="y pips"><i></i><i></i><i></i></div><div class="src">how often your line is the fastest</div>');
@@ -339,6 +373,7 @@ function updateUI(t) {
   updateCaption(t);
   foot.style.opacity = (0.9 * seg(t, 0.8, 1.4) * (1 - 0.5 * seg(t, T.maybe1, T.maybe1 + 0.4))).toFixed(3);
   if (banEl) put(banEl, W / 2, 205, 1, 1, '-50%', '0%');
+  updateBoard(t); if (brdEl) place(brdEl, W / 2, 205, 1, 1, '-50%', '0%');
   if (subChip) put(subChip, W / 2, 472, win(t, -1, 2.7, 0.01, 0.3), 1);
   const y = youAt(t), night = sky.glow || 0;
   // you (the amber one), the line you left, the line that is stuck
@@ -440,4 +475,4 @@ window.renderAt = renderAt;
 const r3 = x => +x.toFixed(3);
 window.CUES = { T, DUR, open: OPEN, arm: 'N', hops: HOPS.map(h => h.map(r3)), serves: LANES.flatMap(l => LANE[l].done.map(t => [r3(t), l])).sort((a, b) => a[0] - b[0]), joins: LANES.flatMap(l => LANE[l].mem.filter(m => !m.you && m.tIn > 0).map(m => r3(m.tIn))).sort((a, b) => a - b),
   red3: [0, 1, 2].map(k => r3(T.r3 + k * 0.4)), hot: HOT.map(h => r3(h.t0)), dots: DOT_T.map((t, i) => [r3(t), SEQ[i]]), off: LANES.filter(l => LANE[l].tEmpty < Infinity).map(l => [r3(LANE[l].tEmpty + 0.6), l]), rounds: [T.three + 0.3, T.fastest + 0.05, T.one + 0.05].map(r3), sent: TIM.sentences.map(s => s.s) };
-document.fonts.ready.then(() => Promise.all(['700 64px Figtree', '800 72px Figtree', '800 30px JBM', '800 118px JBM', '700 22px Inter', '500 18px Inter', '900 80px Fraunces', '700 38px Figtree', '700 30px Figtree', '600 34px Figtree'].map(f => document.fonts.load(f)))).then(() => { fitHook(); renderAt(0); window.__ready = true; });
+document.fonts.ready.then(() => Promise.all(['700 64px Figtree', '800 72px Figtree', '800 30px JBM', '800 118px JBM', '700 22px Inter', '500 18px Inter', '900 80px Fraunces', '700 38px Figtree', '700 30px Figtree', '600 34px Figtree', '800 58px JBM', '800 22px Inter', '700 19px Inter'].map(f => document.fonts.load(f)))).then(() => { fitHook(); renderAt(0); window.__ready = true; });

@@ -36,6 +36,15 @@ if OPEN.get("text") == "banner":
     if (bb > 215).mean() < 0.10: bad.append("no banner on the first frame (the cover): HOOK in script.py, OPEN text = banner, headline box at y 205-430 from t = 0")
     if (cb > 215).mean() < 0.005: bad.append("no caption under the banner on the first frame: with OPEN text = banner the first words show from frame 0")
     if (eb > 215).mean() < 0.10: bad.append("the banner is gone before the end: with OPEN text = banner the headline stays for the whole video")
+elif OPEN.get("text") == "board":
+    bb = fr[0, 44:72, 20:196]                    # text: board (16 Dec 2026) -> the scoreboard is on the first frame (bright numbers on its dark plate, y 220-360 of 205-365) and stays to the end
+    cb = fr[0, 92:108, 10:206]                   # ... and the first words show as captions under it (y 460-540)
+    eb = fr[-45, 44:72, 20:196] if len(fr) > 60 else bb
+    isb = lambda b: (b < 45).mean() > 0.3 and (b > 140).mean() > 0.015 and b.std() > 25      # the dark plate, bright figures on it, contrast (16 Dec 2026: cover 92% plate, 2.4% bright, std 32; amber cells near the end 46%, 42%, 75; open sky or trees: no plate)
+    print(f"first frame: board band plate {100 * (bb < 45).mean():.0f}%, bright {100 * (bb > 140).mean():.1f}%, contrast {bb.std():.0f}; caption band white text {100 * (cb > 215).mean():.2f}%; board near the end plate {100 * (eb < 45).mean():.0f}%, bright {100 * (eb > 140).mean():.1f}%, contrast {eb.std():.0f}")
+    if not isb(bb): bad.append("no board on the first frame (the cover): BOARD in script.py, OPEN text = board, the scoreboard at y 205-365 from t = 0")
+    if (cb > 215).mean() < 0.005: bad.append("no caption under the board on the first frame: with OPEN text = board the first words show from frame 0")
+    if not isb(eb): bad.append("the board is gone before the end: with OPEN text = board the scoreboard stays for the whole video")
 elif OPEN.get("text", "card") == "card":
     hb = fr[0, 96:166, 10:206]                   # the hook card must be on the first frame (y 480-830)
     print(f"first frame: hook band contrast {hb.std():.0f}, white text {100 * (hb > 215).mean():.1f}%")

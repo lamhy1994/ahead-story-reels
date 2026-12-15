@@ -2176,7 +2176,7 @@
   "n": 74,
   "slug": "074-four-out-of-five",
   "title": "Four Out of Five",
-  "event": "Evergreen turn (theme luck): “One team always lets you down,” says everyone with a five-team betting slip; a slip pays only if every team wins, so the chances multiply: five teams that each win eight games in ten all win one slip in three, and losing by exactly one team (41%) is likelier than winning (33%) (odds.py; people overrate chained chances: Bar-Hillel's marbles in Tversky & Kahneman, Science 1974; Nilsson, Rieskamp & Jenny 2013); a trade has legs too (direction, timing, a stop the wicks miss): at seven in ten a leg all three hold one trade in three, and missing by one leg (44%) is likelier than winning (34%)",
+  "event": "Evergreen turn (theme luck): “One team always lets you down,” says everyone with a five-team betting slip; a slip pays only if every team wins, so the chances multiply: at eight wins in ten each, all five win one time in three, and losing by exactly one team (41%) is likelier than winning (33%) (odds.py; people overrate chained chances: Bar-Hillel's marbles in Tversky & Kahneman, Science 1974; Nilsson, Rieskamp & Jenny 2013); a trade is a slip too (direction, timing, a stop no wick touches): at seven in ten each the whole trade works one time in three, and missing by one leg (44%) is likelier than winning (34%)",
   "story": "“one team always lets you down,” says everyone with a five-team betting slip (accumulator): the slip pays only if every team wins, so the chances multiply, and the likeliest result is exactly one team letting you down",
   "angle": "a trade you called right and still lost: a trade has legs too (the direction, the timing, a stop the wicks miss); calling the direction is one leg, and at seven in ten a leg all three hold one trade in three (odds.py)",
   "window": "evergreen",
@@ -2193,6 +2193,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "length_s": 48.4,
+  "wpm": 158,
+  "lesson": "Maybe nothing lets you down. Your bet needs everything. Before you place it: how many things have to go right?",
+  "pointer": false,
+  "publish_error": "16 Dec 2026, about 06:57 MYT: vidiq_instagram_publish_reel returned 'Instagram could not publish this Reel: ERROR' for container 18123277364049494 after three IN_PROGRESS polls; not retried (SKILL.md §8); no new Reel on the account (Windsor); the video was sent to Keith",
+  "sources": [
+   "Tversky & Kahneman, 'Judgment under Uncertainty: Heuristics and Biases', Science 185 (1974) 1124-1131 (https://sites.stat.washington.edu/peter/498.Sp16/Tversky.pdf): Bar-Hillel's subjects preferred seven reds in a row from a 90%-red bag (.48) to one red from a half-red bag (.50); 'people tend to overestimate the probability of conjunctive events'",
+   "Nilsson, Rieskamp & Jenny, 'Exploring the Overestimation of Conjunctive Probabilities', Frontiers in Psychology 4:101 (2013) (https://pmc.ncbi.nlm.nih.gov/articles/PMC3586695): 'People often overestimate probabilities of conjunctive events'; 'hundreds of studies have replicated the finding of overestimation'",
+   "Karl Whelan, 'Why Bookmakers Love Multi-Leg Bets', 30 Jul 2026 (https://www.karlwhelan.com/?p=2587): p^5 for five independent legs; 'You place a five-leg accumulator and all of them win apart from one. So close, right?'",
+   "The saying, from betting pages (support only): OLBG 'Football Accumulator Advice' ('when one team lets their footy acca down'), Squawka 'What is an accumulator bet?' ('if that final team lets you down, then your bet is a loser'), 22Bet News ('one team let you down')",
+   "odds.py: five teams at 8 in 10 each: all win 0.8^5 = 32.8%, exactly one loses 41.0%, two or more 26.3% (simulated 32.8 / 41.0 / 26.2); three legs at 7 in 10 each: all hold 34.3%, exactly one wrong 44.1%, two or more 21.6% (simulated 34.3 / 44.2 / 21.5); independent legs, an example"
+  ]
  }
 ]

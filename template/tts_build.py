@@ -78,6 +78,8 @@ def build(voice, speed, lead=0.12, tail=1.25 + EXTRA):
     hook = getattr(script, "HOOK", None)          # the hook card: 2 short lines (*word* = amber) + a small subline with subject and date
     if hook and op.get("text", "card") == "card": T["hook"] = {"lines": list(hook), "sub": getattr(script, "HOOK_SUB", "")}
     if hook and op.get("text") == "banner": T["banner"] = {"lines": list(hook), "sub": getattr(script, "HOOK_SUB", "")}   # text: banner -> the same lines as a headline that stays on screen from frame 0 to the end (hook study, 28 Nov 2026)
+    brd = getattr(script, "BOARD", None)           # text: board (16 Dec 2026) -> a live scoreboard at the top from frame 0 to the end: a title and 2-3 cells [label, value] as they stand on the cover; scene.js changes the values over time
+    if brd and op.get("text") == "board": T["board"] = {"title": brd.get("title", ""), "cells": [list(c) for c in brd.get("cells", [])]}
     big = getattr(script, "BIG", None)            # the big number at 1.5-3 s: (value, what, when), e.g. ("−$2.9 TRILLION", "wiped off the S&P 500 in one day", "5 Nov 2026")
     if big and op.get("beat2", "dark") != "event": T["big"] = {"value": big[0], "label": big[1] if len(big) > 1 else "", "when": big[2] if len(big) > 2 else "", "dir": big[3] if len(big) > 3 else ""}   # dir "down"/"up": red diving line or amber climbing (default: red when the value starts with a minus)
     les = getattr(script, "LESSON", None)         # the lesson card: 2 short lines (*word* = amber) + the check the viewer can use
@@ -131,6 +133,13 @@ def v3_report(T):
         else:
             nb = sum(len(l.replace("*", "").split()) for l in T["banner"]["lines"])
             if nb > 10 or len(T["banner"]["lines"]) > 2: print(f"WARN: the banner headline has {nb} words on {len(T['banner']['lines'])} lines; 2 lines and 10 words at most, so it reads in one second")
+    if op.get("text") == "board":
+        b = T.get("board")
+        if not b or not b.get("cells"): bad.append("OPEN text is board but script.py has no BOARD (a title and 2-3 cells [label, value] on the first frame; scene.js changes the values over time)")
+        elif not 2 <= len(b["cells"]) <= 3: bad.append(f"BOARD has {len(b['cells'])} cells; 2 or 3, each a short label and a number")
+        else:
+            lw = max(len(str(c[0])) for c in b["cells"]); vw = max(len(str(c[1])) for c in b["cells"])
+            if lw > 12 or vw > 6 or len(b.get("title", "")) > 28: print(f"WARN: the board's labels run to {lw} characters, its values to {vw} and its title to {len(b.get('title', ''))}: 12, 6 and 28 at most, so it reads at the size of a thumbnail")
     if op.get("beat2", "dark") in ("dark", "world") and not T.get("big"): bad.append(f"OPEN beat2 is {op.get('beat2', 'dark')} but script.py has no BIG (the big number at 1.5-3 s)")
     if getattr(script, "HOOK", None) and op.get("text") == "captions": print("note: HOOK is ignored (OPEN text is captions): the first sentence shows as captions from frame 0, HOOK_SUB as a small chip")
     if getattr(script, "BIG", None) and op.get("beat2") == "event": print("note: BIG is ignored (OPEN beat2 is event): something must happen in the world at 1.5 s (T.beat2 in scene.js)")
