@@ -1,5 +1,7 @@
 # The wave format: Claude × Trading, one a day (since 9 Dec 2026), written as open and close loops (since 11 Dec 2026)
 
+**Stopped on 15 Dec 2026.** Keith: "claude kill xxx 这类话题终止". The wave task is off and no wave video is made unless Keith asks again. Six were posted (8-13 Dec): the four list videos lost 47-82% of viewers in the first 3 s and the two loop videos 78-87% (trends/insights.md). The rest of this file is kept as the record of the format.
+
 Keith approved the fourth cut of special 001 on 8 Dec 2026, 7:10pm: "完美 就是要这样的，下次你就做这样的影片，可以自动上线，每天1条这样的影片
 加上之前3个固定的不变". So: one wave video a day, made and posted without review, beside the three daily turn episodes, which do not change.
 On 11 Dec 2026 he sent @seo.bros's Reel instagram.com/reel/Dgv6I7KR4gw ("How do you make a video that's scientifically impossible to

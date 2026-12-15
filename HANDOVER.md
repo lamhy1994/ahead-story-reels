@@ -169,3 +169,8 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - 第一支 loop 版 wave 5「Gold on a Sunday, by text?」在 `wave/005-gold-sunday/`，40.8 秒，检查全过，已发给 Keith 看；按「每天 1 支」，由 12 Dec 9:37 的任务重新渲染后自动发（wave.json 里 `"ready": true`）。`formats/wave/` 现在是它的复本。
 - 事实上的一处收窄：不说「黄金市场星期天休市」（CME 的 1 盎司黄金期货现在 24/7）；改用华尔街的开盘钟（NYSE 9:30，周日晚 9 点起有 Arca 夜盘，画面的灰带画到那里）。
 
+
+## 17. 15 Dec：题材集中在「侥幸心理」；Claude 系列停
+- Keith 看完第 71 集（足球换教练）后说：「我觉得刚才的那个football 很好，我觉得我们围绕topic 在那些侥幸心理的场景，比如 好象刚刚的足球 之前的塞车 或者赌博 抛硬币 类似这类不确定和有点赌博的相识话题 这样比较多人看这种生活中不确定性的东西」。以后每天 3 支的日常那一半，优先选不确定、靠运气、有点赌博感的生活场景（足球、塞车、排队、抛硬币、骰子、轮盘、彩票、刮刮乐、投注单、夹娃娃、天气）。规则写在 SKILL.md §0「Topic focus」，题目在 ideas.md「Chance and luck first」，episodes.json 记 `"theme": "luck"`。
+- 同时是测试：15 Dec 为止，跟运气/概率有关的 15 支 turn 片中位播放 144、10 秒留存估计 38%，其他 29 支 187、41%，差别在噪音内（每支只给约 130 人看）。约 30 支 luck 片之后，周复盘对比并告诉 Keith。
+- Keith 同一条消息：「claude kill xxx 这类话题终止」。wave 系列（Claude × Trading，9:37am 那个任务）停。那个任务 14 Dec 起已经关着（它用的模型要额外额度，服务器停了它），现在按 Keith 的决定保持关闭；文件留作记录。aheadlearn.app/claude 和 /bot/ 页面不动。
