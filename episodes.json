@@ -2137,5 +2137,28 @@
    "Psychology Today, Megan Rooney, 'In the Spotlight', Sept 1998 (https://www.psychologytoday.com/us/articles/199809/in-the-spotlight): the wearer expected 'at least half'; 'Simple egocentrism, declares Savitsky'",
    "odds.py: a coin that moves 3% a day with no trend falls 1% or more below your entry within a day 73.8% of the time (exact, reflection principle; 72.6% simulated minute by minute); 10 buys: 7.4 dip on average"
   ]
+ },
+ {
+  "n": 73,
+  "slug": "073-red-is-due",
+  "title": "Red Is Due",
+  "event": "Evergreen turn (theme luck): “Red is due,” says the whole roulette table after five blacks in a row; on 18 Aug 1913 a Monte Carlo wheel landed on black 26 times in a row while the crowd kept betting red (IFLScience 2026, after BBC Future; Gizmodo 2014), but a wheel has no memory: every spin was still about fifty-fifty (18/37 each colour on a single-zero wheel); a price with no trend has no memory either: it falls five days running about six times a year (odds.py: 5.7 runs a year of 5+ down days at 50/50, 365 days) and day six is still a coin flip",
+  "story": "after five blacks in a row the whole roulette table bets red because red is 'due' (the gambler's fallacy); in 1913 at Monte Carlo black came up 26 times in a row and the crowd kept betting red; the wheel has no memory",
+  "angle": "after five down days you think the market is 'due' a bounce: a price with no trend has no memory, falls five days running about six times a year, and day six is still a coin flip (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-15",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]

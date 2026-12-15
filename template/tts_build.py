@@ -145,6 +145,7 @@ def v3_report(T):
     if wd == "wrong" and not re.search(r"\b(not|never|wrong|myth)\b|n['’]t\b", s1.lower()): print("WARN: OPEN words is wrong, but the first sentence does not turn over what people think (not, never, wrong, myth)")
     if wd == "clock" and not re.search(r"\b(seconds?|minutes?|hours?|days?|weeks?|months?|years?|morning|night|tonight|noon|midnight|o'clock|o’clock)\b", " ".join(w1[:6]).lower()): print("WARN: OPEN words is clock, but the first sentence has no time in its first 6 words (Two seconds after..., Ten minutes in..., Every morning...)")
     if wd == "versus" and not re.search(r"\b(or|versus|vs\.?|than)\b", s1.lower()): print("WARN: OPEN words is versus, but the first sentence does not name two sides (X or Y, X versus Y, more X than Y)")
+    if wd == "quote" and not (re.match(r"[\"“‘']", s1.strip()) and re.search(r"\b(says?|said|asks?|asked|tells?|told|shouts?|yells?)\b", s1.lower())): print("WARN: OPEN words is quote, but the first sentence does not start with a quoted line and say who says it (\u201c...,\u201d says ...)")
     # two rules for every episode from the hook study of 28 Nov 2026 (research/hook-study-2026-11-28.md, SKILL.md §3)
     first4 = " ".join(plain(x[0]) for x in S[:4]).lower()
     if not re.search(r"\byou(r|'re|’re|'d|’d|'ll|’ll|'ve|’ve)?\b", first4): print("WARN: no you or your in the first four sentences: by about 15 s one line must turn the story onto the viewer")
