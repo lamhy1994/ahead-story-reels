@@ -2115,7 +2115,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-15",
-  "posted": null,
+  "posted": "2026-12-15",
   "format": "turn",
   "open": {
    "words": "you",
@@ -2124,6 +2124,18 @@
    "beat2": "event",
    "lock": "turn"
   },
-  "cta": "N"
+  "cta": "N",
+  "permalink": "https://www.instagram.com/reel/Dg9Z0XtOb7B/",
+  "length_s": 48.0,
+  "wpm": 161,
+  "lesson": "Maybe nobody was watching. The market never knew you were there. Before it feels personal: how often does it dip 1% a day?",
+  "pointer": false,
+  "sources": [
+   "Gilovich, Medvec & Savitsky, 'The spotlight effect in social judgment: An egocentric bias in estimates of the salience of one's own actions and appearance', JPSP 78(2):211-222, 2000 (PMID 10707330; the paper itself not opened: PubMed returned a bot check)",
+   "NBC News, Melissa Dahl, 'The psychological case for being less self-conscious' (https://www.nbcnews.com/better/pop-culture/psychological-case-being-less-self-conscious-ncna847591): volunteers arrived about five minutes late in a Barry Manilow T-shirt; 'About half would probably remember, most study subjects guessed'; 'only about a quarter recalled the Manilow shirt'",
+   "Psychology Today, Nuala G. Walsh, 'Stuck in Your Own Spotlight Misery', June 2022 (https://www.psychologytoday.com/us/blog/decisions-that-matter/202206/stuck-in-your-own-spotlight-misery): 'estimated that 50 percent would notice, but only 23 percent did'; anchoring on one's own experience (Epley & Gilovich)",
+   "Psychology Today, Megan Rooney, 'In the Spotlight', Sept 1998 (https://www.psychologytoday.com/us/articles/199809/in-the-spotlight): the wearer expected 'at least half'; 'Simple egocentrism, declares Savitsky'",
+   "odds.py: a coin that moves 3% a day with no trend falls 1% or more below your entry within a day 73.8% of the time (exact, reflection principle; 72.6% simulated minute by minute); 10 buys: 7.4 dip on average"
+  ]
  }
 ]
