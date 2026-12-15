@@ -1,6 +1,6 @@
 # Hook lab: which opening keeps people to 10 seconds
 
-As of 15 Dec 2026 05:52 Malaysia time. 60 Reels scored (45 made by the lab, 21 different openings tried out of 2,016).
+As of 15 Dec 2026 13:59 Malaysia time. 60 Reels scored (46 made by the lab, 21 different openings tried out of 2,016).
 
 **Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 35%** (estimated; 64% get past 3 s, measured).
 
@@ -29,7 +29,7 @@ What the hook says: the card text (if there is a card) and the first spoken sent
 | scene | +0 | 17 | 15 | 44% | 67% | +4.0 | 27% |  |
 | whatif | +3 | 6 | 6 | 38% | 68% | -2.4 | – | retired |
 | mystery | +2 | 0 | 0 | – | – | – | – |  |
-| wrong | +1 | 2 | 2 | 33% | 59% | -7.0 | 2% |  |
+| wrong | +1 | 3 | 2 | 33% | 59% | -7.0 | 2% |  |
 | clock | +1 | 3 | 3 | 35% | 69% | -4.9 | 2% |  |
 | versus | +1 | 2 | 2 | 37% | 63% | -2.7 | 7% |  |
 
@@ -40,7 +40,7 @@ What is written on the first frame (it is also the cover).
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
 | card | -3 | 17 | 17 | 38% | 59% | -0.2 | 18% |  |
-| captions | +0 | 25 | 23 | 42% | 67% | +1.8 | 76% |  |
+| captions | +0 | 26 | 23 | 42% | 67% | +1.8 | 76% |  |
 | banner | +4 | 20 | 20 | 38% | 66% | -2.0 | 6% |  |
 
 ## picture
@@ -49,7 +49,7 @@ What the camera shows from frame 0 to 1.5 s. Whatever the level, something moves
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| place | -2 | 28 | 26 | 39% | 62% | +0.3 | 22% |  |
+| place | -2 | 29 | 26 | 39% | 62% | +0.3 | 22% |  |
 | action | +2 | 28 | 28 | 40% | 68% | +0.4 | 27% |  |
 | object | +2 | 2 | 2 | 39% | 62% | -0.1 | 45% |  |
 | person | +1 | 1 | 1 | 23% | 69% | -15.3 | 6% |  |
@@ -62,7 +62,7 @@ What happens at 1.5-3 s.
 |---|---|---|---|---|---|---|---|---|
 | dark | -2 | 16 | 16 | 38% | 59% | -0.4 | 42% |  |
 | world | +1 | 0 | 0 | – | – | – | – |  |
-| event | +1 | 45 | 43 | 40% | 67% | +0.0 | 58% |  |
+| event | +1 | 46 | 43 | 40% | 67% | +0.0 | 58% |  |
 
 ## lock
 
@@ -77,7 +77,7 @@ The lock-in, 3-10 s (sentences 2-3): why the rest is worth watching. It ends on 
 | proof | +0 | 0 | 0 | – | – | – | – |  |
 | yours | +3 | 0 | 0 | – | – | – | – |  |
 | tease | +2 | 0 | 0 | – | – | – | – |  |
-| turn | +0 | 45 | 43 | 40% | 67% | +0.0 | 54% |  |
+| turn | +0 | 46 | 43 | 40% | 67% | +0.0 | 54% |  |
 
 ## CTA test (Keith, 28 Nov 2026: alternate the two for about two weeks)
 
@@ -87,7 +87,7 @@ K = "Comment WORD and I'll reply with the cheat sheet" (even episodes). O = the 
 |---|---|---|---|---|---|
 | K | 0 | | | | |
 | O | 0 | | | | |
-| N (turn format: no CTA) | 44 | 163 | 3 | 0.16 | 18 |
+| N (turn format: no CTA) | 45 | 163 | 3 | 0.15 | 18 |
 | before (one-word poll) | 25 | 134 | 1 | 0.22 | 13 |
 
 The K and O test is paused: since 2026-11-28 every episode is made in the turn format, which has no CTA (Keith). Compare the N row with the rows above.
@@ -96,7 +96,7 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 
 ## The long road
 
-- Views so far: 24,298 of 100,000,000. Followers: 12 of 100,000.
+- Views so far: 24,612 of 100,000,000. Followers: 12 of 100,000.
 - Typical Reel now: 117 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 0 of 5.
 - At 3 Reels a day, 100 million views in a year needs about 91,000 views a Reel. So the job is not more Reels: it is Reels that Instagram keeps showing, and that starts with the first 10 seconds.
 
@@ -170,6 +170,7 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 68 | versus | banner | action | event | turn | N | 121 | 57% | 26% |
 | 69 | versus | captions | place | event | turn | N | 1189 | 70% | 49% |
 | 70 | scene | captions | action | event | turn | N | 602 | 66% | 43% |
+| 71 | wrong | captions | place | event | turn | N | 314 | too new | |
 
 \* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.
 
