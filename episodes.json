@@ -2171,5 +2171,28 @@
    "Gaming.net, Daniel Craymer, 4 Jul 2025 (support only): 'landed on black 26 times in a row', 'believing the red win was due'",
    "odds.py: red is 18/37 = 48.6% on every spin; a price with no trend (up or down 50/50 a day, 365 days) has 5.656 runs a year of 5+ down days (exact; 5.67 simulated) and day six is up 50% of the time (exact; 50.25% simulated)"
   ]
+ },
+ {
+  "n": 74,
+  "slug": "074-four-out-of-five",
+  "title": "Four Out of Five",
+  "event": "Evergreen turn (theme luck): “One team always lets you down,” says everyone with a five-team betting slip; a slip pays only if every team wins, so the chances multiply: five teams that each win eight games in ten all win one slip in three, and losing by exactly one team (41%) is likelier than winning (33%) (odds.py; people overrate chained chances: Bar-Hillel's marbles in Tversky & Kahneman, Science 1974; Nilsson, Rieskamp & Jenny 2013); a trade has legs too (direction, timing, a stop the wicks miss): at seven in ten a leg all three hold one trade in three, and missing by one leg (44%) is likelier than winning (34%)",
+  "story": "“one team always lets you down,” says everyone with a five-team betting slip (accumulator): the slip pays only if every team wins, so the chances multiply, and the likeliest result is exactly one team letting you down",
+  "angle": "a trade you called right and still lost: a trade has legs too (the direction, the timing, a stop the wicks miss); calling the direction is one leg, and at seven in ten a leg all three hold one trade in three (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-16",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "board",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
