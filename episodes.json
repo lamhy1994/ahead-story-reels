@@ -2103,5 +2103,27 @@
    "Kuper, 'Soccernomics: Does sacking the manager actually make a difference?', FourFourTwo, 11 Mar 2016 (after Sue Bridgewater, Warwick): 'Whatever the reason for hitting a low, things will almost inevitably improve afterward.'",
    "odds.py: a strategy that wins 6 trades in 10 (10 a week, independent): a week with 3 wins or fewer 5.48% (about 2.85 weeks a year); the week after one averages 6.0 (simulation 6.00) and beats 3 wins 94.5% of the time"
   ]
+ },
+ {
+  "n": 72,
+  "slug": "072-the-silly-shirt",
+  "title": "The Silly T-Shirt",
+  "event": "Evergreen turn: you walk in late in a silly T-shirt and you're sure the whole room noticed: wearers guessed about half the room would remember the shirt, about a quarter did (the spotlight effect: Gilovich, Medvec & Savitsky, JPSP 2000, via NBC News 2018 and Psychology Today 2022); you buy, the price dips, and it feels like the market saw you, but a price that moves 3% a day dips 1% under where you bought on about 3 days in 4, under every buyer at that price (odds.py)",
+  "story": "you walk into a room late in a silly T-shirt and you're sure everyone noticed, but only about a quarter remembered it: everyone else was busy with their own day (the spotlight effect)",
+  "angle": "feeling that the market dipped because you bought: a price that moves 3% a day with no trend dips 1% under your entry within a day about 3 days in 4, whoever bought (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-15",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "you",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N"
  }
 ]
