@@ -2149,7 +2149,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-15",
-  "posted": null,
+  "posted": "2026-12-15",
   "format": "turn",
   "open": {
    "words": "quote",
@@ -2159,6 +2159,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dg-R09NKtBA/",
+  "length_s": 48.0,
+  "wpm": 162,
+  "lesson": "Maybe nothing is due. You're the only one keeping count. Before it feels due: what changed, besides the streak?",
+  "pointer": false,
+  "sources": [
+   "IFLScience, James Felton (ed. Laura Simmons), 'At The Monte Carlo Casino On August 18, 1913, Patrons Witnessed A 1-In-67 Million Event And Lost Millions In The Process', 10 Jul 2026 (https://www.iflscience.com/at-the-monte-carlo-casino-on-august-18-1913-patrons-witnessed-a-1-in-67-million-event-and-lost-millions-in-the-process-84063): 18 Aug 1913, 'landed on black an astonishing 26 times in a row', patrons bet heavily on red; cites BBC Future 2015",
+   "Gizmodo (io9), Esther Inglis-Arkell, 'The Night the Gambler's Fallacy Lost People Millions', 8 Jan 2014 (https://gizmodo.com/the-night-the-gamblers-fallacy-lost-people-millions-1496890660): 18 Aug 1913, 26 spins, 'it had to fall on red sometime soon'",
+   "Gaming.net, Daniel Craymer, 4 Jul 2025 (support only): 'landed on black 26 times in a row', 'believing the red win was due'",
+   "odds.py: red is 18/37 = 48.6% on every spin; a price with no trend (up or down 50/50 a day, 365 days) has 5.656 runs a year of 5+ down days (exact; 5.67 simulated) and day six is up 50% of the time (exact; 50.25% simulated)"
+  ]
  }
 ]
