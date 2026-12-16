@@ -2206,5 +2206,28 @@
    "The saying, from betting pages (support only): OLBG 'Football Accumulator Advice' ('when one team lets their footy acca down'), Squawka 'What is an accumulator bet?' ('if that final team lets you down, then your bet is a loser'), 22Bet News ('one team let you down')",
    "odds.py: five teams at 8 in 10 each: all win 0.8^5 = 32.8%, exactly one loses 41.0%, two or more 26.3% (simulated 32.8 / 41.0 / 26.2); three legs at 7 in 10 each: all hold 34.3%, exactly one wrong 44.1%, two or more 21.6% (simulated 34.3 / 44.2 / 21.5); independent legs, an example"
   ]
+ },
+ {
+  "n": 75,
+  "slug": "075-won-the-toss",
+  "title": "Won the Toss",
+  "event": "Evergreen turn (theme luck): heads or tails, one side really does land more often: not heads, not tails, but whichever side faces up when the coin is flipped, because a flipped coin wobbles (350,757 flips, the starting side 50.8%: Bartoš et al., JASA 2025; Diaconis, Holmes & Montgomery 2007); a lean that real still took 350,757 flips to catch, so twenty trades can't tell skill from a coin: a coin with no edge wins 12 or more of 20 one time in four (odds.py)",
+  "story": "heads or tails: a flipped coin lands on the side that started face up about 51 times in 100 (it wobbles in the air), a real lean that still took 350,757 flips to measure",
+  "angle": "calling yourself skilled after a good run of twenty trades: every trade is a flip, and a coin with no edge at all wins 12 or more of 20 one time in four (odds.py), so a good week can't tell skill from a won toss",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-16",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "versus",
+   "text": "board",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
