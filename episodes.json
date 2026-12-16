@@ -2289,7 +2289,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-17",
-  "posted": null,
+  "posted": "2026-12-17",
   "format": "turn",
   "open": {
    "words": "wrong",
@@ -2299,6 +2299,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhBtCHPP0Kr/",
+  "length_s": 46.0,
+  "wpm": 161,
+  "lesson": "Maybe it was never bad luck. You never counted the zeros. Before you trade: put both fees next to the move you want.",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 17 Dec 2026, about 06:44 MYT",
+  "sources": [
+   "Société des Bains de Mer (Monte-Carlo), 'European Roulette' rules (https://asset.montecarlosbm.com/2018-09/rules-of-games-european-roulette-EN.pdf): 37 compartments numbered 0 to 36, half red and half black, zero neither red nor black; on a zero, even-money bets lose half of their value or wait a spin (en prison)",
+   "DataGenetics (Nick Berry), 'Roulette Wheel', 27 Jun 2015 (https://datagenetics.com/blog/july12015/index.html): a European wheel has 37 pockets; even bets pay 1 to 1; 'the house odds are 2.70%' (18/37 - 19/37); the double zero 5.26%; the odds favour the casino in the long run",
+   "HowStuffWorks (John Grochowski), 'How to Play Roulette' (https://entertainment.howstuffworks.com/how-to-play-roulette.htm): 'The 0 and 00 have green backgrounds'; 18 red and 18 black; 'If the ball lands on 0 or 00, all even-money bets -- in fact, all outside bets -- lose'; a 2.7 percent edge on European wheels; 'The house advantage in roulette comes from the 0'",
+   "Caesars (Matt Villano), 'How to Play Roulette: Rules, Bets & Odds', 30 Oct 2026 (https://www.caesars.com/las-vegas/explore/casino/how-to-play-roulette-at-a-casino): 37 pockets, numbers 1-36 and a single 0; house edge about 2.70%; the difference comes from the number of zero pockets",
+   "odds.py: a 1% target and stop, a 0.1% fee in and out, a price with no trend: win +0.8%, lose -1.2%, expected -0.2% a trade (-20% of the move), the same as a wheel with 9 zeros (z/(36+z) = 0.2; 8.7 exact), 60% to break even; red every spin is ahead after 1,000 spins 18.8% of the time; 0.1% a side is an example (entry-level spot fees read from 0.02% to 0.45% a side, Blockchain.com and Binance.US fee pages, 17 Dec 2026), spread not counted"
+  ]
  }
 ]
