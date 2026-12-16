@@ -2277,5 +2277,28 @@
    "odds.py: if every ticket is a random pick, somebody wins the jackpot with 100 million tickets 29.0%, 292 million 63.2%, a billion 96.7% (exact and simulated); your ticket stays 1 in 292,201,338; x100 = +9,900%",
    "Bessembinder, 'Do stocks outperform Treasury bills?', Journal of Financial Economics 129(3), 2018 (abstract on EconPapers): the majority of CRSP common stocks since 1926 have lifetime returns below one-month Treasuries; the best-performing 4% of listed companies explain the net gain of the entire US stock market since 1926, as other stocks collectively matched Treasury bills; W. P. Carey (ASU) feature, 2018: 1,092 companies, 4.3% of nearly 26,000 stocks, $35 trillion over Treasury bills, 1926-2016"
   ]
+ },
+ {
+  "n": 77,
+  "slug": "077-the-green-zero",
+  "title": "The Green Zero",
+  "event": "Evergreen turn (theme luck): bet on red and black at the same time and you still never win: red or black, one bet pays and the other loses, and when the ball lands on the one green pocket in 37 the house takes both (single-zero roulette: the house edge is 1/37, 2.7%); a trade placed without knowing the direction is the same bet: the ups and downs cancel out like red and black, and what is left is the zero, the fee in and the fee out; aim for a 1% move with a 0.1% fee each way and it is a wheel with nine zeros (odds.py)",
+  "story": "bet on red and black at the same time and you still never win: red or black, one bet pays and the other loses, and when the ball lands on the one green zero in 37 the house takes both (the house edge)",
+  "angle": "trading without knowing the direction: the ups and downs cancel out like red and black, and the fee in and the fee out are the green zero; aim for a 1% move with a 0.1% fee each way and it is a wheel with nine zeros: you would need to win 60 trades in 100 just to break even (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-17",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
