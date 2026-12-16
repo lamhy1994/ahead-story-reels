@@ -2241,5 +2241,28 @@
    "Scientific American, Shi En Kim, 'Scientists Destroy Illusion That Coin Toss Flips Are 50-50' (Jan 2024 issue): 50.8%; coins 'wobble off-center ... a little more time aloft with their initial \"up\" side on top'; McNamara: 'a 1 percent bias isn't perceptible with just a few coin flips'",
    "odds.py: a fair coin wins 12+ of 20 flips 263,950 / 1,048,576 = 25.2% (simulated 25.2%); a coin with the study's lean 27.4%; 20 flips swing the win rate by ±11.2 points (one s.d.) against a lean of 0.8; the 100-coin grid is one fixed draw (seed 18) with 25 at 12+; the twenty trades are an example (12 wins, 8 losses)"
   ]
+ },
+ {
+  "n": 76,
+  "slug": "076-somebody-has-to-win",
+  "title": "Somebody Has to Win",
+  "event": "Evergreen turn (theme luck): “Somebody has to win,” says everyone in the lottery queue, and it's true: a Powerball ticket's chance is 1 in 292,201,338, yet the jackpot grows until somebody's ticket comes up (with a large enough sample, any outrageous thing is likely to happen: Diaconis & Mosteller, JASA 1989); the coin that could go up a hundred times is a ticket too, and since 1926 the best-performing 4% of US stocks made all of the market's net gains while the other 96% together matched one-month Treasury bills (Bessembinder, JFE 2018)",
+  "story": "“Somebody has to win,” says everyone in the lottery queue: each ticket's chance is 1 in 292 million, but the jackpot grows until somebody's comes up",
+  "angle": "betting big on a coin because a stranger's coin went up a hundred times: somebody's always does, the way somebody always wins the lottery, but since 1926 just 4% of US stocks made all of the market's gains and the other 96% together just matched cash",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-16",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "board",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
