@@ -62,37 +62,37 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 57 | The First Bus | turn | 47.3 | 205 | 15.9 | 33.5 | 33.2 | 44% | 0 | 0 | 0 | 159 |
 | 58 | The Neighbour's Cheer | turn | 46.8 | 144 | 13.5 | 29.0 | 34.6 | 39% | 1 | 0 | 0 | 151 |
 | 59 | Down the Middle | turn | 47.4 | 122 | 11.4 | 24.1 | 33.0 | 35% | 0 | 0 | 0 | 143 |
-| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 135 |
-| 61 | Straight A's | turn | 47.7 | 105 | 15.4 | 32.2 | 35.6 | 43% | 0 | 0 | 0 | 127 |
-| 62 | Guess the Jar | turn | 48.0 | 17 | 18.6 | 38.7 | 50.0 | 43% | 0 | 0 | 0 | 119 |
-| 63 | Nobody Called | turn | 48.0 | 116 | 11.2 | 23.3 | 34.3 | 34% | 0 | 0 | 0 | 111 |
-| 64 | Ten Days Out | turn | 48.4 | 119 | 8.6 | 17.8 | 39.1 | 26% | 0 | 0 | 0 | 103 |
-| 65 | Compared With Gold | turn | 47.5 | 256 | 11.8 | 24.8 | 32.6 | 36% | 3 | 0 | 0 | 95 |
-| 66 | Five More Minutes | turn | 46.2 | 117 | 8.3 | 17.9 | 44.3 | 25% | 0 | 0 | 0 | 87 |
-| 67 | Two Small Pizzas | turn | 42.3 | 187 | 13.2 | 31.3 | 37.6 | 39% | 1 | 0 | 2 | 79 |
-| 68 | Written for You | turn | 43.8 | 121 | 8.4 | 19.1 | 43.2 | 26% | 0 | 0 | 0 | 71 |
-| 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 63 |
-| 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 55 |
-| 71 | The New Manager | turn | 47.0 | 1213 | 24.2 | 51.5 | 24.3 | 61% | 12 | 1 | 0 | 23 (too new) |
-| 72 | The Silly T-Shirt | turn | 48.0 | 160 | 17.6 | 36.7 | 21.8 | 50% | 0 | 0 | 0 | 15 (too new) |
-| 73 | Red Is Due | turn | 48.0 | 268 | 17.4 | 36.2 | 26.6 | 49% | 1 | 0 | 0 | 7 (too new) |
+| 60 | Stuck in Your Head | turn | 48.3 | 138 | 10.0 | 20.8 | 25.8 | 31% | 0 | 0 | 0 | 143 |
+| 61 | Straight A's | turn | 47.7 | 105 | 15.4 | 32.2 | 35.6 | 43% | 0 | 0 | 0 | 135 |
+| 62 | Guess the Jar | turn | 48.0 | 17 | 18.6 | 38.7 | 50.0 | 43% | 0 | 0 | 0 | 127 |
+| 63 | Nobody Called | turn | 48.0 | 116 | 11.2 | 23.3 | 34.3 | 34% | 0 | 0 | 0 | 119 |
+| 64 | Ten Days Out | turn | 48.4 | 119 | 8.6 | 17.8 | 39.1 | 26% | 0 | 0 | 0 | 111 |
+| 65 | Compared With Gold | turn | 47.5 | 256 | 11.8 | 24.8 | 32.6 | 36% | 3 | 0 | 0 | 103 |
+| 66 | Five More Minutes | turn | 46.2 | 117 | 8.3 | 17.9 | 44.3 | 25% | 0 | 0 | 0 | 95 |
+| 67 | Two Small Pizzas | turn | 42.3 | 187 | 13.2 | 31.3 | 37.6 | 39% | 1 | 0 | 2 | 87 |
+| 68 | Written for You | turn | 43.8 | 121 | 8.4 | 19.1 | 43.2 | 26% | 0 | 0 | 0 | 79 |
+| 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 71 |
+| 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 63 |
+| 71 | The New Manager | turn | 47.0 | 1213 | 24.2 | 51.5 | 24.3 | 61% | 12 | 1 | 0 | 31 |
+| 72 | The Silly T-Shirt | turn | 48.0 | 163 | 17.7 | 36.9 | 21.3 | 51% | 0 | 0 | 0 | 23 (too new) |
+| 73 | Red Is Due | turn | 48.0 | 587 | 18.2 | 38.0 | 28.7 | 50% | 4 | 0 | 0 | 15 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
-| 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 140 |
-| 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 18 | 4.8 | 9.8 | 47.1 | 11% | 0 | 0 | 0 | 116 |
-| 905 | W5 Gold on a Sunday, by text? | wave-loops | 40.8 | 33 | 1.9 | 4.6 | 86.7 | 0% | 0 | 0 | 0 | 92 |
-| 906 | W6 Your coins moved on their own? | wave-loops | 42.7 | 98 | 5.4 | 12.7 | 78.0 | 13% | 0 | 0 | 0 | 68 |
+| 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 148 |
+| 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 18 | 4.8 | 9.8 | 47.1 | 11% | 0 | 0 | 0 | 124 |
+| 905 | W5 Gold on a Sunday, by text? | wave-loops | 40.8 | 33 | 1.9 | 4.6 | 86.7 | 0% | 0 | 0 | 0 | 100 |
+| 906 | W6 Your coins moved on their own? | wave-loops | 42.7 | 98 | 5.4 | 12.7 | 78.0 | 13% | 0 | 0 | 0 | 76 |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 42 | 14.0 | 29.8 | 33.9 | 40% | 151 | 128 | 3 | 16 |
+| turn | 43 | 14.2 | 30.3 | 33.7 | 40% | 151 | 140 | 4 | 16 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 16 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 16 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -108,7 +108,7 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
 | ep 70 The Medium Cup (turn, 45 s) | 66% | 43% | 29% | 21% | 14% | 16 s | 4.7% |
 | ep 71 The New Manager (turn, 47 s) | 76% | 61% | 51% | 44% | 35% | 40 s | 2.3% |
-| ep 72 The Silly T-Shirt (turn, 48 s) | 78% | 50% | 34% | 25% | 15% | 16 s | 4.7% |
-| ep 73 Red Is Due (turn, 48 s) | 73% | 49% | 34% | 26% | 16% | 18 s | 4.4% |
+| ep 72 The Silly T-Shirt (turn, 48 s) | 79% | 51% | 35% | 25% | 16% | 16 s | 4.7% |
+| ep 73 Red Is Due (turn, 48 s) | 71% | 50% | 36% | 28% | 19% | 21 s | 3.9% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
