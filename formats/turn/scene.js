@@ -311,7 +311,7 @@ function updateCaption(t) {
 const mark = l => l.replace(/\*([^*]+)\*/g, '<em>$1</em>');
 banEl = BAN ? mk('ban', (BAN.sub ? `<div class="s">${BAN.sub}</div>` : '') + `<div class="n">${BAN.lines.map(mark).join('\n')}</div>`) : null;
 // ── the board (OPEN text = board, 16 Dec 2026): a live scoreboard at y 205-365 from frame 0 to the end. BOARD_PH lists its phases
-// ({t, title, cells: [[label, value, cls]]}; a value may be a function of t, e.g. a counter; cls '' white, 'g' green, 'r' red, 'a' amber).
+// ({t, title, cells: [[label, value, cls]]}; a value may be a function of t, e.g. a counter; cls '' white, 'g' green, 'r' red, 'a' amber, 'x' struck out (episode 75)).
 // A cell whose value or class differs from the phase before flashes for half a second when its phase starts; a new title fades in.
 // Write the story's phases here (episode 74, Four Out of Five, has twenty: the slip, the trade, the sums); put each change on a word,
 // never exactly on a 240-frame segment join (8, 16, 24 ... s: qa.py reads a flash there as a join that jumps), and tick each one in audio_build.py.
@@ -326,6 +326,7 @@ if (BRD) { const st = document.createElement('style'); st.textContent = `
 .sbd .c .v{font:800 58px/1 'JBM',monospace;letter-spacing:-2px;color:#FFFFFF;white-space:nowrap;}
 .sbd .c .l{margin-top:8px;font:700 19px/1 'Inter',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72);white-space:nowrap;}
 .sbd .c.g .v{color:#3BE08E;} .sbd .c.r .v{color:#FF6B5B;} .sbd .c.a{background:#F7A600;} .sbd .c.a .v,.sbd .c.a .l{color:#1C1300;}
+.sbd .c.x{opacity:.42;} .sbd .c.x .v{text-decoration:line-through;text-decoration-thickness:6px;text-decoration-color:#FF6B5B;}
 `; document.head.appendChild(st);
   brdEl = mk('sbd', '<div class="t"></div><div class="cs"></div>'); }
 const brdT = brdEl ? brdEl.querySelector('.t') : null, brdCs = brdEl ? brdEl.querySelector('.cs') : null; let brdN = -1;

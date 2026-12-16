@@ -2218,7 +2218,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-16",
-  "posted": null,
+  "posted": "2026-12-16",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -2228,6 +2228,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dg__S8GT4Wn/",
+  "length_s": 44.3,
+  "wpm": 158,
+  "lesson": "Maybe you didn't beat the market. You just won the toss. Before you trust a winning run: how many trades is it?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 16 Dec 2026, about 14:46 MYT",
+  "sources": [
+   "Bartoš et al., 'Fair coins tend to land on the same side they started: Evidence from 350,757 flips', arXiv 2310.04153 (v4 17 Apr 2025), Journal of the American Statistical Association, 11 Aug 2025, DOI 10.1080/01621459.2025.2516210: Pr(same side) = 0.508, 95% CI [0.506, 0.509]; 178,079 of 350,757 caught flips; Pr(heads) = 0.500",
+   "University of Amsterdam news, 'Heads or tails: pure chance?', 18 Oct 2023 (https://www.uva.nl/en/news/2023/heads-or-tails-pure-chance): 'Our average was 50.8%'; no clear preference for heads or tails",
+   "Scientific American, Shi En Kim, 'Scientists Destroy Illusion That Coin Toss Flips Are 50-50' (Jan 2024 issue): 50.8%; coins 'wobble off-center ... a little more time aloft with their initial \"up\" side on top'; McNamara: 'a 1 percent bias isn't perceptible with just a few coin flips'",
+   "odds.py: a fair coin wins 12+ of 20 flips 263,950 / 1,048,576 = 25.2% (simulated 25.2%); a coin with the study's lean 27.4%; 20 flips swing the win rate by ±11.2 points (one s.d.) against a lean of 0.8; the 100-coin grid is one fixed draw (seed 18) with 25 at 12+; the twenty trades are an example (12 wins, 8 losses)"
+  ]
  }
 ]
