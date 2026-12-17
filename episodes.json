@@ -2325,7 +2325,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-17",
-  "posted": null,
+  "posted": "2026-12-17",
   "format": "turn",
   "open": {
    "words": "quote",
@@ -2335,6 +2335,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhCkWRLJ2u5/",
+  "length_s": 47.9,
+  "wpm": 159,
+  "lesson": "Maybe your best setting is a shirt you never washed. Before you trust a setting: how many did you try first?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 17 Dec 2026, about 14:51 MYT",
+  "sources": [
+   "Matute, Blanco, Yarritu, Díaz-Lago, Vadillo & Barberia, 'Illusions of causality: how they bias our everyday thinking and how they could be reduced', Frontiers in Psychology 6:888, 2 Jul 2015 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4488611): 'It extracts causality from coincidences'; a good-luck charm and a fantastic game; the illusion is stronger when the good outcome happens often anyway (outcome density)",
+   "Stephanie Gomes-Ng, The Conversation, via RNZ, 24 Nov 2024 (https://www.rnz.co.nz/news/national/534668/knowing-superstitions-aren-t-real-doesn-t-stop-us-behaving-superstitiously-why) and Live Science: lucky socks and a win are 'probably just a coincidence', but after a few times 'I may develop a superstition'; her 371 students credited their own actions, 'particularly after winning outcomes'",
+   "Carrie H. Kennedy, Psychology Today, 'Superstition Season Is in Full Swing' (updated 8 May 2024; https://www.psychologytoday.com/ie/blog/alpha-blog-charlie/202404/superstition-season-is-in-full-swing): the shirt worn during a win, 'is that not proof that you are on to something?'",
+   "Lindsey Piercy with Jenny Rice, UKNow (University of Kentucky), 13 Mar 2026 (https://uknow.uky.edu/node/261361): a loss blamed on having washed the lucky shirt",
+   "Bailey, Borwein, López de Prado & Zhu, 'Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance', Notices of the AMS 61(5), May 2014, p. 458 (https://scholarworks.wmich.edu/math_pubs/40/; AMS release 10 Apr 2014 on EurekAlert and ScienceDaily): backtest overfitting; background only, no figure from it is said",
+   "odds.py (our own sums): 0.5^3 = 1 in 8 (simulated 0.1253); eight no-edge settings: on average 1.00 win their first three (at least one 65.6%); after three wins the next ten trades win 50.0%"
+  ]
  }
 ]
