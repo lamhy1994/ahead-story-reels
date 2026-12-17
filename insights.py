@@ -48,6 +48,7 @@ try:                                     # the wave videos (WAVE.md) are logged 
         if _w.get("permalink"): EP[_w["permalink"].rstrip("/").split("/")[-1]] = {"n": 900 + _w["n"], "title": f"W{_w['n']} {_w['title']}", "format": "wave-loops" if _w.get("format") == "loops" else "wave", "length_s": _w.get("length_s")}   # loops: from wave 5 (11 Dec 2026)
 except FileNotFoundError: pass
 rows = list(read().values()); num = lambda r, k: float(r[k]) if ok(r.get(k)) else 0.0
+UNS = json.load(open("hooklab/library.json")).get("unscored", {})      # Reels the curve cannot read (hooklab.py): left out of the averages
 out = ["# Numbers by episode (Instagram owner insights, free)", "",
        "Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, about 160 wpm); v3 = from 28 Nov 2026 (hook lab opening, lesson card, cheat-sheet CTA). turn = from 28 Nov 2026 (an everyday oddity, then trading); turn+news = a turn episode whose trading half is a dated crypto move (from 30 Nov 2026). Averages count Reels at least 24 h old. \"At 10 s\" is an estimate (hooklab.py).", "",
        "| ep | title | fmt | len s | plays | avg watch s | watched % | skip % | at 10 s | likes | comments | shares+saves | age h |", "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
@@ -57,7 +58,7 @@ for r in sorted(rows, key=lambda r: EP.get(r["shortcode"], {}).get("n", 999)):
     age = (P(r["as_of_utc"]) - P(r["posted_utc"])).total_seconds() / 3600
     w, p, s = float(r["avg_watch_s"]), float(r["watched_pct"]), float(r["skip_pct"]); t10 = r10(s, w, float(e["length_s"])) if e.get("length_s") else 0
     out.append(f"| {e.get('n', '?')} | {e.get('title', r['shortcode'])} | {fmt} | {e.get('length_s', '')} | {r['plays']} | {w:.1f} | {p:.1f} | {s:.1f} | {t10:.0f}% | {num(r, 'likes'):.0f} | {num(r, 'comments'):.0f} | {num(r, 'shares') + num(r, 'saves'):.0f} | {age:.0f}{'' if age >= 24 else ' (too new)'} |")
-    if age >= 24: agg.setdefault(fmt, []).append((w, p, s, int(float(r["plays"])), t10, num(r, "likes"), num(r, "comments"), num(r, "shares") + num(r, "saves")))
+    if age >= 24 and str(e.get("n")) not in UNS: agg.setdefault(fmt, []).append((w, p, s, int(float(r["plays"])), t10, num(r, "likes"), num(r, "comments"), num(r, "shares") + num(r, "saves")))
 out += ["", "| format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |", "|---|---|---|---|---|---|---|---|---|---|"]
 for fmt, v in sorted(agg.items()):
     n = len(v); med = sorted(x[3] for x in v)[n // 2]; a = lambda i: sum(x[i] for x in v) / n
@@ -81,6 +82,7 @@ if lv:
             "| Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |", "|---|---|---|---|---|---|---|---|"]
     row = lambda name, v: f"| {name} | {v[0]:.0f}% | {v[1]:.0f}% | {v[2]:.0f}% | {v[3]:.0f}% | {v[4]:.0f}% | {v[5]:.0f} s | {v[6]:.1f}% |"
     for f in sorted({fm(e) for e, _ in lv}):
-        g = [v for e, v in lv if fm(e) == f]; out.append(row(f"{f} (average of {len(g)})", [sum(x[i] for x in g) / len(g) for i in range(7)]))
+        g = [v for e, v in lv if fm(e) == f and str(e["n"]) not in UNS]
+        if g: out.append(row(f"{f} (average of {len(g)})", [sum(x[i] for x in g) / len(g) for i in range(7)]))
     for e, v in lv[-6:]: out.append(row(f"ep {e['n']} {e['title']} ({fm(e)}, {e['length_s']:.0f} s)", v))
 open("trends/insights.md", "w").write("\n".join(out) + "\n"); print("\n".join(out))

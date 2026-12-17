@@ -11,6 +11,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))      # works from the repo 
 
 LIB = json.load(open("hooklab/library.json")); OLD = json.load(open("hooklab/labels.json"))["episodes"]
 FACTORS = list(LIB["factors"]); K_SHAPE = 0.7; MIN_AGE_H = 12; MIN_PLAYS = 60
+UNSCORED = LIB.get("unscored", {})      # episodes whose two numbers the curve cannot read (a few viewers looping a Reel inflate its average watch): listed, never scored (17 Dec 2026)
 FMT = LIB.get("format", "v3"); FSET = LIB.get("formats", {}).get(FMT, {})      # the format every new episode is made in (Keith, 28 Nov 2026: "turn" for every daily video)
 def arm_for(n):  # the CTA arm: even episodes K, odd O, until Keith picks one ("cta": {"arm": "K" or "O"} in library.json). The turn format has no CTA: N.
     if FSET.get("cta"): return FSET["cta"]
@@ -48,7 +49,7 @@ def load():
         if r and e.get("length_s"):
             age = (P(r["as_of_utc"]) - P(r["posted_utc"])).total_seconds() / 3600; plays = int(float(r["plays"]))
             row.update(plays=plays, age=age, skip=num(r, "skip_pct"), watch=num(r, "avg_watch_s"), likes=num(r, "likes"), comments=num(r, "comments"), shares=num(r, "shares"), saves=num(r, "saves"))
-            if age >= MIN_AGE_H and plays >= MIN_PLAYS:
+            if age >= MIN_AGE_H and plays >= MIN_PLAYS and str(n) not in UNSCORED:
                 row["scored"] = True; row["r10"] = r10(row["skip"], row["watch"], float(e["length_s"])); row["hold3"] = 100 - row["skip"]
         every.append(row)
         if op: out.append(row)                     # only episodes with a known opening take part in the lab
@@ -167,7 +168,7 @@ def cmd_report():
     L += [f"- RETIRE {f} = {l}: {st[f][l]['n']} scored Reels and under {100 * LIB['retire']['p_best_below']:.0f}% chance of being the best among the levels tested. Set its status to \"retired\" in hooklab/library.json and add one new level from the ideas list (SKILL.md §3.1)." for f, l in ret] or ["- Nothing to retire yet."]
     L += ["", "## Every opening so far", "", "| ep | " + " | ".join(FACTORS) + " | cta | plays | past 3 s | est. at 10 s |", "|---|" + "---|" * (len(FACTORS) + 4)]
     for r in sorted(rows, key=lambda r: r["n"]):
-        L.append(f"| {r['n']}{'' if r['lab'] else '*'} | " + " | ".join(str(r["open"].get(f) or "?") for f in FACTORS) + f" | {r.get('cta') or ''} | {r.get('plays', '')} | " + (f"{r['hold3']:.0f}% | {r['r10']:.0f}% |" if r["scored"] else "too new | |"))
+        L.append(f"| {r['n']}{'' if r['lab'] else '*'} | " + " | ".join(str(r["open"].get(f) or "?") for f in FACTORS) + f" | {r.get('cta') or ''} | {r.get('plays', '')} | " + (f"{r['hold3']:.0f}% | {r['r10']:.0f}% |" if r["scored"] else ("not scored | (library.json, unscored) |" if str(r["n"]) in UNSCORED else "too new | |")))
     L += ["", "\\* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.", "",
           f"How the 10 s number is made: Instagram reports the share who leave in the first 3 s and the average watch time, but no curve. We fit a curve (Weibull, shape {K_SHAPE}) to those two numbers and read it at 10 s. Each Reel is scored once it is {MIN_AGE_H} h old with {MIN_PLAYS}+ plays, and compared with the average of its own format (v2, v3)."]
     open("trends/hooklab.md", "w").write("\n".join(L) + "\n"); print("\n".join(L[:14])); print(f"... trends/hooklab.md written ({len(L)} lines)")
