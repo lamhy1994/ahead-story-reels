@@ -2436,7 +2436,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-20",
-  "posted": null,
+  "posted": "2026-12-20",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -2446,6 +2446,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhJbclwOk59/",
+  "length_s": 46.9,
+  "wpm": 162,
+  "lesson": "Maybe it was never bad luck. You built by the river. Ask: what's my flood, and how often do I risk it?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 20 Dec 2026, about 06:44 MYT",
+  "sources": [
+   "USGS FAQ, 'We had a \"100-year flood\" two years in a row. How can that be?' (updated 22 May 2026, https://www.usgs.gov/faqs/we-had-a-100-year-flood-two-years-a-row-how-can-be): 'a flood of that magnitude has a one percent chance of occurring in any given year'; 'Statistically, each year begins with the same 1-percent chance that a 100-year event will occur.'",
+   "USGS Water Science School, 'Floods and Recurrence Intervals' (11 Jun 2018, https://www.usgs.gov/water-science-school/science/floods-and-recurrence-intervals): '1 in 100 chance of being equaled or exceeded in any 1 year'; a 26-percent chance of being flooded at least once during a 30-year mortgage",
+   "FEMA EMI IS-0273, 'What Are Flood Maps?' (https://emilms.fema.gov/is_0273/groups/16.html): 'A 100-year flood is not a flood that occurs every 100 years!'; 'the 1-percent annual chance flood has a 26% chance of occurring during a 30-year period, the length of many mortgages'",
+   "E&E News, 'The myth of the 100-year flood' (30 Aug 2017, https://www.eenews.net/articles/the-myth-of-the-100-year-flood/): a 1 percent chance in any given year; 26 percent over a 30-year mortgage, '1 in 4'; 'you can still land on four twice in a row ... The same goes for a 100-year flood'",
+   "odds.py (our sums): 1 - 0.99^30 = 26.0%, 1 - 0.99^100 = 63.4% (exact; simulated 200,000 houses: 26.0% and 63.4%); the trading half's one-in-a-hundred wipe-out is an example, said as one ('Say ...')"
+  ]
  }
 ]

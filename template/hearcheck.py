@@ -20,7 +20,8 @@ for s in segs:
         if re.search(r"[a-z][A-Z]|[A-Z]{2}[a-z]", orig): glued += [(x.lower(), w.start) for x in re.findall(r"[A-Z]+(?![a-z])|[A-Z][a-z]+|[a-z]+|\d+", orig)]   # "AITheNext" -> ai, the, next
         raw = orig.lower()
         if ws and re.fullmatch(r"[,.]?\d{3}[.,!?]?", raw) and re.search(r"\d$", ws[-1][0].rstrip(".,!?")):
-            ws[-1] = (ws[-1][0].rstrip(".,!?") + raw, ws[-1][1]); continue           # Whisper splits "20,000" into "20" + ",000"
+            ws[-1] = (ws[-1][0].rstrip(".,!?") + raw, ws[-1][1]); ws.append((raw, w.start)); continue   # Whisper splits "20,000" into "20" + ",000";
+            # the second token is kept on its own as well: "four, a hundred" comes out as "4," + "100", which is not 4,100 (episode 81)
         if ws and re.fullmatch(r"\.\d{1,2}[.,!?%]?", raw) and re.search(r"\d$", ws[-1][0]):
             ws[-1] = (ws[-1][0] + raw, ws[-1][1]); continue                           # … and "$115.8" into "$115" + ".8"
         ws.append((raw, w.start))
