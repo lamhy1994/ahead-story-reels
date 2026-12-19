@@ -2362,7 +2362,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-19",
-  "posted": null,
+  "posted": "2026-12-19",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -2372,6 +2372,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhHs7D1TEGu/",
+  "length_s": 45.8,
+  "wpm": 160,
+  "lesson": "Maybe you're buying the hundred to one. Ask: would I still want it without the jump?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 19 Dec 2026, about 14:38 MYT",
+  "sources": [
+   "Snowberg & Wolfers, 'Explaining the Favorite-Longshot Bias: Is it Risk-Love or Misperceptions?', Journal of Political Economy 118(4), 2010, 723-746; NBER Working Paper 15923, April 2010 (https://www.nber.org/system/files/working_papers/w15923/w15923.pdf): 'all 6.4 million horse race starts in the United States from 1992 to 2001'; 'the rate of return to betting on horses with odds of 100/1 or greater is about -61% ... betting the favorite in every race yields losses of only 5.5%'; abstract: 'misperceptions of probability drive the favorite-longshot bias'",
+   "NPR Planet Money, April 2010 (https://www.npr.org/sections/money/2010/04/why_longshots_arent_long_enoug.html): -61% for longshots at 100-to-one or more, -5% for favourites; Wolfers: 'We're dreadful at perceiving the difference between a tiny probability and a small probability'",
+   "Taylor Tepper, Money, June 2014 (https://money.com/dont-bet-but-if-you-do-bet-on-california-chrome/?amp=true): quotes the paper's -61%, -23% and 5.5%; JSTOR Daily, Mena Davidson, 7 May 2022 (https://daily.jstor.org/betting-on-the-longshot): pari-mutuel pools, odds calculated from the money wagered, the house takes a percentage",
+   "Bali, Cakici & Whitelaw, 'Maxing Out: Stocks as Lotteries and the Cross-Section of Expected Returns', Journal of Financial Economics 99(2), 2011, 427-446; NBER w14804 (https://nber.org/papers/w14804) and EconPapers abstract: 'Average raw and risk-adjusted return differences between stocks in the lowest and highest MAX deciles exceed 1% per month'; working paper, Aug 2008 (https://archive.nyu.edu/jspui/bitstream/2451/27871/2/wpa08025.pdf): NYSE/AMEX/NASDAQ, July 1962-Dec 2005, value-weighted -1.03% a month, decile 10 average MAX about 24% and -0.02% a month, deciles 1-7 1.00-1.16%",
+   "Alpha Architect, 7 Feb 2011 (https://alphaarchitect.com/hot-off-the-jfe-press-maxing-out-your-returns/): summary of the same paper",
+   "odds.py: 94.5 cents and 39 cents from -5.5% and -61%; a winning $1 at 100-1 returns $101; the calmest decile about 1.01% a month (-0.02 - (-1.03))"
+  ]
  }
 ]

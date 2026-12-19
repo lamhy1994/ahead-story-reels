@@ -1248,3 +1248,31 @@ export function drinkFountain() {
 }
 export function stanchion(col = 0xD8B040) { const b = new GB(); b.cyl(0.2, 0.22, 0.04, 12, 0x5A5F66, 0, 0.02, 0); b.cyl(0.035, 0.035, 0.95, 8, col, 0, 0.5, 0); b.ball(0.06, 1, col, 0, 0.98, 0); return b.mesh(); }
 export function ropeGeo(a, c, y = 0.9, col = 0xB8202A) { const b = new GB(), dx = c[0] - a[0], dz = c[1] - a[1], L = Math.hypot(dx, dz), ang = Math.atan2(dz, dx); for (let k = 0; k < 6; k++) { const u0 = k / 6, u1 = (k + 1) / 6, um = (u0 + u1) / 2, sag = 0.16 * 4 * um * (1 - um); b.box(L / 6 + 0.02, 0.045, 0.045, col, a[0] + dx * um, y - sag, a[1] + dz * um, 0, -ang, 0); } return b.geo(); }
+
+// ───────── a racecourse (episode 79, The Long Shot): a racehorse with its jockey, origin at ground centre, facing +x, about 2.6 m nose to
+// tail and 1.65 m at the withers. The four legs are separate groups (userData.legs, pivot at the top, swing about z: +rotation brings
+// the hoof forward); userData.body holds the rest (bob it for the gallop). o.coat / o.dark (mane, tail, hooves), o.silks / o.sleeve /
+// o.cap (the jockey's colours), o.cloth (the saddle cloth).
+export function horse(o = {}) {
+  const g = new THREE.Group(), coat = o.coat ?? 0x7A4A2A, dk = o.dark ?? 0x2E1E14, b = new GB();
+  const silk = o.silks ?? 0x3B6FB8, sleeve = o.sleeve ?? silk, cap = o.cap ?? silk, cloth = o.cloth ?? 0xF6F3EA, skin = o.skin ?? 0x8D5E3F;
+  b.box(1.42, 0.6, 0.54, coat, -0.02, 1.33, 0); b.box(0.5, 0.68, 0.56, coat, 0.6, 1.38, 0); b.box(0.52, 0.66, 0.58, coat, -0.62, 1.38, 0);   // barrel, chest, quarters
+  b.box(0.34, 0.86, 0.3, coat, 0.98, 1.86, 0, 0, 0, -0.72); b.box(0.66, 0.27, 0.25, coat, 1.4, 2.12, 0, 0, 0, -0.62);                        // neck, head
+  b.box(0.2, 0.2, 0.22, 0x3A2A22, 1.66, 1.94, 0, 0, 0, -0.62);                                                                                  // muzzle
+  for (const s of [-1, 1]) { b.box(0.08, 0.16, 0.06, coat, 1.2, 2.4, s * 0.08, 0, 0, -0.3); b.box(0.05, 0.05, 0.03, 0x111111, 1.44, 2.18, s * 0.13); }   // ears, eyes
+  b.box(0.1, 0.84, 0.07, dk, 0.86, 1.98, 0, 0, 0, -0.72); b.box(0.13, 0.78, 0.13, dk, -0.98, 1.2, 0, 0, 0, 0.62);                            // mane, tail
+  b.box(0.66, 0.4, 0.6, cloth, -0.06, 1.44, 0); b.box(0.36, 0.07, 0.58, 0x3A2A22, 0.02, 1.68, 0);                                            // saddle cloth, saddle
+  b.box(0.58, 0.28, 0.34, silk, 0.12, 2.0, 0, 0, 0, -1.05); b.ball(0.15, 1, skin, 0.42, 2.17, 0); b.ball(0.16, 1, cap, 0.4, 2.24, 0, 1.05, 0.7, 1.05);   // the jockey, crouched: body, head, cap
+  b.box(0.12, 0.03, 0.2, cap, 0.55, 2.2, 0);                                                                                                    // the cap's peak
+  for (const s of [-1, 1]) { b.cyl(0.05, 0.05, 0.44, 5, sleeve, 0.5, 1.98, s * 0.15, 0, 0, -1.25); b.box(0.24, 0.12, 0.12, 0xF6F3EA, 0.02, 1.82, s * 0.2, 0, 0, 0.5); b.box(0.1, 0.24, 0.1, 0x1C1C22, 0.12, 1.66, s * 0.27, 0, 0, -0.3); }   // arms to the reins, breeches, boots
+  const body = b.mesh(); g.add(body);
+  const lm = new GB(); lm.box(0.15, 1.02, 0.15, coat, 0, -0.51, 0); lm.box(0.17, 0.1, 0.17, dk, 0, -1.03, 0); const LG = lm.geo();
+  g.userData.legs = [[0.62, 0.15, 0], [0.62, -0.15, 0.5], [-0.66, 0.15, 3.3], [-0.66, -0.15, 3.8]].map(([x, z, ph]) => {
+    const l = new THREE.Mesh(LG, MAT); l.position.set(x, 1.1, z); l.castShadow = true; l.userData.ph = ph; g.add(l); return l;
+  });
+  g.userData.body = body;
+  return g;
+}
+// a finish post (white pole and a round red-and-white disc on top, origin at the foot) and a length of white running rail along x
+export function finishPost(h = 4.2) { const b = new GB(); b.cyl(0.09, 0.11, h, 8, 0xF8F6F0, 0, h / 2, 0); b.cyl(0.62, 0.62, 0.06, 24, 0xD8302C, 0, h + 0.5, 0, Math.PI / 2, 0, 0); b.cyl(0.42, 0.42, 0.07, 24, 0xF8F6F0, 0, h + 0.5, 0, Math.PI / 2, 0, 0); b.cyl(0.2, 0.2, 0.08, 16, 0xD8302C, 0, h + 0.5, 0, Math.PI / 2, 0, 0); return b.mesh(); }
+export function runningRail(L, b = new GB(), z = 0, col = 0xF8F6F0) { for (let x = -L / 2; x <= L / 2; x += 2.5) b.box(0.08, 1.1, 0.08, col, x, 0.55, z, 0, 0, -0.18); b.box(L, 0.1, 0.16, col, 0, 1.12, z); return b; }

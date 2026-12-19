@@ -6,7 +6,7 @@ from scipy.signal import resample_poly
 from num2words import num2words
 from faster_whisper import WhisperModel
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking"), ("meters", "metres"), ("meter", "metre")]   # brake / break sound the same (episode 28)
+HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking"), ("meters", "metres"), ("meter", "metre"), ("favorite", "favourite"), ("favorites", "favourites")]   # brake / break sound the same (episode 28)
 wav = sys.argv[1]; T = json.load(open(sys.argv[2] if len(sys.argv) > 2 else "audio/timing.json"))
 a, sr = sf.read(wav)
 if a.ndim > 1: a = a.mean(axis=1)
@@ -66,6 +66,6 @@ print("HEARD:", " ".join(h[0] for h in heard))
 near = lambda x, t: any(h[0] == x and abs(h[1] - t) < 1.5 for h in heard)
 W_ = T["words"]                                                              # Whisper may write two caption words as one ("next door" -> "nextdoor")
 numw = lambda x: norm(num2words(int(norm(x)))) if norm(x).isdigit() else None   # a caption numeral may come out as a word: "12" heard as "twelve" (episode 69)
-miss = [(w["t"], w["s"]) for i, w in enumerate(W_) if not (near(norm(w["t"]), w["s"]) or (numw(w["t"]) and near(numw(w["t"]), w["s"])) or (i > 0 and near(norm(W_[i - 1]["t"]) + norm(w["t"]), w["s"])) or (i + 1 < len(W_) and near(norm(w["t"]) + norm(W_[i + 1]["t"]), w["s"])))]
+miss = [(w["t"], w["s"]) for i, w in enumerate(W_) if not (near(norm(w["t"]), w["s"]) or (numw(w["t"]) and near(numw(w["t"]), w["s"])) or (i > 0 and near(norm(W_[i - 1]["t"]) + norm(w["t"]), w["s"])) or (i + 1 < len(W_) and near(norm(w["t"]) + norm(W_[i + 1]["t"]), w["s"])) or ("-" in w["t"] and all(near(norm(p), w["s"]) for p in w["t"].split("-") if norm(p))))]   # a hyphenated caption word heard as its parts: "hundred-to-one" as "100 to 1" (episode 79)
 print("caption words not heard near their time:", miss)
 sys.exit(1 if miss else 0)
