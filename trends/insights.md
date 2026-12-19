@@ -71,32 +71,32 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 66 | Five More Minutes | turn | 46.2 | 117 | 8.3 | 17.9 | 44.3 | 25% | 0 | 0 | 0 | 127 |
 | 67 | Two Small Pizzas | turn | 42.3 | 187 | 13.2 | 31.3 | 37.6 | 39% | 1 | 0 | 2 | 119 |
 | 68 | Written for You | turn | 43.8 | 121 | 8.4 | 19.1 | 43.2 | 26% | 0 | 0 | 0 | 111 |
-| 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 103 |
-| 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 95 |
-| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 63 |
-| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 55 |
-| 73 | Red Is Due | turn | 48.0 | 1152 | 17.5 | 36.5 | 29.8 | 48% | 11 | 0 | 1 | 47 |
-| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 31 |
-| 76 | Somebody Has to Win | turn | 45.9 | 242 | 16.2 | 35.3 | 27.6 | 47% | 1 | 0 | 0 | 23 (too new) |
-| 77 | The Green Zero | turn | 46.0 | 1133 | 34.9 | 76.0 | 26.5 | 73% | 7 | 0 | 0 | 15 (too new) |
-| 78 | Don't Wash It | turn | 47.9 | 142 | 10.1 | 21.1 | 29.6 | 31% | 0 | 0 | 0 | 7 (too new) |
+| 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 143 |
+| 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 135 |
+| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 103 |
+| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 95 |
+| 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 87 |
+| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 71 |
+| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 63 |
+| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 55 |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 47 |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
 | 904 | W4 Claude just killed the trading terminal | wave | 49.4 | 18 | 4.8 | 9.8 | 47.1 | 11% | 0 | 0 | 0 | 156 |
 | 905 | W5 Gold on a Sunday, by text? | wave-loops | 40.8 | 33 | 1.9 | 4.6 | 86.7 | 0% | 0 | 0 | 0 | 132 |
-| 906 | W6 Your coins moved on their own? | wave-loops | 42.7 | 98 | 5.4 | 12.7 | 78.0 | 13% | 0 | 0 | 0 | 108 |
+| 906 | W6 Your coins moved on their own? | wave-loops | 42.7 | 98 | 5.4 | 12.7 | 78.0 | 13% | 0 | 0 | 0 | 148 |
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 46 | 14.4 | 30.6 | 33.2 | 40% | 174 | 154 | 4 | 17 |
+| turn | 48 | 14.3 | 30.5 | 33.1 | 40% | 174 | 155 | 4 | 18 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 17 Dec 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 19 Dec 2026 13:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -111,8 +111,8 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
 | ep 75 Won the Toss (turn, 44 s) | 71% | 41% | 26% | 17% | 11% | 13 s | 5.8% |
-| ep 76 Somebody Has to Win (turn, 46 s) | 72% | 47% | 32% | 24% | 15% | 17 s | 4.7% |
-| ep 77 The Green Zero (turn, 46 s) | 74% | 73% | 73% | 72% | 72% | 46 s | 0.1% |
-| ep 78 Don't Wash It (turn, 48 s) | 70% | 31% | 16% | 9% | 4% | 9 s | 8.5% |
+| ep 76 Somebody Has to Win (turn, 46 s) | 73% | 48% | 34% | 25% | 17% | 18 s | 4.4% |
+| ep 77 The Green Zero (turn, 46 s) | 73% | 73% | 72% | 72% | 72% | 46 s | 0.1% |
+| ep 78 Don't Wash It (turn, 48 s) | 70% | 31% | 16% | 9% | 4% | 9 s | 8.4% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
