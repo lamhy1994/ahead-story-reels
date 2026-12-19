@@ -2424,5 +2424,28 @@
    "Wikipedia, 'Gambler's ruin' (https://en.wikipedia.org/wiki/Gambler%27s_ruin): a gambler who raises the bet with the bankroll after wins 'will eventually and inevitably go broke, even if each bet has a positive expected value'",
    "odds.py (our sums): four yeses on a fair coin keep the winnings 1/16 of the time, average unchanged; the same 60% coin, $25, 300 flips, $250 cap: a steady 10% a flip goes broke 0.0% and reaches $250 94.4% of the time (all in every flip: broke 80.8%)"
   ]
+ },
+ {
+  "n": 81,
+  "slug": "081-hundred-year-flood",
+  "title": "The Hundred-Year Flood",
+  "event": "the flood the news called a hundred-year flood comes back the next year: the name means a 1-in-100 chance every year, and each year begins with the same 1% chance (USGS), so over a 30-year mortgage the chance of at least one is about 1 in 4 (26%: USGS, FEMA); in trading, a setup that can wipe you out one trade in a hundred gets that same chance on every trade, so thirty trades give it the same one-in-four shot that thirty years give the river, and a hundred trades nearly two in three (63%, odds.py)",
+  "story": "the flood the news called a hundred-year flood is back in your street the next year: a 100-year flood is a 1-in-100 chance every year, not a date, and the river does not wait its turn",
+  "angle": "running a setup that can wipe you out one trade in a hundred because it hasn't yet: the chance comes back on every trade, so 30 trades give it a 26% shot and 100 trades 63%; every trade that comes back feels like proof you are safe",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-20",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "board",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
