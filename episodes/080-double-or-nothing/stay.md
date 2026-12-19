@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | “Double or nothing?” says your friend, who just lost |  | frame 0: the food court at lunch, sixteen tables, you (amber, ring) and your friend at the front, a coin already in the air; it lands at 0.8 s and you cheer; at 1.5 s coins fly up over eight other tables and your friend pushes in a matching pile; the camera pushes in (×2 or nothing? tag) | should I say yes? |  |
+| 3–6 s | hook | a coin toss. You say yes every time you |  | close on your table and your friend (tag), then the camera rises to the menu board, which flips into a trading screen with the sixteen tables as dots | what has a coin toss got to do with my trading? |  |
+| 6–9 s | lock | trade. Here's how. Say yes four times, |  | the board: DOUBLE OR NOTHING · 16 TABLES; the camera swings up over the front rows; the tables-still-ahead grid pops up; round 1: a coin over every table, eight piles fly off, eight double | how does saying yes four times end? |  |
+| 9–12 s | body1 | and you keep your winnings one time in sixteen. |  | rounds 2 and 3: piles double to 8 and then 16 coins or fly off; the grid drops 8, 4, 2; a '1 table in 16' tag | only one in sixteen keeps it? isn't every flip fifty-fifty? |  |
+| 12–15 s | body1 | Every flip is fair. But one loss takes it all. |  | close on your table: a 50:50 coin spins over it while the grid steps aside; on 'all' your sixteen-coin tower flies off (one loss · 0) and one table keeps 32 | so where is the double or nothing in my trading? | the grid covered the 50:50 coin in the first sheet: it now slides to the right and shrinks while the coin is up |
+| 15–18 s | body1 | Now risk your whole account on every trade. |  | the board: your account, all in, $1,000, then $2,000 WIN, then $4,000 WIN | will the next trade take it all too? |  |
+| 18–21 s | body1 | Same game. But you've got an edge. Doesn't |  | LOSS, $0, and SAME GAME on the board; the board asks YOUR EDGE ?; a gold 60% coin spins up over your table with a glow (chip: an edge?) | does an edge save you? |  |
+| 21–24 s | rehook | that save you? Researchers gave 61 finance |  | the camera pulls up and back over the whole food court; the study's players start taking every seat, table by table; the strip: 61 players · $25 each · 30 minutes | so what happened to them? |  |
+| 24–27 s | body2 | students and young professionals a coin. |  | the camera pushes in over the front rows while the last seats fill (61 players); a coin appears over every head | what kind of coin? | the weakest row on the first sheet: a still wide shot where the only change was small figures popping in; the camera now pushes in over the front rows while they sit down |
+| 27–30 s | body2 | It lands heads six times in ten. More than a |  | close on two tables: every coin flips again and again over the players; the strip adds 'a coin that lands heads 6 in 10'; the camera swings up wide again | a coin on their side: did they all get rich? |  |
+| 30–33 s | body2 | quarter went broke. Betting a tenth at a time, |  | 17 of the 61 turn grey and slump (tag: 17 of 61 · broke); then the board: SAME COIN · BET A TENTH EACH FLIP, a green line climbs while the red all-in line drops to $0 | broke, with the coin on their side? what should they have done? |  |
+| 33–36 s | body2 | almost nobody goes broke. Over lunch, |  | the grey players come back to colour and sit up (a tenth a flip · ≈0 broke); the study's players leave; the camera comes down towards your table | so why do I bet it all? |  |
+| 36–39 s | lesson | you'd never bet your wallet. On a trade, |  | over your friend's shoulder: you put your wallet on the table and pull it straight back (your wallet · never) | then what has really been taking my money? | the first version filmed this from beside the table and the study's players blocked it: they now leave first and the camera looks over your friend's shoulder |
+| 39–42 s | lesson | you bet your whole account. Maybe you weren't unlucky. |  | you raise your phone: 100% on one trade; the light turns golden; the last card lands (Maybe · You weren't unlucky.) | the payoff: it was the size of the bet, not the luck |  |
+| 42–45 s | lesson | Maybe you just bet it all, every time. |  | the camera pulls back over the food court in golden light; the card's second line; your friend tosses the coin again | the felt line lands: you just bet it all, every time |  |
+| 45–47 s | lesson | (no words) |  | the check line fades in under the card; sunset light over the food court | the check the viewer keeps: if this one loses, can you take the next? |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`
