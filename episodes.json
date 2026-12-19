@@ -2387,5 +2387,28 @@
    "Alpha Architect, 7 Feb 2011 (https://alphaarchitect.com/hot-off-the-jfe-press-maxing-out-your-returns/): summary of the same paper",
    "odds.py: 94.5 cents and 39 cents from -5.5% and -61%; a winning $1 at 100-1 returns $101; the calmest decile about 1.01% a month (-0.02 - (-1.03))"
   ]
+ },
+ {
+  "n": 80,
+  "slug": "080-double-or-nothing",
+  "title": "Double or Nothing",
+  "event": "double or nothing with a friend: say yes every time and you keep the money only if you win every flip (four yeses: 1 time in 16), though every flip is fair; in trading, an account that is all in on every trade plays the same game, and a real edge does not save it: given $25 and a coin that landed heads 60% of the time, 28% of 61 finance students and young professionals went broke (Haghani & Dewey 2016)",
+  "story": "“Double or nothing?” says your friend after losing a coin toss: keep saying yes and you almost always end with nothing",
+  "angle": "risking the whole account on every trade: bet size, not the odds, decides who goes broke; even a coin on your side (60% heads) left more than a quarter of the players with nothing, while a steady fifth or tenth of the pot reached the top prize almost every time",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-19",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
