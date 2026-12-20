@@ -2526,5 +2526,28 @@
    "Lower Tiers, 'Is the EFL Manager of the Month curse real — or just football folklore?' (https://lowertiers.co.uk/manager-of-the-month-curse): Championship, two seasons, 'a noticeable decline of around one point per game after managers receive the award'; Football365 (Ian Watson, 13 Oct 2023): 8 of 9 Premier League winners Aug 2022-Sep 2023 had fewer points a game the month after (not said in the video).",
    "odds.py (our sums): 12 wins in 20 trades a month, months independent: the best of 12 months averages 15.5 wins (most often 15); the month after it is worse 88.5% of the time (simulated 88.6%); 12 in 13 (92.3%) for any smooth independent monthly result."
   ]
+ },
+ {
+  "n": 84,
+  "slug": "084-sounds-like-winning",
+  "title": "Sounds Like Winning",
+  "event": "the slot machine flashes and plays its winning song when you just lost money: on a multi-line machine one line pays back less than the whole bet (a loss disguised as a win), and the machine celebrates it like a win (Dixon et al., Addiction 2010: Lucky Larry's Lobstermania at 15 lines, 18.4% of spins are such losses against 14.2% real wins, so more than half the spins it celebrates lost money; players' skin-conductance responses were alike for these losses and real wins; Dixon et al. 2013 and Scarfe, Stange & Dixon 2020: players count them as wins); in trading, a green close is the winning song: in 43 million real currency trades (DailyFX Research, 2014-15) the most traded pair closed at a profit 61% of the time, yet the average win was 48 pips and the average loss 83, so the average trade lost (our sums: -3.1 pips; 63.4% needed to break even)",
+  "story": "the slot machine lights up and plays its winning song, and you just lost money: you bet on fifteen lines, one line pays back a third of the bet, and the machine celebrates the loss as a win",
+  "angle": "counting your winning trades as proof you're good: a win rate counts how often something comes back, not how much, so six green trades in ten can still lose money when the losses are bigger (traders in 43 million real trades won 61% on the most traded pair and still lost on average)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-21",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
