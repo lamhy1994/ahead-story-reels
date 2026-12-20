@@ -2553,13 +2553,14 @@
   "wpm": 156,
   "lesson": "Maybe you were never winning. It just sounded like it. Next to your win rate: how big is your average loss?",
   "pointer": false,
-  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 21 Dec 2026, about 06:40 MYT",
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 21 Dec 2026, about 06:43 MYT",
   "sources": [
    "Dixon, Harrigan, Sandhu, Collins & Fugelsang, 'Losses disguised as wins in modern multi-line video slot machines', Addiction 2010 (https://uwaterloo.ca/reasoning-decision-making-lab/sites/default/files/uploads/files/DixFugetal_10c.pdf): Lucky Larry's Lobstermania, 15 lines x 5 credits = 75 a spin; Figure 1: 25 won, a net loss of 50; Table 1, all 259,440,000 outcomes at 15 lines: wins 14.2%, LDWs 18.4%, losses 67.4% ('the LDWs actually outnumber the wins'); SCRs similar for wins and LDWs, larger than for losses ('LDWs are treated as a win rather than a loss').",
    "Dixon, Harrigan, Santesso, Graydon, Fugelsang & Collins, 'The Impact of Sound in Modern Multiline Video Slot Machine Play', J Gambl Stud 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4225056): 'the machine highlights the \"win\" with animated symbols and celebratory songs'; 'the majority of novice players when exposed to LDWs indicate that these were winning spins'; University of Waterloo release 'Music to a gambler's ears', 2 Jul 2013.",
    "Scarfe, Stange & Dixon, J Gambl Stud 2021 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8144080): 'slot machines celebrate LDWs with positive sounds and animations'; 39 LDWs against 27 wins per 200 spins.",
    "DailyFX Research (David Rodriguez), 'Why Do Many Forex Traders Lose Money? Here is the Number 1 Mistake', 26 Jun 2015 (https://au.finance.yahoo.com/news/why-many-forex-traders-lose-214500903.html; Nasdaq copy 7 Dec 2016): 43 million real trades on FXCM's platforms, Mar 2014-Mar 2015; 'EUR/USD trades were closed out at a profit 61%'; 'the average losing trade was worth 83 pips while the average winner was only 48 pips'; 'They lose more money on their losing trades than they make on their winning trades.'",
    "odds.py (our sums): at 15 lines 56.4% of the spins the machine celebrates lost money (52.3% in the lab; 50% and 59% in the two later games); EUR/USD at 61%, +48, -83: -3.1 pips a trade, 63.4% needed to break even; 100 trades at those odds end behind 69% of the time (simulated)."
-  ]
+  ],
+  "permalink": "https://www.instagram.com/reel/DhL_9ndBO7h/"
  }
 ]
