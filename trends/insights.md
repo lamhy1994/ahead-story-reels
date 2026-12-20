@@ -73,15 +73,16 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 68 | Written for You | turn | 43.8 | 121 | 8.4 | 19.1 | 43.2 | 26% | 0 | 0 | 0 | 111 |
 | 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 159 |
 | 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 151 |
-| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 119 |
-| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 111 |
-| 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 103 |
-| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 87 |
-| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 79 |
-| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 71 |
-| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 63 |
-| 79 | The Long Shot | turn | 45.8 | 173 | 14.5 | 31.7 | 34.7 | 42% | 0 | 0 | 0 | 15 (too new) |
-| 80 | Double or Nothing | turn | 48.0 | 141 | 12.5 | 26.0 | 44.2 | 35% | 0 | 0 | 0 | 7 (too new) |
+| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 127 |
+| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 119 |
+| 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 111 |
+| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 95 |
+| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 87 |
+| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 79 |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 71 |
+| 79 | The Long Shot | turn | 45.8 | 176 | 14.3 | 31.1 | 35.9 | 41% | 0 | 0 | 0 | 23 (too new) |
+| 80 | Double or Nothing | turn | 48.0 | 149 | 12.5 | 26.1 | 44.1 | 35% | 0 | 0 | 0 | 15 (too new) |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 132 | 9.5 | 20.3 | 36.4 | 29% | 0 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -98,7 +99,7 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 20 Dec 2026 05:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 20 Dec 2026 13:54 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -106,15 +107,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 49) | 67% | 40% | 27% | 19% | 12% | 16 s | 5.6% |
+| turn (average of 50) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.6% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 77 The Green Zero (turn, 46 s) | 73% | 73% | 72% | 72% | 72% | 46 s | 0.1% |
 | ep 78 Don't Wash It (turn, 48 s) | 70% | 31% | 16% | 9% | 4% | 9 s | 8.4% |
-| ep 79 The Long Shot (turn, 46 s) | 65% | 42% | 28% | 21% | 13% | 16 s | 4.8% |
+| ep 79 The Long Shot (turn, 46 s) | 64% | 41% | 28% | 20% | 13% | 16 s | 4.8% |
 | ep 80 Double or Nothing (turn, 48 s) | 56% | 35% | 23% | 17% | 10% | 16 s | 5.0% |
+| ep 81 The Hundred-Year Flood (turn, 47 s) | 64% | 29% | 15% | 8% | 4% | 9 s | 8.2% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
