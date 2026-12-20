@@ -2490,5 +2490,28 @@
   "pointer": false,
   "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish, 20 Dec 2026, about 14:45 MYT (completed 06:45:07 UTC)",
   "records_note": "Recovered by the 21:50 run on 20 Dec 2026: the 13:50 run rendered, hosted (media branch 14:43 MYT) and published this Reel, then ended before it committed the episode folder, updated this entry, cleared the media branch or sent its report. The episode's files (script.py, scene.js, audio_build.py, sources.md, caption.txt, stay.md, odds.py) were never pushed and are lost. Read back from the posted file and vidIQ's post list: length 48.8 s (ffprobe), 123 words (Whisper small.en), about 158 wpm (estimated with tts_build's formula, the hold taken as the time after the last word less 1.25 s), the last card read off the final frame, the caption's first 270 characters from vidiq_social_post_list ('Ever watched your team dominate and lose to one deflection? Ten trades can do the same to a good strategy's month. Numbers: Premier League studies (Wunderlich et al. 2021, Lames 2018: almost half of all goals involve chance) and our own sums for a 6-in-10 example. Not advice.'), no pointer line."
+ },
+ {
+  "n": 83,
+  "slug": "083-the-award-curse",
+  "title": "The Award Curse",
+  "event": "your manager wins Manager of the Month and the next month your team drops points: fans call it a curse, but the award is given for an exceptional month and the next month results go back to normal (EFL Championship, League One and League Two, 2009-10 to 2018-19, 270 awards: 2.6 points a game in the award month, 1.6 the next month, 1.6 the rest of the season, Kevin Pullein, Racing Post 2019; Significance 2020 and Kirkham 2015: regression towards the mean); in trading, your best month of the year is picked the same way: at twelve wins in twenty in a normal month, the best of twelve months averages about fifteen and the month after it is worse about nine times in ten with nothing changed (odds.py)",
+  "story": "your manager holds up the Manager of the Month award before kick-off and your team concedes: fans call it the curse, but the award picks a team's exceptional month, and the next month is simply back to normal",
+  "angle": "trusting your best trading month as proof you've cracked it and going bigger: your best month of the year is also your luckiest, so the next one is just your normal month, at a bigger size, and it feels like you've lost your touch",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-20",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "board",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
