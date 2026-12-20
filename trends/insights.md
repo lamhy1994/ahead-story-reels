@@ -73,17 +73,18 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 68 | Written for You | turn | 43.8 | 121 | 8.4 | 19.1 | 43.2 | 26% | 0 | 0 | 0 | 111 |
 | 69 | One Extra Pack | turn+news | 46.7 | 1190 | 17.8 | 38.1 | 30.2 | 49% | 9 | 0 | 0 | 159 |
 | 70 | The Medium Cup | turn | 45.2 | 602 | 14.8 | 32.8 | 33.5 | 43% | 2 | 0 | 0 | 151 |
-| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 135 |
-| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 127 |
-| 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 119 |
-| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 103 |
-| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 95 |
-| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 87 |
-| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 79 |
-| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 31 |
-| 80 | Double or Nothing | turn | 48.0 | 171 | 12.9 | 26.9 | 42.3 | 36% | 0 | 0 | 0 | 23 (too new) |
-| 81 | The Hundred-Year Flood | turn | 46.9 | 147 | 9.9 | 21.0 | 36.3 | 30% | 0 | 0 | 0 | 15 (too new) |
-| 82 | Too Short to Tell | turn | 48.8 | 1123 | 13.1 | 26.9 | 28.7 | 39% | 7 | 0 | 1 | 7 (too new) |
+| 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 143 |
+| 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 135 |
+| 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 127 |
+| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 111 |
+| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 103 |
+| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 95 |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 87 |
+| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 39 |
+| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 31 |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 23 (too new) |
+| 82 | Too Short to Tell | turn | 48.8 | 1135 | 13.1 | 26.9 | 28.9 | 39% | 7 | 0 | 1 | 15 (too new) |
+| 83 | The Award Curse | turn | 47.8 | 143 | 8.8 | 18.5 | 44.6 | 26% | 0 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -93,14 +94,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 49 | 14.3 | 30.5 | 33.1 | 40% | 174 | 155 | 4 | 18 |
+| turn | 50 | 14.3 | 30.4 | 33.3 | 40% | 176 | 155 | 4 | 18 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 20 Dec 2026 21:54 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 21 Dec 2026 05:54 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -108,15 +109,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 51) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.7% |
+| turn (average of 52) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.7% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 79 The Long Shot (turn, 46 s) | 64% | 41% | 28% | 20% | 13% | 16 s | 4.8% |
 | ep 80 Double or Nothing (turn, 48 s) | 58% | 36% | 24% | 17% | 10% | 16 s | 5.0% |
-| ep 81 The Hundred-Year Flood (turn, 47 s) | 64% | 30% | 16% | 9% | 4% | 10 s | 7.8% |
+| ep 81 The Hundred-Year Flood (turn, 47 s) | 64% | 31% | 16% | 10% | 5% | 10 s | 7.7% |
 | ep 82 Too Short to Tell (turn, 49 s) | 71% | 39% | 23% | 15% | 8% | 12 s | 6.3% |
+| ep 83 The Award Curse (turn, 48 s) | 55% | 26% | 14% | 8% | 4% | 10 s | 7.9% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
