@@ -2502,7 +2502,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-20",
-  "posted": null,
+  "posted": "2026-12-20",
   "format": "turn",
   "open": {
    "words": "wrong",
@@ -2512,6 +2512,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhLJOb5hyEU/",
+  "length_s": 47.8,
+  "wpm": 161,
+  "lesson": "Maybe you never lost your touch. That month was your luckiest. Ask: was that my normal month, or my luckiest?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 20 Dec 2026, about 22:45 MYT",
+  "sources": [
+   "Kevin Pullein, 'Why the EFL Manager of the Month award is a blessing not a curse', Racing Post, 12 Sep 2019 (https://www.racingpost.com/sport/opinion/kevin-pullein/why-the-efl-manager-of-the-month-award-is-a-blessing-not-a-curse-afnkN2D0OumA/): EFL Championship, League One and League Two, 2009-10 to 2018-19, awards August to April, 270 in all; 'In the month their manager won the award teams averaged 2.6 points per game.' 'The next month they averaged 1.6 points per game.' Over the rest of the season (every month apart from the award month and the next) 'they also averaged 1.6 points per game'; 'given for an exception, after which results return to normal.'",
+   "Significance (RSS), 'Dr Fisher's Casebook: Back to the average', vol 17 issue 1, Feb 2020 (https://academic.oup.com/jrssig/article/17/1/44/7029427): 'football's \"manager of the month\", for example, tends not to do so well the following month'; 'Regression towards the mean again tells us we should expect this' (of the Sports Illustrated jinx).",
+   "Paul Kirkham, Nottingham University Business School blog, 1 Oct 2015 (https://blogs.nottingham.ac.uk/mba/?p=741): 'Usually he doesn't do so well the next month.' 'Exceptional performance, good or bad, always regresses to the mean.'",
+   "Lower Tiers, 'Is the EFL Manager of the Month curse real — or just football folklore?' (https://lowertiers.co.uk/manager-of-the-month-curse): Championship, two seasons, 'a noticeable decline of around one point per game after managers receive the award'; Football365 (Ian Watson, 13 Oct 2023): 8 of 9 Premier League winners Aug 2022-Sep 2023 had fewer points a game the month after (not said in the video).",
+   "odds.py (our sums): 12 wins in 20 trades a month, months independent: the best of 12 months averages 15.5 wins (most often 15); the month after it is worse 88.5% of the time (simulated 88.6%); 12 in 13 (92.3%) for any smooth independent monthly result."
+  ]
  }
 ]

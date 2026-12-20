@@ -1276,3 +1276,17 @@ export function horse(o = {}) {
 // a finish post (white pole and a round red-and-white disc on top, origin at the foot) and a length of white running rail along x
 export function finishPost(h = 4.2) { const b = new GB(); b.cyl(0.09, 0.11, h, 8, 0xF8F6F0, 0, h / 2, 0); b.cyl(0.62, 0.62, 0.06, 24, 0xD8302C, 0, h + 0.5, 0, Math.PI / 2, 0, 0); b.cyl(0.42, 0.42, 0.07, 24, 0xF8F6F0, 0, h + 0.5, 0, Math.PI / 2, 0, 0); b.cyl(0.2, 0.2, 0.08, 16, 0xD8302C, 0, h + 0.5, 0, Math.PI / 2, 0, 0); return b.mesh(); }
 export function runningRail(L, b = new GB(), z = 0, col = 0xF8F6F0) { for (let x = -L / 2; x <= L / 2; x += 2.5) b.box(0.08, 1.1, 0.08, col, x, 0.55, z, 0, 0, -0.18); b.box(L, 0.1, 0.16, col, 0, 1.12, z); return b; }
+// ───────── a gold cup (episode 83, The Award Curse): origin at the plinth's base centre, about 0.72 tall at s = 1, handles along ±x.
+// Built with vertex colours (gold and a dark plinth); give it a material with a little emissive so it shines (TROPHY_MAT below).
+export function trophyGeo(s = 1) {
+  const b = new GB(), g = 0xF2B92E, g2 = 0xFFD45A, k = 0x2A2C34;
+  b.box(0.26 * s, 0.12 * s, 0.26 * s, k, 0, 0.06 * s, 0);                                       // plinth
+  b.cyl(0.1 * s, 0.13 * s, 0.05 * s, 10, g, 0, 0.145 * s, 0);                                   // foot
+  b.cyl(0.035 * s, 0.05 * s, 0.16 * s, 8, g, 0, 0.25 * s, 0);                                   // stem
+  b.cyl(0.07 * s, 0.035 * s, 0.05 * s, 10, g2, 0, 0.355 * s, 0);                                // knot
+  b.cyl(0.2 * s, 0.08 * s, 0.3 * s, 12, g, 0, 0.53 * s, 0);                                     // bowl
+  b.cyl(0.215 * s, 0.2 * s, 0.035 * s, 12, g2, 0, 0.695 * s, 0);                                // rim
+  for (const sd of [-1, 1]) b.add(new THREE.TorusGeometry(0.09 * s, 0.022 * s, 6, 12, Math.PI), g2, M(sd * 0.2 * s, 0.55 * s, 0, 0, 0, -sd * Math.PI / 2));   // handles
+  return b.geo();
+}
+export const TROPHY_MAT = new THREE.MeshLambertMaterial({ vertexColors: true, emissive: 0x6A4400, emissiveIntensity: 0.45 });
