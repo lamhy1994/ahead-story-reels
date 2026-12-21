@@ -22,7 +22,10 @@ const R = rng(20261128);
 const OPEN = Object.assign({ words: 'you', text: 'banner', picture: 'action', beat2: 'event', lock: 'yours' }, TIM.open || {});
 // text: banner → the headline sits at y 205-430 for the whole video; everything else in the top band moves down by SH so nothing sits under it.
 // text: board (16 Dec 2026, in place of the retired banner) -> a live scoreboard in the same band; BOARD_PH below holds its phases.
-const BAN = TIM.banner || null, BRD = OPEN.text === 'board' ? (TIM.board || null) : null, SH = (BAN || BRD) ? 160 : 0;
+// text: word (21 Dec 2026, in place of the retired board) -> one giant word (WORD in script.py) holds the band from frame 0 until the first
+// sentence ends (T.wordOut), then lifts away; SH eases from 160 to 0 with it, so the captions and top labels slide back up (episode 85).
+const BAN = TIM.banner || null, BRD = OPEN.text === 'board' ? (TIM.board || null) : null, WRD = OPEN.text === 'word' ? (TIM.word || null) : null;
+const SH0 = (BAN || BRD || WRD) ? 160 : 0; let SH = SH0;
 
 // ───────────────────────── story clock (everything hangs off the narration)
 const T = {
@@ -41,6 +44,8 @@ const T = {
   end: E(11),                                               // the last word ends here; the rest is the hold on the last card
 };
 T.h4 = T.but + 0.15; T.use = T.end + 0.3;
+T.wordOut = E(1) + 0.1;                                              // text: word -> the giant word lifts away when the first sentence ends
+const shAt = t => WRD ? SH0 * (1 - eio(seg(t, T.wordOut, T.wordOut + 0.45))) : SH0;
 window.T = T;
 
 // ───────────────────────── renderer, sky, light
@@ -284,10 +289,10 @@ function setCamera(t) {
 const ui = document.getElementById('ui'); const _v = new THREE.Vector3();
 function proj(x, y, z) { _v.set(x, y, z).project(camera); return [(_v.x * 0.5 + 0.5) * W, (-_v.y * 0.5 + 0.5) * H, _v.z < 1]; }
 function mk(cls, html = '') { const e = document.createElement('div'); e.className = 'abs ' + cls; e.innerHTML = html; e.style.opacity = 0; ui.appendChild(e); return e; }
-let banEl = null, brdEl = null;
+let banEl = null, brdEl = null, wrdEl = null;
 function place(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { e.style.opacity = o.toFixed(3); if (o <= 0.001) return; e.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(${ax},${ay}) scale(${sc.toFixed(3)})`; }
-function put(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { if (SH && e !== banEl && e !== brdEl) y += SH * c01((900 - y) / 300); place(e, x, y, o, sc, ax, ay); }      // screen positions are written as if there were no banner
-const YMIN = SH ? 700 : 540;
+function put(e, x, y, o = 1, sc = 1, ax = '-50%', ay = '-50%') { if (SH && e !== banEl && e !== brdEl && e !== wrdEl) y += SH * c01((900 - y) / 300); place(e, x, y, o, sc, ax, ay); }      // screen positions are written as if there were no banner
+let YMIN = SH ? 700 : 540;                                                     // updated every frame with SH (text: word lifts it)
 const putW = (e, p, o, sc = 1, ymin = YMIN, ymax = 1560) => place(e, c01((p[0] - 170) / 740) * 740 + 170, Math.min(ymax, Math.max(ymin, p[1])), p[2] ? o : 0, sc);   // a label pinned to a point in the world (never under the banner or the captions)
 const pop = (t, t0, d = 0.32) => t < t0 ? 0 : 0.82 + 0.18 * back(seg(t, t0, t0 + d));
 const chunks = [];
@@ -300,8 +305,9 @@ const chunks = [];
   chunks[0].s = -1;                                              // the first words are on the cover frame
   chunks.forEach((c, i) => { const nx = chunks[i + 1]; c.hide = nx ? Math.min(nx.s, c.e + 0.5) : c.e + 0.8; });
 }
-const capEl = document.getElementById('cap'); let capIdx = -2; if (SH) capEl.style.top = (300 + SH) + 'px';
+const capEl = document.getElementById('cap'); let capIdx = -2, capTop = -1;
 function updateCaption(t) {
+  const ct = Math.round(300 + SH); if (ct !== capTop) { capTop = ct; capEl.style.top = ct + 'px'; }
   let idx = -1; for (let i = 0; i < chunks.length; i++) if (t >= chunks[i].s && t < chunks[i].hide) { idx = i; break; }
   if (idx !== capIdx) { capIdx = idx; capEl.innerHTML = idx < 0 ? '' : chunks[idx].ws.map(w => `<span class="w${w.kw ? ' kw' : ''}">${w.t.replace(/&/g, '&amp;')}</span>`).join(''); }
   if (idx < 0) return;
@@ -344,7 +350,17 @@ function updateBoard(t) {
     const f = changed && pv ? 1 - seg(t, ph.t, ph.t + 0.5) : 0;
     e.style.transform = `scale(${(1 + 0.12 * f * f).toFixed(3)})`; e.style.boxShadow = f > 0.01 ? `0 0 0 ${(4 * f).toFixed(1)}px rgba(255,255,255,${(0.8 * f).toFixed(2)})` : 'none'; });
 }
-const subChip = !BAN && !BRD && TIM.sub ? mk('chip', TIM.sub) : null;
+// ── the word (OPEN text = word, 21 Dec 2026): one giant word at y 215-420 from frame 0; it lifts away when the first sentence ends (T.wordOut).
+// Two layers: a dark outline underneath, the white fill on top (a trailing ? or ! in amber), so it reads at the size of a thumbnail on any sky.
+if (WRD) { const st = document.createElement('style'); st.textContent = `
+.wrd{z-index:7;}
+.wrd span{display:block;font:800 210px/1 'Figtree',sans-serif;letter-spacing:-6px;white-space:nowrap;}
+.wrd .o{position:absolute;left:0;top:0;color:#12131C;-webkit-text-stroke:26px #12131C;text-shadow:0 14px 0 #12131C,0 24px 46px rgba(5,7,20,.6);}
+.wrd .f{position:relative;color:#FFFFFF;}
+.wrd em{font-style:normal;color:#F7A600;}
+`; document.head.appendChild(st);
+  wrdEl = mk('wrd', `<span class="o">${WRD.text.replace(/&/g, '&amp;')}</span><span class="f">${WRD.text.replace(/&/g, '&amp;').replace(/([?!]+)$/, '<em>$1</em>')}</span>`); }
+const subChip = !BAN && !BRD && !WRD && TIM.sub ? mk('chip', TIM.sub) : null;
 const chip = mk('chip', ''), chipA = mk('chip am', 'same thing · when you trade');
 const youTag = mk('tag am', 'you'), leftTag = mk('tag gr', 'the line you left'), stuckTag = mk('tag grey', 'price check…'), mineB = mk('tag am', 'your line');
 const b13 = mk('board', '<div class="t">3 lines · same speed on average</div><div class="row"><b>1</b>time in<b>3</b></div><div class="y pips"><i></i><i></i><i></i></div><div class="src">how often your line is the fastest</div>');
@@ -363,6 +379,7 @@ const homeTag = mk('tag grey', 'the line you left · everyone’s home'), milkTa
 const LS = TIM.lesson, lcard = LS ? mk('lcard', `<div class="k">${LS.label || 'The lesson'}</div><div class="n"><span>${mark(LS.lines[0])}</span>\n<span>${mark(LS.lines[1] || '')}</span></div>` + (LS.use ? `<div class="u">${LS.use}</div>` : '')) : null, lUse = lcard ? lcard.querySelector('.u') : null, lL2 = lcard ? lcard.querySelectorAll('.n span')[1] : null;
 function fitHook() {
   if (banEl) { const n = banEl.querySelector('.n'), w = n.offsetWidth; if (w > 980) n.style.fontSize = (72 * 980 / w).toFixed(1) + 'px'; }
+  if (wrdEl) { const w = wrdEl.querySelector('.f').offsetWidth; if (w > 960) wrdEl.querySelectorAll('span').forEach(s => { s.style.fontSize = (210 * 960 / w).toFixed(1) + 'px'; }); }
   if (lcard) { const n = lcard.querySelector('.n'); if (n.scrollWidth > 812) n.style.fontSize = (80 * 812 / n.scrollWidth).toFixed(1) + 'px'; if (lUse && lUse.scrollWidth > 812) lUse.style.fontSize = (38 * 812 / lUse.scrollWidth).toFixed(1) + 'px'; }
 }
 const foot = document.getElementById('foot');
@@ -371,7 +388,9 @@ const setTxt = (e, s) => { if (e.textContent !== s) e.textContent = s; };
 const setCls = (e, c) => { if (e.className !== c) e.className = c; };
 
 function updateUI(t) {
+  SH = shAt(t); YMIN = SH0 ? 540 + 160 * SH / SH0 : 540;
   updateCaption(t);
+  if (wrdEl) { const u = seg(t, T.wordOut, T.wordOut + 0.42); place(wrdEl, W / 2, 318 - 150 * eio(u), 1 - u, 1 - 0.32 * eio(u)); }
   foot.style.opacity = (0.9 * seg(t, 0.8, 1.4) * (1 - 0.5 * seg(t, T.maybe1, T.maybe1 + 0.4))).toFixed(3);
   if (banEl) put(banEl, W / 2, 205, 1, 1, '-50%', '0%');
   updateBoard(t); if (brdEl) place(brdEl, W / 2, 205, 1, 1, '-50%', '0%');
@@ -476,4 +495,4 @@ window.renderAt = renderAt;
 const r3 = x => +x.toFixed(3);
 window.CUES = { T, DUR, open: OPEN, arm: 'N', hops: HOPS.map(h => h.map(r3)), serves: LANES.flatMap(l => LANE[l].done.map(t => [r3(t), l])).sort((a, b) => a[0] - b[0]), joins: LANES.flatMap(l => LANE[l].mem.filter(m => !m.you && m.tIn > 0).map(m => r3(m.tIn))).sort((a, b) => a - b),
   red3: [0, 1, 2].map(k => r3(T.r3 + k * 0.4)), hot: HOT.map(h => r3(h.t0)), dots: DOT_T.map((t, i) => [r3(t), SEQ[i]]), off: LANES.filter(l => LANE[l].tEmpty < Infinity).map(l => [r3(LANE[l].tEmpty + 0.6), l]), rounds: [T.three + 0.3, T.fastest + 0.05, T.one + 0.05].map(r3), sent: TIM.sentences.map(s => s.s) };
-document.fonts.ready.then(() => Promise.all(['700 64px Figtree', '800 72px Figtree', '800 30px JBM', '800 118px JBM', '700 22px Inter', '500 18px Inter', '900 80px Fraunces', '700 38px Figtree', '700 30px Figtree', '600 34px Figtree', '800 58px JBM', '800 22px Inter', '700 19px Inter'].map(f => document.fonts.load(f)))).then(() => { fitHook(); renderAt(0); window.__ready = true; });
+document.fonts.ready.then(() => Promise.all(['700 64px Figtree', '800 72px Figtree', '800 210px Figtree', '800 30px JBM', '800 118px JBM', '700 22px Inter', '500 18px Inter', '900 80px Fraunces', '700 38px Figtree', '700 30px Figtree', '600 34px Figtree', '800 58px JBM', '800 22px Inter', '700 19px Inter'].map(f => document.fonts.load(f)))).then(() => { fitHook(); renderAt(0); window.__ready = true; });

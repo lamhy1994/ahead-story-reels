@@ -45,6 +45,12 @@ elif OPEN.get("text") == "board":
     if not isb(bb): bad.append("no board on the first frame (the cover): BOARD in script.py, OPEN text = board, the scoreboard at y 205-365 from t = 0")
     if (cb > 215).mean() < 0.005: bad.append("no caption under the board on the first frame: with OPEN text = board the first words show from frame 0")
     if not isb(eb): bad.append("the board is gone before the end: with OPEN text = board the scoreboard stays for the whole video")
+elif OPEN.get("text") == "word":
+    wb = fr[0, 46:82, 10:206]                    # text: word (21 Dec 2026) -> one giant word on the first frame (white letters on a dark edge, y 230-410); it lifts away when the first sentence ends
+    cb = fr[0, 92:108, 10:206]                   # ... and the first words show as captions under it (y 460-540)
+    print(f"first frame: word band white {100 * (wb > 215).mean():.1f}%, dark {100 * (wb < 60).mean():.1f}%, contrast {wb.std():.0f}; caption band white text {100 * (cb > 215).mean():.2f}%")
+    if (wb > 215).mean() < 0.12 or (wb < 60).mean() < 0.08 or wb.std() < 60: bad.append("no word on the first frame (the cover): WORD in script.py, OPEN text = word, one giant word at y 215-420 from t = 0")   # 21 Dec 2026: cover 33% white, 35% dark, contrast 98; the same band without it 1%, 1-29%, 26-39
+    if (cb > 215).mean() < 0.005: bad.append("no caption under the word on the first frame: with OPEN text = word the first words show from frame 0")
 elif OPEN.get("text", "card") == "card":
     hb = fr[0, 96:166, 10:206]                   # the hook card must be on the first frame (y 480-830)
     print(f"first frame: hook band contrast {hb.std():.0f}, white text {100 * (hb > 215).mean():.1f}%")

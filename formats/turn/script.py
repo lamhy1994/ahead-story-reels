@@ -44,6 +44,9 @@ LOOPS = [
 # The headline that stays on screen (OPEN text = banner): 2 lines, 10 words at most, *one* amber word. HOOK_SUB is the small tag on its top edge.
 HOOK = ["Why the other line", "always moves *faster*"]
 HOOK_SUB = "the checkout-line problem"
+# OPEN text = word (21 Dec 2026): one giant word in capitals on the first frame, gone when the first sentence ends (episode 85: WORD = "RIGGED?").
+# OPEN text = board (retired 21 Dec 2026): BOARD = {"title": ..., "cells": [[label, value], ...]}.
+WORD = None
 
 # The last card: the closing line, then the check the viewer can use. Never buy, sell or hold.
 LESSON_LABEL = "Maybe"

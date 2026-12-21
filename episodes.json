@@ -2574,7 +2574,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-21",
-  "posted": null,
+  "posted": "2026-12-21",
   "format": "turn",
   "open": {
    "words": "quote",
@@ -2584,6 +2584,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "length_s": 48.6,
+  "wpm": 153,
+  "lesson": "Maybe nobody hunted your stop. It stood where everyone stands. Before you set a stop: is it just past a round number?",
+  "pointer": false,
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 21 Dec 2026, about 14:44 MYT",
+  "sources": [
+   "Inquirer, 'What are the chances? 433 bettors win ₱236M Grand Lotto 6/55 jackpot', 2 Oct 2022 (https://newsinfo.inquirer.net/1673915/): 09-45-36-27-18-54, ₱236,091,188 jackpot, 433 bettors, ₱545,245 each, all multiples of 9",
+   "GMA News, 'PCSO: No irregularity in lotto draw with 433 jackpot winners', 2 Oct 2022 (https://www.gmanetwork.com/news/topstories/nation/846715/): Oct 1, 2022 draw; 'a number of bettors held on to the number 9 — considered to be a lucky number — and its multiples'; 'We have found nothing wrong'; 264 bets on the first six multiples of nine on 26 Sep; about 1 in 30 million",
+   "Inquirer, 'PCSO says Grand Lotto winners were loyal to their numbers', 2 Oct 2022 (https://newsinfo.inquirer.net/1673999/): bettors keep the same combinations and use patterns; netizens alleged irregularities",
+   "Interaksyon (Philstar), 3 Oct 2022 (https://interaksyon.philstar.com/trends-spotlights/2022/10/03/230303/): ₱236,091,188.40, ₱545,245.24 each, 1 in 28,989,675",
+   "Osler, 'Stop-Loss Orders and Price Cascades in Currency Markets', FRBNY Staff Report 150, June 2002 (https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr150.pdf): RBS orders 1 Aug 1999-11 Apr 2000; executed stop-loss buy orders 14.3% in the ten prices just above a round number against 6.9% just below; sell stops cluster just below; stops trigger more stops (price cascades)",
+   "odds.py: 236,091,188.40 / 433 = 545,245.24; C(55,6) = 28,989,675; random picks would need about 12.6 billion tickets for 433 winners; 14.3 / 6.9 = 2.07"
+  ],
+  "permalink": "https://www.instagram.com/reel/DhM3HqKiVYt/"
  }
 ]

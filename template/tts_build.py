@@ -80,6 +80,8 @@ def build(voice, speed, lead=0.12, tail=1.25 + EXTRA):
     if hook and op.get("text") == "banner": T["banner"] = {"lines": list(hook), "sub": getattr(script, "HOOK_SUB", "")}   # text: banner -> the same lines as a headline that stays on screen from frame 0 to the end (hook study, 28 Nov 2026)
     brd = getattr(script, "BOARD", None)           # text: board (16 Dec 2026) -> a live scoreboard at the top from frame 0 to the end: a title and 2-3 cells [label, value] as they stand on the cover; scene.js changes the values over time
     if brd and op.get("text") == "board": T["board"] = {"title": brd.get("title", ""), "cells": [list(c) for c in brd.get("cells", [])]}
+    wrd = getattr(script, "WORD", None)            # text: word (21 Dec 2026) -> one giant word at the top on the first frame, gone when the first sentence ends
+    if wrd and op.get("text") == "word": T["word"] = {"text": str(wrd)}
     big = getattr(script, "BIG", None)            # the big number at 1.5-3 s: (value, what, when), e.g. ("−$2.9 TRILLION", "wiped off the S&P 500 in one day", "5 Nov 2026")
     if big and op.get("beat2", "dark") != "event": T["big"] = {"value": big[0], "label": big[1] if len(big) > 1 else "", "when": big[2] if len(big) > 2 else "", "dir": big[3] if len(big) > 3 else ""}   # dir "down"/"up": red diving line or amber climbing (default: red when the value starts with a minus)
     les = getattr(script, "LESSON", None)         # the lesson card: 2 short lines (*word* = amber) + the check the viewer can use
@@ -140,6 +142,12 @@ def v3_report(T):
         else:
             lw = max(len(str(c[0])) for c in b["cells"]); vw = max(len(str(c[1])) for c in b["cells"])
             if lw > 12 or vw > 6 or len(b.get("title", "")) > 28: print(f"WARN: the board's labels run to {lw} characters, its values to {vw} and its title to {len(b.get('title', ''))}: 12, 6 and 28 at most, so it reads at the size of a thumbnail")
+    if op.get("text") == "word":
+        wd0 = (T.get("word") or {}).get("text", "")
+        if not wd0: bad.append("OPEN text is word but script.py has no WORD (one giant word in capitals on the first frame, e.g. WORD = \"RIGGED?\")")
+        else:
+            core = re.sub(r"[?!]+$", "", wd0)
+            if not re.fullmatch(r"[A-Z0-9'’%$]+", core) or not 3 <= len(core) <= 8: print(f"WARN: WORD is {wd0!r}: one word in capitals, 3-8 letters (it may end in ? or !), so it reads at the size of a thumbnail")
     if op.get("beat2", "dark") in ("dark", "world") and not T.get("big"): bad.append(f"OPEN beat2 is {op.get('beat2', 'dark')} but script.py has no BIG (the big number at 1.5-3 s)")
     if getattr(script, "HOOK", None) and op.get("text") == "captions": print("note: HOOK is ignored (OPEN text is captions): the first sentence shows as captions from frame 0, HOOK_SUB as a small chip")
     if getattr(script, "BIG", None) and op.get("beat2") == "event": print("note: BIG is ignored (OPEN beat2 is event): something must happen in the world at 1.5 s (T.beat2 in scene.js)")
