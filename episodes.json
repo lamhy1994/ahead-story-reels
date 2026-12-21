@@ -2562,5 +2562,28 @@
    "odds.py (our sums): at 15 lines 56.4% of the spins the machine celebrates lost money (52.3% in the lab; 50% and 59% in the two later games); EUR/USD at 61%, +48, -83: -3.1 pips a trade, 63.4% needed to break even; 100 trades at those odds end behind 69% of the time (simulated)."
   ],
   "permalink": "https://www.instagram.com/reel/DhL_9ndBO7h/"
+ },
+ {
+  "n": 85,
+  "slug": "085-lucky-nine",
+  "title": "The Lucky Nine",
+  "event": "'It's rigged,' says everyone when 433 people win one lottery jackpot: the Philippine Grand Lotto 6/55 of 1 Oct 2022 drew 09-45-36-27-18-54, all multiples of nine, a number bettors there hold lucky; hundreds bet that pattern (264 bets on 26 Sep), so the 236,091,188-peso jackpot was split 433 ways, 545,245 each, and the operator found nothing wrong (Inquirer, GMA, Interaksyon, 2-3 Oct 2022); a stop-loss hit by a quick dip feels like a hunt for the same reason: stops crowd just past round numbers and fire together, each sale pushing the price to the next (Osler, FRBNY Staff Report 150, 2002: executed stop-loss buy orders 14.3% in the ten prices just above a round number against 6.9% just below; rates run faster after crossing round numbers)",
+  "story": "'It's rigged,' says everyone when 433 people win the same lottery jackpot: the winning numbers were all multiples of nine, a lucky number to many players there, and hundreds bet that pattern, so the jackpot was split 433 ways",
+  "angle": "calling it a stop hunt when a quick dip takes your stop-loss: your stop sits just under the round number like the crowd's, so when the price touches it they all fire at once and each sale pushes the price to the next; nobody had to come for yours",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-21",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
