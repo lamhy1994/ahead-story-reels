@@ -2610,8 +2610,8 @@
   "window": "evergreen",
   "news": null,
   "keyword": null,
-  "made": "2026-12-21",
-  "posted": null,
+  "made": "2026-12-22",
+  "posted": "2026-12-22",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -2621,6 +2621,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhPbpUhoVBy/",
+  "length_s": 46.3,
+  "wpm": 156,
+  "pointer": false,
+  "lesson": "Maybe your trade isn't likely. It's just yours. Before you open it: how would it look from the other side?",
+  "sources": [
+   "Massey, Simmons & Armor, Psychological Science 2011 (386 NFL fans, 2008 season)",
+   "Love, Kopeć & Guest, PLoS ONE 2015",
+   "CFTC Commitments of Traders explanatory notes",
+   "CME Group, Volume and Open Interest"
+  ]
  }
 ]
