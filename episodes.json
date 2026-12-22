@@ -2638,14 +2638,14 @@
   "n": 87,
   "slug": "087-itll-even-out",
   "title": "It'll Even Out",
-  "event": "“It'll even out,” you say, losing the coin toss for the coffees again: a fair coin has no pull back to even, every flip starts from wherever the score is, so the lead rarely changes hands (the arcsine law: Feller, An Introduction to Probability Theory and Its Applications, vol. 1, ch. III); flip once a day for a year and about one year in ten the score is level for the last time by day nine (odds.py, exact: 10.3%); a trading account whose trades have no edge is the same walk: over a hundred trades more than one account in five spends ninety or more of them behind (odds.py, exact: 21.9%), before any fee",
-  "story": "you lose the coin toss for the coffees again and say it'll even out: a fair coin never pulls the score back to even, so the lead rarely changes hands (the arcsine law), and flip every day for a year and one year in ten the score is never level again after day nine",
-  "angle": "trading on to get back to even after falling behind, sure it'll even out: with no edge each trade is that coin and your account is the score, so over a hundred trades more than one account in five spends ninety or more of them behind, before fees",
+  "event": "“It'll even out,” you say, losing the coin toss for coffee again: a fair coin has no pull back to even, every toss starts from wherever the score is, so the lead rarely changes hands (the arcsine law: Grinstead & Snell, Introduction to Probability 12.3, 'half of the walks of length 2m have no equalizations after time m'; Feller vol. 1 ch. III via Ackelsberg, OSU 2018); toss once a day for a year and in half the years the score is never level again after June (odds.py, exact 49.8%); a trading account whose trades have no edge is the same walk: over a hundred trades one account in four is behind for the whole second half (odds.py, exact 25.3%, no fees)",
+  "story": "you lose the coin toss for the coffees again and say it'll even out: a fair coin never pulls the score back to even, so the lead rarely changes hands (the arcsine law): toss every day for a year and half the time the score is never level again after June",
+  "angle": "trading on to get back to even after falling behind, sure it'll even out: with no edge each trade is that coin and your account is the score, so over a hundred trades one account in four is behind for the whole second half; you'd never toss all year to win back a coffee, but you'll trade all year to win back a bad week",
   "window": "evergreen",
   "news": null,
   "keyword": null,
   "made": "2026-12-22",
-  "posted": null,
+  "posted": "2026-12-22",
   "format": "turn",
   "open": {
    "words": "quote",
@@ -2655,6 +2655,16 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhQTFxPq-Fc/",
+  "length_s": 47.9,
+  "wpm": 161,
+  "pointer": false,
+  "lesson": "It may never even out. Even was where you started. Before you wait: what does an average trade make after fees?",
+  "sources": [
+   "Grinstead & Snell, Introduction to Probability, 12.3 Arc Sine Laws (LibreTexts)",
+   "Ackelsberg, What is the Arcsine Law?, Ohio State University 2018 (quoting Feller, An Introduction to Probability Theory and Its Applications, ch. III)",
+   "odds.py: exact sums for a fair coin, checked by simulation"
+  ]
  }
 ]
