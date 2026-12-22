@@ -2678,7 +2678,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-23",
-  "posted": null,
+  "posted": "2026-12-23",
   "format": "turn",
   "open": {
    "words": "quote",
@@ -2688,6 +2688,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhRKZnKqSKr/",
+  "length_s": 47.3,
+  "wpm": 164,
+  "pointer": false,
+  "lesson": "You don't want the coin. You can't watch it win without you. Before you buy: would you, if you'd never see its price again?",
+  "sources": [
+   "Van Boven in 'You're very likely not going to win, so why play?', CU Boulder A&S Magazine, 20 Mar 2024 (anticipated regret makes people play; Powerball 1 in 292,201,338)",
+   "Kuhn, Kooreman, Soetevent & Kapteyn, NBER Working Paper 14035 (the Dutch Postcode Lottery: the ticket is the 6-digit postcode, about 19 households a postcode)",
+   "Zeelenberg & Pieters, OBHDP 93(2) 2004, via Gee, Cambridge 2010 (p. 8) and Araujo, Imas & Wilson, Pitt 2024 (fn. 1): anticipated regret a significant factor in demand for the postcode lottery, not the state lottery",
+   "North Dakota Lottery and LotteryUSA Powerball odds pages (1 in 292,201,338)",
+   "odds.py: 20 independent random walks, 4% a day, no trend: at least one up 10% in a week 98.3% (56-99% across variants)"
+  ]
  }
 ]
