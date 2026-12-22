@@ -76,17 +76,17 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 143 |
 | 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 151 |
 | 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 143 |
-| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 127 |
-| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 119 |
-| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 111 |
-| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 103 |
-| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 55 |
-| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 47 |
-| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 39 |
-| 82 | Too Short to Tell | turn | 48.8 | 1144 | 13.2 | 27.1 | 28.8 | 39% | 8 | 0 | 1 | 31 |
-| 83 | The Award Curse | turn | 47.8 | 157 | 8.4 | 17.5 | 46.5 | 25% | 0 | 0 | 0 | 23 (too new) |
-| 84 | Sounds Like Winning | turn | 48.9 | 174 | 11.1 | 22.6 | 34.8 | 33% | 0 | 0 | 0 | 15 (too new) |
-| 85 | The Lucky Nine | turn | 48.6 | 541 | 14.6 | 30.1 | 27.8 | 43% | 2 | 0 | 0 | 7 (too new) |
+| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 143 |
+| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 135 |
+| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 127 |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 119 |
+| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 71 |
+| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 63 |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 55 |
+| 82 | Too Short to Tell | turn | 48.8 | 1147 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 47 |
+| 83 | The Award Curse | turn | 47.8 | 159 | 8.4 | 17.6 | 47.2 | 25% | 0 | 0 | 0 | 39 |
+| 84 | Sounds Like Winning | turn | 48.9 | 189 | 11.5 | 23.6 | 34.1 | 34% | 0 | 0 | 0 | 31 |
+| 85 | The Lucky Nine | turn | 48.6 | 1141 | 15.4 | 31.7 | 30.1 | 44% | 2 | 0 | 2 | 23 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -96,14 +96,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 52 | 14.2 | 30.2 | 33.3 | 40% | 176 | 163 | 4 | 19 |
+| turn | 54 | 14.1 | 29.8 | 33.5 | 40% | 176 | 163 | 4 | 19 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 21 Dec 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 22 Dec 2026 13:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -118,8 +118,8 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
 | ep 82 Too Short to Tell (turn, 49 s) | 71% | 39% | 24% | 16% | 8% | 12 s | 6.3% |
-| ep 83 The Award Curse (turn, 48 s) | 54% | 25% | 13% | 7% | 3% | 10 s | 8.1% |
-| ep 84 Sounds Like Winning (turn, 49 s) | 65% | 33% | 19% | 12% | 5% | 10 s | 7.1% |
-| ep 85 The Lucky Nine (turn, 49 s) | 72% | 43% | 27% | 19% | 10% | 14 s | 5.6% |
+| ep 83 The Award Curse (turn, 48 s) | 53% | 25% | 13% | 8% | 3% | 10 s | 7.9% |
+| ep 84 Sounds Like Winning (turn, 49 s) | 66% | 34% | 20% | 12% | 6% | 11 s | 6.9% |
+| ep 85 The Lucky Nine (turn, 49 s) | 70% | 44% | 29% | 21% | 12% | 16 s | 5.0% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
