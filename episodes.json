@@ -2666,5 +2666,28 @@
    "Ackelsberg, What is the Arcsine Law?, Ohio State University 2018 (quoting Feller, An Introduction to Probability Theory and Its Applications, ch. III)",
    "odds.py: exact sums for a fair coin, checked by simulation"
   ]
+ },
+ {
+  "n": 88,
+  "slug": "088-just-in-case",
+  "title": "Just in Case",
+  "event": "“Just in case,” you say, buying a lottery ticket you know won't win: it isn't the odds, it's that you'd find out (anticipated regret: Van Boven, CU Boulder 2024); in the Dutch Postcode Lottery your postcode, about twenty homes, is the ticket (Kuhn, Kooreman, Soetevent & Kapteyn, NBER w14035), and the fear of watching your street win helps sell it, unlike a lottery where non-players never learn the result (Zeelenberg & Pieters, OBHDP 2004, via Gee 2010 and Araujo, Imas & Wilson 2024); every coin you skip has a chart, and with twenty coins moving by chance the best one is up a fifth most weeks (odds.py)",
+  "story": "you buy a lottery ticket 'just in case', knowing it won't win: you'd find out if your numbers came up, and the regret you foresee buys the ticket; one Dutch lottery makes your postcode the ticket, so skipping it means watching your street win",
+  "angle": "buying a coin because you can't bear to watch it rise without you (FOMO): every coin you skip has a chart, so you always find out, and on a list of twenty coins moving by pure chance one jumps a fifth most weeks",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-23",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "word",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
