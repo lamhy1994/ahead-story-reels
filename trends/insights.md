@@ -76,18 +76,19 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 71 | The New Manager | turn | 47.0 | 1214 | 24.2 | 51.5 | 24.2 | 61% | 12 | 1 | 0 | 143 |
 | 72 | The Silly T-Shirt | turn | 48.0 | 174 | 18.1 | 37.8 | 20.4 | 52% | 0 | 0 | 0 | 151 |
 | 73 | Red Is Due | turn | 48.0 | 1160 | 17.6 | 36.6 | 29.7 | 48% | 11 | 0 | 2 | 143 |
-| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 151 |
-| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 143 |
-| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 135 |
-| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 127 |
-| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 79 |
-| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 71 |
-| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 63 |
-| 82 | Too Short to Tell | turn | 48.8 | 1147 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 55 |
-| 83 | The Award Curse | turn | 47.8 | 159 | 8.4 | 17.6 | 47.2 | 25% | 0 | 0 | 0 | 47 |
-| 84 | Sounds Like Winning | turn | 48.9 | 189 | 11.5 | 23.6 | 34.1 | 34% | 0 | 0 | 0 | 39 |
-| 85 | The Lucky Nine | turn | 48.6 | 1144 | 15.4 | 31.8 | 30.1 | 44% | 2 | 0 | 2 | 31 |
-| 86 | The Away Stand | turn | 46.3 | 477 | 13.2 | 28.6 | 32.6 | 39% | 4 | 0 | 0 | 7 (too new) |
+| 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 159 |
+| 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 151 |
+| 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 143 |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 135 |
+| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 87 |
+| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 79 |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 71 |
+| 82 | Too Short to Tell | turn | 48.8 | 1147 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 63 |
+| 83 | The Award Curse | turn | 47.8 | 159 | 8.4 | 17.6 | 47.2 | 25% | 0 | 0 | 0 | 55 |
+| 84 | Sounds Like Winning | turn | 48.9 | 189 | 11.5 | 23.6 | 34.1 | 34% | 0 | 0 | 0 | 47 |
+| 85 | The Lucky Nine | turn | 48.6 | 1145 | 15.4 | 31.7 | 30.2 | 44% | 2 | 0 | 2 | 39 |
+| 86 | The Away Stand | turn | 46.3 | 644 | 16.2 | 35.0 | 31.9 | 46% | 5 | 0 | 1 | 15 (too new) |
+| 87 | It'll Even Out | turn | 47.9 | 159 | 14.6 | 30.5 | 32.2 | 42% | 0 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -104,7 +105,7 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 22 Dec 2026 22:03 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 23 Dec 2026 05:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -112,15 +113,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 55) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.7% |
+| turn (average of 56) | 67% | 40% | 26% | 19% | 12% | 15 s | 5.7% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 83 The Award Curse (turn, 48 s) | 53% | 25% | 13% | 8% | 3% | 10 s | 7.9% |
 | ep 84 Sounds Like Winning (turn, 49 s) | 66% | 34% | 20% | 12% | 6% | 11 s | 6.9% |
 | ep 85 The Lucky Nine (turn, 49 s) | 70% | 44% | 29% | 21% | 12% | 16 s | 5.0% |
-| ep 86 The Away Stand (turn, 46 s) | 67% | 39% | 25% | 17% | 10% | 13 s | 5.8% |
+| ep 86 The Away Stand (turn, 46 s) | 68% | 46% | 32% | 24% | 16% | 18 s | 4.3% |
+| ep 87 It'll Even Out (turn, 48 s) | 68% | 42% | 28% | 20% | 12% | 15 s | 5.1% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
