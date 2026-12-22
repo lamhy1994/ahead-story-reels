@@ -2633,5 +2633,28 @@
    "CFTC Commitments of Traders explanatory notes",
    "CME Group, Volume and Open Interest"
   ]
+ },
+ {
+  "n": 87,
+  "slug": "087-itll-even-out",
+  "title": "It'll Even Out",
+  "event": "“It'll even out,” you say, losing the coin toss for the coffees again: a fair coin has no pull back to even, every flip starts from wherever the score is, so the lead rarely changes hands (the arcsine law: Feller, An Introduction to Probability Theory and Its Applications, vol. 1, ch. III); flip once a day for a year and about one year in ten the score is level for the last time by day nine (odds.py, exact: 10.3%); a trading account whose trades have no edge is the same walk: over a hundred trades more than one account in five spends ninety or more of them behind (odds.py, exact: 21.9%), before any fee",
+  "story": "you lose the coin toss for the coffees again and say it'll even out: a fair coin never pulls the score back to even, so the lead rarely changes hands (the arcsine law), and flip every day for a year and one year in ten the score is never level again after day nine",
+  "angle": "trading on to get back to even after falling behind, sure it'll even out: with no edge each trade is that coin and your account is the score, so over a hundred trades more than one account in five spends ninety or more of them behind, before fees",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-22",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "quote",
+   "text": "word",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
