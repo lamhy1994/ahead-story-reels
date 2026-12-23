@@ -2784,7 +2784,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-24",
-  "posted": null,
+  "posted": "2026-12-24",
   "format": "turn",
   "open": {
    "words": "record",
@@ -2794,6 +2794,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhTx3P0Mulg/",
+  "length_s": 45.2,
+  "wpm": 158,
+  "pointer": false,
+  "lesson": "It isn't the season. Maybe it's your team. Ask: what changes next year, besides the date?",
+  "sources": [
+   "Opta Analyst, Matt Furniss, 21 Dec 2026 ('88% of teams to be in last place on Christmas Day in Premier League history have failed to turn their fortunes around'; 'United sit on just 11 points from 16 games'); Sports Mole, 21 Dec 2026 ('30 teams have been relegated after occupying bottom spot at Christmas. Only four have managed to escape'); PA via the Irish News, 20 Dec 2026 ('relegation in 30 of the 34 Premier League seasons to date'); 11v11, 18 Dec 2026; LiveScore / Football Muse (survivors: West Brom 2004-05, Sunderland 2013-14, Leicester 2014-15, Wolves 2022-23)",
+   "Kevin Pullein, Racing Post, 19 Dec 2017 ('Teams who do badly in the first half of a season tend to do better in the second half'; 'On average the difference over the second half of a season is just six points')",
+   "Chague, De-Losso & Giovannetti, 'Day trading for a living?', FGV EESP WP 525 (2020) and FEA-USP WP 2019_47: individuals who began day trading Brazilian equity futures in 2013-2015 and persisted at least 300 days, '97% of them lost money'; 'no evidence of learning'; Quantpedia, 4 Sep 2019, quoting the paper: 1,551 traded more than 300 days, 3.0% with a positive net profit; Bloomberg, 15 Aug 2020 (1,551 traders)",
+   "odds.py: 38 - 16 = 22 games to go; 4 of 34 = 11.8%; an example coin, 52 or 48 wins in 100: ahead after 10/100/1,000 trades 42.7/61.8/89.1% against 32.9/30.8/9.7% (exact, simulated alike)"
+  ],
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 24 Dec 2026, about 07:13 MYT"
  }
 ]
