@@ -79,18 +79,19 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 75 | Won the Toss | turn | 44.3 | 426 | 13.5 | 30.5 | 29.2 | 41% | 3 | 0 | 0 | 159 |
 | 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 151 |
 | 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 143 |
-| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 151 |
-| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 103 |
-| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 95 |
-| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 87 |
-| 82 | Too Short to Tell | turn | 48.8 | 1147 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 79 |
-| 83 | The Award Curse | turn | 47.8 | 159 | 8.4 | 17.6 | 47.2 | 25% | 0 | 0 | 0 | 71 |
-| 84 | Sounds Like Winning | turn | 48.9 | 189 | 11.5 | 23.6 | 34.1 | 34% | 0 | 0 | 0 | 63 |
-| 85 | The Lucky Nine | turn | 48.6 | 1145 | 15.4 | 31.7 | 30.2 | 44% | 2 | 0 | 2 | 55 |
-| 86 | The Away Stand | turn | 46.3 | 816 | 16.0 | 34.5 | 30.8 | 46% | 5 | 0 | 1 | 31 |
-| 87 | It'll Even Out | turn | 47.9 | 214 | 13.4 | 28.0 | 32.6 | 39% | 0 | 0 | 0 | 23 (too new) |
-| 88 | Just in Case | turn | 47.3 | 112 | 8.7 | 18.5 | 40.4 | 26% | 1 | 0 | 0 | 15 (too new) |
-| 89 | Double Bust | turn | 48.5 | 1188 | 15.2 | 31.4 | 24.8 | 45% | 6 | 0 | 0 | 7 (too new) |
+| 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 159 |
+| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 111 |
+| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 103 |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 95 |
+| 82 | Too Short to Tell | turn | 48.8 | 1147 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 87 |
+| 83 | The Award Curse | turn | 47.8 | 159 | 8.4 | 17.6 | 47.2 | 25% | 0 | 0 | 0 | 79 |
+| 84 | Sounds Like Winning | turn | 48.9 | 189 | 11.5 | 23.6 | 34.1 | 34% | 0 | 0 | 0 | 71 |
+| 85 | The Lucky Nine | turn | 48.6 | 1145 | 15.4 | 31.7 | 30.2 | 44% | 2 | 0 | 2 | 63 |
+| 86 | The Away Stand | turn | 46.3 | 818 | 15.9 | 34.4 | 30.8 | 45% | 5 | 0 | 1 | 39 |
+| 87 | It'll Even Out | turn | 47.9 | 215 | 13.3 | 27.9 | 33.0 | 39% | 0 | 0 | 0 | 31 |
+| 88 | Just in Case | turn | 47.3 | 112 | 8.7 | 18.5 | 40.4 | 26% | 1 | 0 | 0 | 23 (too new) |
+| 89 | Double Bust | turn | 48.5 | 1191 | 15.2 | 31.4 | 24.8 | 45% | 6 | 0 | 0 | 15 (too new) |
+| 90 | One Number | turn | 47.8 | 15 | 13.7 | 28.7 | 15.4 | 43% | 0 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -100,14 +101,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 56 | 14.1 | 30.0 | 33.4 | 40% | 177 | 170 | 4 | 22 |
+| turn | 57 | 14.1 | 29.9 | 33.4 | 40% | 177 | 170 | 4 | 22 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 23 Dec 2026 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 24 Dec 2026 05:55 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -121,8 +122,8 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 86 The Away Stand (turn, 46 s) | 69% | 46% | 32% | 24% | 15% | 18 s | 4.5% |
-| ep 87 It'll Even Out (turn, 48 s) | 67% | 39% | 25% | 17% | 9% | 14 s | 5.7% |
+| ep 86 The Away Stand (turn, 46 s) | 69% | 45% | 32% | 23% | 15% | 18 s | 4.5% |
+| ep 87 It'll Even Out (turn, 48 s) | 67% | 39% | 25% | 17% | 9% | 13 s | 5.7% |
 | ep 88 Just in Case (turn, 47 s) | 60% | 26% | 13% | 7% | 3% | 9 s | 8.6% |
 | ep 89 Double Bust (turn, 48 s) | 75% | 45% | 29% | 20% | 11% | 14 s | 5.5% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
