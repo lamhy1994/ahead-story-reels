@@ -2736,5 +2736,28 @@
    "odds.py: mimic the dealer, infinite deck, S17, 3:2: -5.67% exact, -5.77% simulated, both bust 7.9% of hands",
    "odds.py: 10x (a 10% dip takes the margin) on a coin moving 3% a day with no trend, 30-day months: 20.0% of the months that end up touch -10% first (reflection principle), 20.2% simulated at 5-minute steps; 20.7% with no trend in the price; 22.4% with liquidation at -9.5%"
   ]
+ },
+ {
+  "n": 90,
+  "slug": "090-one-number",
+  "title": "One Number",
+  "event": "In the world's richest lottery, Spain's Christmas El Gordo, a whole village can win at once: one shop can sell every copy of one number (about two hundred: 198 in 2025), and the village splits them at work, at the bar, at home, so they win or lose together (Sodeto 2011, every household but one; La Bañeza 2025; Aranda de Duero on 22 Dec 2026); most coins move with bitcoin, so ten coins that move that closely add up to one or two bets (odds.py)",
+  "story": "in the world's richest lottery, your whole village can win at once: one shop sells every copy of one number and the village splits them, so everyone wins together, or loses together",
+  "angle": "buying ten coins to spread your bets when most coins move with bitcoin: one bad day can hit them all, and ten coins that move that closely add up to one or two independent bets (correlation)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-23",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
