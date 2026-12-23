@@ -2701,5 +2701,28 @@
    "North Dakota Lottery and LotteryUSA Powerball odds pages (1 in 292,201,338)",
    "odds.py: 20 independent random walks, 4% a day, no trend: at least one up 10% in a week 98.3% (56-99% across variants)"
   ]
+ },
+ {
+  "n": 89,
+  "slug": "089-double-bust",
+  "title": "Double Bust",
+  "event": "You bust at blackjack, the dealer busts too, and he still takes your chips: you act first, so a double bust is your loss, which alone gives the house about 8%; copy the dealer's every move and you lose about 6 cents a dollar (Baldwin et al. 1956 -5.6%, Thorp -5.73%, via Las Vegas Advisor 7 Dec 2011; Cornell 'about 6%'); leverage makes you act first too: a coin that moves 3% a day with no trend, at 10x, in about one month in five that ends higher you were liquidated on the way (odds.py)",
+  "story": "you bust at blackjack, the dealer busts too, and he still takes your chips: the player acts first, so when both bust the player loses; that one rule is the house's edge, and copying the dealer's every move still loses about six cents a dollar",
+  "angle": "losing a trade you called right because leverage makes you go first: the price dips, your margin is gone, and the market plays on; at 10x, in about one month in five that ends higher, a coin moving 3% a day with no trend took you out on the way",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-23",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
