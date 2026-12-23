@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | In the world's richest lottery, your whole village can win |  | frame 0: the village street in morning light, the town hall screen rolling the Christmas draw, you (amber, ring, YOU tag) in the LOTERÍA queue, neighbours walking; the camera pushes in; at 1.5 s the five digits lock, MATCH!, confetti over the whole street and every neighbour runs out cheering | how can a whole village win a lottery at once? |  |
+| 3–6 s | hook | at once. Your crypto wallet is that village. |  | close on you turning round with your ticket 27315 held up, the queue cheering; at 4.4 s the camera flies down the street to the screen: YOUR CRYPTO WALLET, ten coins in ten little houses, '= A VILLAGE' | my wallet is a village? how? |  |
+| 6–9 s | lock | Here's why. One shop can sell every copy |  | WHY? pops red on the screen; the camera swings back to the LOTERÍA kiosk and identical tickets start to fan out over it | so how does a whole village win at once? |  |
+| 9–12 s | body1 | of one number, about two hundred. The village | 3+ numbers | the fan of 27315 tickets fills the sky over the kiosk, tag 'one number ×200'; at 11.7 s the camera lifts over the street as the tickets fly off | one shop has every copy, so how does the whole village get one? | one figure only (about two hundred); 'one number' is the idea, not a count; the ×200 tag carries it on screen |
+| 12–15 s | body1 | splits them. If it wins, everyone wins; |  | the tickets land on every door, tags work / the bar / home pop; on 'everyone wins' a second burst of confetti, the windows flash, the screen's twenty houses turn green, chip 'if it wins · everyone wins' | and what has that got to do with my wallet? |  |
+| 15–18 s | body1 | if not, everyone loses. You buy ten coins |  | the tickets on the doors turn grey, the neighbours go back inside, the screen's houses go grey, red chip 'if not · everyone loses'; at 17 s the camera drops to you and ten coin cards pop out over your head | but isn't buying ten the safe way to do it? |  |
+| 18–21 s | body1 | to spread your bets. Ten names, ten charts: |  | the ten cards spread wider, tag 'your 10 coins'; then they bob one by one, the light turns golden, chip '10 names · 10 charts' | ten coins feel like ten chances: aren't they? |  |
+| 21–24 s | rehook | it feels like ten chances. But most coins |  | tag '10 chances?' over the cards; the camera flies down the street to the screen: BITCOIN and the ten coin tiles | aren't they ten chances? |  |
+| 24–27 s | body2 | move with bitcoin, so one bad day can hit them |  | every tile's chart turns into the same bitcoin line; then BAD DAY: the line drops red and all ten tiles turn red at once (−7% to −12%) | if they all fall together, what are they really? |  |
+| 27–30 s | body2 | all. Different names, same ticket. |  | back at your cards: all ten red and sunk together, tag 'one bad day · all 10'; they flip over one after another and every back is the same ticket 27315, tag 'same ticket' | so how many bets do I actually have? |  |
+| 30–33 s | body2 | Ten coins that move this closely add up to one |  | the ten tickets slide together over your head into one pile | how many bets? (the answer lands on 'one or two bets') |  |
+| 33–36 s | body2 | or two bets. So two hundred copies of one number | 3+ numbers | tag '10 coins = 1–2 bets'; the camera rises over the street at sunset and the tickets fly back from every door into one big ticket | payoff: about one or two bets; open: so what does that make my wallet? | the hit line puts the same number on both sides on purpose (two hundred copies, one ticket); each is said in its own breath, one figure a clause |
+| 36–39 s | lesson | are one ticket. Ten coins that fall together |  | the big '1 ticket' over the street; the camera swoops back to you and your pile of cards | so what have I been doing all along? |  |
+| 39–42 s | lesson | are one bet. Maybe you never spread your bets. |  | your pile glows: one bet; dusk, the camera pulls back down the street, the last card rises: 'You never spread your bets.' | payoff: the hook closes (one number, one ticket; ten coins, one bet) |  |
+| 42–45 s | lesson | Maybe you bought one ticket ten times. |  | the card's second line fades in, the street lights come on, the screen shows 27315 · one number · one ticket | payoff: the line that is felt (you bought one ticket ten times) |  |
+| 45–47 s | lesson | (no words) |  | the check line fades in under the card; the neighbours on their steps at dusk | the check the viewer can use: do all your coins fall when bitcoin does? |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`
