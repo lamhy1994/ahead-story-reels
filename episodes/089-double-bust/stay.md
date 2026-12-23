@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | You bust, the dealer busts too, and he still takes |  | frame 0 the table in the bright hall, the dealer's card already in the air to you; 0.4 s BUST 26 pops on your cards; the camera moves in; 1.4 s he turns his hidden card, his third card lands with a flash: BUST 25 | why does he win if he busts too? (both bust, and the chips go his way) |  |
+| 3–6 s | hook | your chips. You lose trades you called right |  | his rake pulls your chip stack across the felt (− your chips), the other players get paid (paid ✓) and cheer; 4.6 s the big screen rises behind the dealer: a price line dips through a red line, OUT | how can I lose a trade I called right? |  |
+| 6–9 s | lock | the same way. Here's why. You play first. |  | the line climbs to ▲ called it, then a red STILL LOST stamp; 8.4 s the camera swings behind you: the board shows 1 YOU in amber, then 2 DEALER | why does he win when we both bust? (the order is on screen) |  |
+| 9–12 s | body1 | Bust, and you've lost before he turns a card. |  | a new hand: your third card flies in, BUST 26; your chips slide away (− lost) while the camera reaches his second card, still face down (not turned ?) | is going first really worth that much? |  |
+| 12–15 s | body1 | So copy his every move: you |  | the camera travels from his face-down card up to the board: SAME RULES AS THE DEALER, YOU and DEALER boxes appear, then hit to 16 / stand on 17 fills both, an = between them | you copy him exactly: how can you still lose? | weakest row: two short phrases and one board; the boxes appear on 'copy' and the rules on 'every move', so something lands every second |
+| 15–18 s | body1 | still lose almost six cents a dollar. Leverage |  | every $1 you bet: a green bar; on 'six cents' a red slice cuts it to 94.3¢ and −5.7¢ lands big; 17.9 s the board flips to YOUR TRADE · 10x and the camera starts towards your chips | and how does that happen to my trades? |  |
+| 18–21 s | body1 | makes you go first too. The price dips, |  | close on your chip stack: your bet 10x; 20.1 s the camera swings behind you, the board above: the price line starts to dip towards the red line | how does leverage make me go first? |  |
+| 21–24 s | body1 | your margin's gone, the market plays on. |  | the line hits the red line: ✗ OUT · margin gone, − margin gone by you, you slump; the line keeps going (the market plays on →) | and what if the price comes back? |  |
+| 24–27 s | body1 | But it climbs, like you said. So you were right? |  | the line climbs past 'you buy': ▲ +8%, like you said; your arms go up, called it ✓; on 'right?' a red YOU WERE OUT stamp and out first ✗ by you; rehook chip right · and out first? | I was right about the price: how did I lose? (the rehook) |  |
+| 27–30 s | rehook | Take ten times leverage on a coin moving three |  | the board: 10x · A COIN MOVING ±3% A DAY, seven random paths draw across, red OUT line below | so how often does that happen? |  |
+| 30–33 s | body2 | percent a day. Of the months you call right, |  | a path crosses the red line (✗); 31.4 s the board turns to MONTHS THAT END UP, five green UP cards appear one by one while the camera moves back behind you | how often am I right and out? |  |
+| 33–36 s | body2 | one in five took you out first. At the table, |  | on 'five' the fifth card turns red, OUT FIRST, and 1 in 5 lands big; 35.7 s the board sinks and a gold $1 coin rises over the table | so what does going first cost me? |  |
+| 36–39 s | lesson | going first costs six cents. At ten |  | the coin fills the frame over the table; on 'six cents' a red slice is pulled out of it towards the dealer, table −6¢; light turns golden | and at ten times? |  |
+| 39–42 s | lesson | times, the whole dollar. Maybe you were |  | on 'whole dollar' the coin turns red, −$1, and flies off towards the dealer; 10x −$1 tag; 41.4 s the last card appears over the table | so was I right about the price, or not? |  |
+| 42–45 s | lesson | right about the price. Maybe you just went first. |  | the card's second line fades in, You just went first.; sunset light; you step back from the table, the dealer deals the next hand | the hook's question answered: he wins because you go first |  |
+| 45–47 s | lesson | (no words) | quiet (0 words) | the check line slides in under the card: Ask: if it dips before it climbs, am I still in?; you keep walking back, the light deepens | the check to use on the next trade | quiet by design: the TAIL that holds the last card (2.9 s) so it can be read; the check line arrives here |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`
