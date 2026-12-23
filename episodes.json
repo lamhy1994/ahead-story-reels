@@ -2713,7 +2713,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-23",
-  "posted": null,
+  "posted": "2026-12-23",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -2723,6 +2723,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhSB1TjhZxU/",
+  "length_s": 48.5,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "You were right about the price. You just went first. Ask: if it dips before it climbs, am I still in?",
+  "sources": [
+   "Las Vegas Advisor, Question of the Day, 7 Dec 2011 (double bust: the player acts and busts first, about 8% to the house; mimic the dealer: Baldwin, Cantey, Maisel & McDermott 1956 -5.6%, Thorp -5.73%; +2.3% back for the 3:2 natural)",
+   "Cornell Math Explorers' Club, Blackjack (if both bust, the player loses; mimicking the dealer: a player disadvantage of about 6%); Duke, How to play blackjack (about 6 per cent)",
+   "Howard, Optimal Blackjack Strategy, Texas A&M (even if the dealer eventually busts, the player has lost: the casino's primary advantage)",
+   "odds.py: mimic the dealer, infinite deck, S17, 3:2: -5.67% exact, -5.77% simulated, both bust 7.9% of hands",
+   "odds.py: 10x (a 10% dip takes the margin) on a coin moving 3% a day with no trend, 30-day months: 20.0% of the months that end up touch -10% first (reflection principle), 20.2% simulated at 5-minute steps; 20.7% with no trend in the price; 22.4% with liquidation at -9.5%"
+  ]
  }
 ]
