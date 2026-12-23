@@ -2748,7 +2748,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-23",
-  "posted": null,
+  "posted": "2026-12-23",
   "format": "turn",
   "open": {
    "words": "record",
@@ -2758,6 +2758,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhS39DqvHLm/",
+  "length_s": 47.8,
+  "wpm": 161,
+  "pointer": false,
+  "lesson": "You never spread your bets. You bought one ticket ten times. Check: on bitcoin's bad days, do all your coins fall too?",
+  "sources": [
+   "Fortune, 22 Dec 2022 ('ranks as the world's richest in terms of total prize money'); Fox News, 22 Dec 2023; AP via ABC News, 2024 draw ('said to be the world's largest based on the total prize money involved')",
+   "Wikipedia, Spanish Christmas Lottery ('Frequently a shop will sell a ticket number in all series ... a small village full of grand prize winners'); DW via The Daily Ittefaq, 22 Dec 2024 ('entire villages or neighborhoods often share the winnings')",
+   "Sodeto, 22 Dec 2011: every household but one (TIME NewsFeed; ABC News, 2 Apr 2012; 99% Invisible ep. 268, 25 Jul 2017); La Bañeza, 22 Dec 2025: 117 series, EUR 468 million, 198 series a number (Irish Times, 22 Dec 2025; dpa 'sold all 198 copies'); Aranda de Duero, 22 Dec 2026 (The Local and IBTimes SG, 23 Dec 2026; not in the video)",
+   "Euro Weekly News, 23 Nov 2026 and idealista, 20 Nov 2026 (shares at the bar, at work, through associations; the payout is divided among everyone holding a share)",
+   "IMF WP/23/213, Iyer & Popescu, Sep 2023 (23 crypto assets, Aug 2017-Jan 2023: 88% return connectedness; spillovers increase in turbulence); CryptoBriefing, 8 Oct 2026 (90-day correlation with bitcoin: ether ~0.88, solana ~0.83; a 14-day measure turned negative); Binance Research, 20 Mar 2019 (top 30 coins with bitcoin ~0.78); against: Aslanidis et al. 2019 (~0.2, 2014-2018)",
+   "odds.py: 10 equal coins, each pair correlated r, carry 10 / (1 + 9r) independent bets: 1.82 at r = 0.5, 1.22 at r = 0.8 (exact; simulated alike); on the market's worst day in twenty 97.5% (r = 0.5) to 100% (r = 0.8) of them fall; one number has a 1 in 100,000 chance of the top prize however many copies a village holds"
+  ]
  }
 ]
