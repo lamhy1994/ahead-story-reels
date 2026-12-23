@@ -2772,5 +2772,28 @@
    "IMF WP/23/213, Iyer & Popescu, Sep 2023 (23 crypto assets, Aug 2017-Jan 2023: 88% return connectedness; spillovers increase in turbulence); CryptoBriefing, 8 Oct 2026 (90-day correlation with bitcoin: ether ~0.88, solana ~0.83; a 14-day measure turned negative); Binance Research, 20 Mar 2019 (top 30 coins with bitcoin ~0.78); against: Aslanidis et al. 2019 (~0.2, 2014-2018)",
    "odds.py: 10 equal coins, each pair correlated r, carry 10 / (1 + 9r) independent bets: 1.82 at r = 0.5, 1.22 at r = 0.8 (exact; simulated alike); on the market's worst day in twenty 97.5% (r = 0.5) to 100% (r = 0.8) of them fall; one number has a 1 in 100,000 chance of the top prize however many copies a village holds"
   ]
+ },
+ {
+  "n": 91,
+  "slug": "091-bottom-at-christmas",
+  "title": "Bottom at Christmas",
+  "event": "Only four of the 34 Premier League teams bottom at Christmas have stayed up (West Brom 2004-05, Sunderland 2013-14, Leicester 2014-15, Wolves 2022-23); in 2026 it is Manchester United, 11 points from 16 games, with 22 games left, more than they have played (Opta Analyst 21 Dec 2026, Sports Mole 21 Dec 2026, PA 20 Dec 2026); day traders in Brazil who kept going longer were less often ahead: 29.8% of those who traded one day, 3.0% of those who traded more than 300 days (Chague, De-Losso & Giovannetti, 'Day trading for a living?', 2019/2020)",
+  "story": "only four teams bottom of the Premier League at Christmas have ever stayed up, and this year it's Manchester United: their fans say there's still half a season to go, and there is (22 games, more than they've played), but the same team plays it",
+  "angle": "losing all year and telling yourself there's still time to win it back: time only helps the side with the edge; in one study of new day traders, three in ten of those who quit after a day came out ahead, three in a hundred of those who kept going 300 days",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-24",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
