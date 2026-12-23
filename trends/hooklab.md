@@ -1,18 +1,18 @@
 # Hook lab: which opening keeps people to 10 seconds
 
-As of 23 Dec 2026 14:06 Malaysia time. 75 Reels scored (63 made by the lab, 31 different openings tried out of 2,016).
+As of 23 Dec 2026 21:52 Malaysia time. 76 Reels scored (64 made by the lab, 31 different openings tried out of 2,016).
 
-**Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 37%** (estimated; 65% get past 3 s, measured).
+**Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 36%** (estimated; 64% get past 3 s, measured).
 
 ## The formula so far
 
 | part | best so far | est. at 10 s | lead over the average | sure? |
 |---|---|---|---|---|
-| words | **scene** | 42% | +2.1 pts | 14% chance it is the best (18 Reels) |
-| text | **word** | 43% | +2.9 pts | 50% chance it is the best (3 Reels) |
-| picture | **action** | 41% | +0.5 pts | 31% chance it is the best (38 Reels) |
-| beat2 | **event** | 40% | +0.0 pts | 59% chance it is the best (58 Reels) |
-| lock | **turn** | 40% | +0.0 pts | 55% chance it is the best (58 Reels) |
+| words | **scene** | 42% | +2.4 pts | 19% chance it is the best (18 Reels) |
+| text | **captions** | 43% | +2.6 pts | 70% chance it is the best (28 Reels) |
+| picture | **action** | 40% | +0.4 pts | 27% chance it is the best (39 Reels) |
+| beat2 | **event** | 40% | +0.0 pts | 58% chance it is the best (59 Reels) |
+| lock | **turn** | 40% | +0.0 pts | 54% chance it is the best (59 Reels) |
 
 A lead under about 5 points with fewer than 6 Reels a level is still mostly luck: each Reel is shown to only about 130 people.
 
@@ -22,17 +22,18 @@ What the hook says: the card text (if there is a card) and the first spoken sent
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| contrast | -2 | 15 | 15 | 37% | 58% | -1.2 | – | retired |
-| number | +3 | 2 | 2 | 44% | 72% | +6.3 | 59% |  |
-| question | +2 | 6 | 6 | 37% | 65% | -3.0 | – | retired |
-| you | +2 | 10 | 10 | 42% | 69% | +1.6 | – | retired |
-| scene | +0 | 20 | 18 | 42% | 67% | +2.1 | 14% |  |
-| whatif | +3 | 6 | 6 | 38% | 68% | -2.7 | – | retired |
+| contrast | -2 | 15 | 15 | 37% | 58% | -1.1 | – | retired |
+| number | +3 | 2 | 2 | 44% | 72% | +6.3 | 61% |  |
+| question | +2 | 6 | 6 | 37% | 65% | -2.8 | – | retired |
+| you | +2 | 10 | 10 | 42% | 69% | +1.8 | – | retired |
+| scene | +0 | 21 | 18 | 42% | 67% | +2.4 | 19% |  |
+| whatif | +3 | 6 | 6 | 38% | 68% | -2.5 | – | retired |
 | mystery | +2 | 0 | 0 | – | – | – | – |  |
-| wrong | +1 | 5 | 4 | 38% | 61% | -2.3 | 4% |  |
-| clock | +1 | 4 | 4 | 38% | 69% | -2.7 | 4% |  |
-| versus | +1 | 4 | 4 | 39% | 65% | -1.2 | 7% |  |
-| quote | +1 | 8 | 6 | 41% | 68% | +1.1 | 12% |  |
+| wrong | +1 | 5 | 4 | 38% | 61% | -2.1 | 6% |  |
+| clock | +1 | 4 | 4 | 38% | 69% | -2.4 | 5% |  |
+| versus | +1 | 4 | 4 | 39% | 65% | -0.9 | 8% |  |
+| quote | +1 | 8 | 7 | 39% | 67% | -1.0 | – | retired |
+| record | +1 | 0 | 0 | – | – | – | – |  |
 
 ## text
 
@@ -40,11 +41,11 @@ What is written on the first frame (it is also the cover).
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| card | -3 | 17 | 17 | 38% | 59% | -0.3 | 6% |  |
-| captions | +0 | 31 | 28 | 43% | 68% | +2.3 | 44% |  |
-| banner | +4 | 20 | 20 | 38% | 66% | -2.3 | – | retired |
-| board | +1 | 8 | 7 | 37% | 66% | -3.7 | – | retired |
-| word | +1 | 4 | 3 | 43% | 69% | +2.9 | 50% |  |
+| card | -3 | 17 | 17 | 38% | 59% | -0.3 | 9% |  |
+| captions | +0 | 32 | 28 | 43% | 68% | +2.6 | 70% |  |
+| banner | +4 | 20 | 20 | 38% | 66% | -2.0 | – | retired |
+| board | +1 | 8 | 7 | 37% | 66% | -3.4 | – | retired |
+| word | +1 | 4 | 4 | 39% | 66% | -1.3 | 21% |  |
 
 ## picture
 
@@ -52,9 +53,9 @@ What the camera shows from frame 0 to 1.5 s. Whatever the level, something moves
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| place | -2 | 35 | 31 | 39% | 62% | -0.1 | 17% |  |
-| action | +2 | 39 | 38 | 41% | 68% | +0.5 | 31% |  |
-| object | +2 | 2 | 2 | 39% | 62% | -0.3 | 45% |  |
+| place | -2 | 35 | 31 | 39% | 62% | +0.1 | 20% |  |
+| action | +2 | 40 | 39 | 40% | 68% | +0.4 | 27% |  |
+| object | +2 | 2 | 2 | 39% | 62% | -0.1 | 46% |  |
 | person | +1 | 1 | 1 | 23% | 69% | -15.3 | 7% |  |
 
 ## beat2
@@ -63,9 +64,9 @@ What happens at 1.5-3 s.
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| dark | -2 | 16 | 16 | 38% | 59% | -0.4 | 41% |  |
+| dark | -2 | 16 | 16 | 38% | 59% | -0.4 | 42% |  |
 | world | +1 | 0 | 0 | – | – | – | – |  |
-| event | +1 | 63 | 58 | 40% | 67% | +0.0 | 59% |  |
+| event | +1 | 64 | 59 | 40% | 67% | +0.0 | 58% |  |
 
 ## lock
 
@@ -73,14 +74,14 @@ The lock-in, 3-10 s (sentences 2-3): why the rest is worth watching. It ends on 
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| stakes | +0 | 17 | 17 | 38% | 59% | -0.3 | 45% |  |
+| stakes | +0 | 17 | 17 | 38% | 59% | -0.3 | 46% |  |
 | lesson | +1 | 0 | 0 | – | – | – | – |  |
 | flip | +1 | 0 | 0 | – | – | – | – |  |
 | name | +0 | 0 | 0 | – | – | – | – |  |
 | proof | +0 | 0 | 0 | – | – | – | – |  |
 | yours | +3 | 0 | 0 | – | – | – | – |  |
 | tease | +2 | 0 | 0 | – | – | – | – |  |
-| turn | +0 | 63 | 58 | 40% | 67% | +0.0 | 55% |  |
+| turn | +0 | 64 | 59 | 40% | 67% | +0.0 | 54% |  |
 
 ## CTA test (Keith, 28 Nov 2026: alternate the two for about two weeks)
 
@@ -90,7 +91,7 @@ K = "Comment WORD and I'll reply with the cheat sheet" (even episodes). O = the 
 |---|---|---|---|---|---|
 | K | 0 | | | | |
 | O | 0 | | | | |
-| N (turn format: no CTA) | 61 | 179 | 4 | 0.14 | 24 |
+| N (turn format: no CTA) | 62 | 182 | 4 | 0.14 | 24 |
 | before (one-word poll) | 25 | 134 | 1 | 0.22 | 13 |
 
 The K and O test is paused: since 2026-11-28 every episode is made in the turn format, which has no CTA (Keith). Compare the N row with the rows above.
@@ -99,7 +100,7 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 
 ## The long road
 
-- Views so far: 33,048 of 100,000,000. Followers: 14 of 100,000.
+- Views so far: 34,288 of 100,000,000. Followers: 14 of 100,000.
 - Typical Reel now: 177 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 1 of 5.
 - At 3 Reels a day, 100 million views in a year needs about 91,000 views a Reel. So the job is not more Reels: it is Reels that Instagram keeps showing, and that starts with the first 10 seconds.
 
@@ -188,9 +189,10 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 83 | wrong | board | place | event | turn | N | 159 | 53% | 25% |
 | 84 | scene | captions | action | event | turn | N | 189 | 66% | 34% |
 | 85 | quote | word | place | event | turn | N | 1145 | 70% | 44% |
-| 86 | clock | word | action | event | turn | N | 783 | 69% | 45% |
-| 87 | quote | word | action | event | turn | N | 195 | 68% | 40% |
-| 88 | quote | word | action | event | turn | N | 112 | too new | |
+| 86 | clock | word | action | event | turn | N | 816 | 69% | 46% |
+| 87 | quote | word | action | event | turn | N | 214 | 67% | 39% |
+| 88 | quote | word | action | event | turn | N | 112 | 60% | 26% |
+| 89 | scene | captions | action | event | turn | N | 1188 | too new | |
 
 \* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.
 
