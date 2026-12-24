@@ -2876,5 +2876,28 @@
    "BBC Science Focus, 'Where on the dartboard should useless players aim?' (Maddy Staple, 1 Aug 2011): the treble 20 'works well for professionals only because they're deadly accurate'; a random throw 'typically scores around 12, which is better than a lot of beginners manage by aiming at the 20s'",
    "odds.py: the score map convolved with a round normal spread on a 0.5 mm grid: random 12.82; at 60 mm aiming at the treble 20 averages 10.25 (simulated 10.25), the best aim 12.43 low and left of the bull; the best aim leaves the treble 20 at 16.4 mm; half the treble 20 bed is 16.1 mm wide (a finger's width); a sell at a best guess of the top (as likely too high as too low) fills half the time; footnote example: +20% guess, 5-point miss, a missed order falls back to entry: aim +20% averages +10%, aim +15% fills 84% and averages +12.6%"
   ]
+ },
+ {
+  "n": 94,
+  "slug": "094-harder-to-win",
+  "title": "Harder to Win",
+  "event": "Evergreen turn (theme luck): the biggest lottery jackpot ever, $2.04 billion (Powerball, 7 Nov 2022, still the record on 17 Dec 2026), came after Powerball made its jackpot harder to win on purpose (Oct 2015: 1 in 175,223,510 to 1 in 292,201,338, 'to build bigger jackpots': AP 2016, CNN 2016, CNBC 2016), because bigger jackpots sell more tickets; and when jackpots are big, small investors trade less: in Taiwan, 2002-2009, trading in the stocks they favour fell 5.2-9.1% whenever the jackpot passed NT$500 million (about US$15 million) while institutions' stocks did not move (Gao & Lin, RFS 2015); the same in the US, California and Germany (Dorn, Dorn & Sengmueller, Management Science 2015). Mechanism: the demand for a long shot follows the size of the prize, not the odds; for the small trader a trade and a ticket buy the same dream",
+  "story": "the biggest lottery jackpot ever came after the lottery made winning harder on purpose: longer odds mean more rollovers, bigger jackpots, and bigger jackpots sell more tickets",
+  "angle": "when the jackpot is huge, small investors trade fewer stocks (Taiwan, the US, Germany) and the big funds' stocks don't move: some trades are bought for the same dream as a ticket",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-25",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
