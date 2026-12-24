@@ -2842,5 +2842,28 @@
    "odds.py: a ticket's chance does not depend on whether its shop sold the last winner (exact; toy simulation p 0.0005: 0.000510 after a win, 0.000497 otherwise); the six-month bars 74/69 = +7.2%"
   ],
   "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 24 Dec 2026, about 14:48 MYT"
+ },
+ {
+  "n": 93,
+  "slug": "093-treble-twenty",
+  "title": "The Treble Twenty",
+  "event": "On a dartboard the treble 20, the biggest score, sits between the 1 and the 5, so a near miss is punished; statisticians found that most players aim there whatever their skill, yet a player whose darts land within only about 6 cm averages about 10.2 a dart aiming at the treble 20, less than the 12.8 of throwing at random, and should aim lower and left of the bull (Tibshirani, Price & Taylor, 'A statistician plays darts', JRSS A 2011; Kendall, The Conversation 2016)",
+  "story": "the treble twenty, the biggest score on a dartboard, sits right between a one and a five: with a beginner's aim, darts thrown at it average about ten a dart, less than throwing at random",
+  "angle": "aiming your sell at your best guess of the top: the top sits right next to the drop, so half the time the price turns first and you ride it back down; the best target depends on how far you miss, not on the best possible result",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-24",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
