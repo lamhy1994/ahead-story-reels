@@ -2819,7 +2819,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-24",
-  "posted": null,
+  "posted": "2026-12-24",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -2829,6 +2829,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhUl7T2xnca/",
+  "length_s": 48.2,
+  "wpm": 161,
+  "pointer": false,
+  "lesson": "You weren't good that day. You were the lucky shop. Before you trade more: one lucky win, or a hundred trades?",
+  "sources": [
+   "Guryan & Kearney, 'Gambling at Lucky Stores: Empirical Evidence from State Lottery Sales', AER 98(1), 2008, abstract on EconPapers and UMD ('the week after selling a large-prize Texas Lotto winning ticket, a retailer experiences a 12 to 38 percent relative increase in ticket sales. Some increase persists for up to 40 weeks'); NBER w11287 / Brookings working paper 2005 (Jan 2000-Jun 2002, 24,400 retailers, 694 winners; 'the fact that a store sells a winning ticket has no effect on the likelihood that any given ticket it sells in the future will be a winner'); Sun Journal ('as much as 38 percent'); CCentral, 18 Apr 2024",
+   "Anagol, Balasubramaniam & Ramadorai, 'Learning from noise: Evidence from India's IPO lotteries', JFE 140(3), 2021 (EconPapers abstract: 1.5 million investors in IPO allocation lotteries); their VoxEU column ('randomly allotted IPOs that rise in value are more likely to apply for future IPOs'; 'an average increase of 7.2% in trading volume over the next six months'; 'misinterpret experienced luck as evidence of their own skill'); NBER conference version 2015 (54 IPO lotteries, 2007-2012)",
+   "SEBI's retail allotment by computerised draw of lots when oversubscribed: Business Standard, 17 Mar 2026; Zee Business; Anagol et al., 'Endowment Effects in the Field' (2016: 'in many cases Indian IPO shares are randomly assigned to applicants')",
+   "odds.py: a ticket's chance does not depend on whether its shop sold the last winner (exact; toy simulation p 0.0005: 0.000510 after a win, 0.000497 otherwise); the six-month bars 74/69 = +7.2%"
+  ],
+  "published_via": "vidiq_social_post_draft_create + vidiq_social_post_publish (vidiq_instagram_publish_reel was not in this session), 24 Dec 2026, about 14:48 MYT"
  }
 ]
