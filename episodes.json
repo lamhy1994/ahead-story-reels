@@ -2888,7 +2888,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-25",
-  "posted": null,
+  "posted": "2026-12-25",
   "format": "turn",
   "open": {
    "words": "record",
@@ -2898,6 +2898,24 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhWUHnRq-CC/",
+  "length_s": 46.4,
+  "wpm": 157,
+  "pointer": false,
+  "lesson": "You weren't trading. You were buying tickets. Before a trade, ask: am I buying the odds, or the dream?",
+  "sources": [
+   "Guinness World Records, 'Winner of biggest ever lottery jackpot revealed after bagging $2 billion ticket' (15 Feb 2023) and record page 'Greatest jackpot in a national lottery' ($2.05 billion, Altadena, drawn 8 Nov 2022)",
+   "PinkNews, 'The 10 Biggest Lottery Jackpots Ever Won In The US' (22 Dec 2026, ranking as of 17 Dec 2026): #1 $2.040 billion, California, the record Powerball draw of 7 November 2022",
+   "CBS News (AP), 'Powerball dropped revamp that gave better odds to win' (23 Feb 2016): odds changed in October 2015 'to build bigger jackpots and revive lagging player interest'; white balls 59 to 69, red 35 to 26",
+   "CNN Money, 6 Jan 2016: 1 in 175 million to 1 in 292 million; 'less frequent jackpot winners means there will be more rollover pots and thus larger top prizes'",
+   "CNBC, 14 Jan 2016: 'from 1 in 175,223,510 to 1 in 292,201,338'; 'a desired effect of design'",
+   "CNN (Isidore & Meyersohn, 3 Sep 2025, via Yahoo News): under 6 million tickets at the $20 million minimum, 12.9 million at $424 million, over 111 million at $1.1 billion; prizes made harder to win 'so that the jackpot rolls over more often'",
+   "PBS NewsHour (AP, 5 Nov 2022): buyers 'lured in by the size of the jackpot'; Fortune (AP, 17 Jul 2023): odds 'designed to build big prizes that draw more players'",
+   "Gao & Lin, Review of Financial Studies 28(7), 2015 (IDEAS abstract): jackpots over NT$500 million, trading volume 5.2-9.1% lower in stocks preferred by individual investors; Taiwan 2002-2009 (CXO Advisory on the working paper: 1,495 drawings)",
+   "Tse-Chun Lin, HKU AsiaGlobal Online, 24 May 2018: NT$500 million = US$15 million; falls of 5.2-9.1%; stocks favoured by institutional investors unaffected on the same days",
+   "Dorn, Dorn & Sengmueller, 'Trading as Gambling', Management Science 61(10), 2015 (IDEAS abstract): Powerball and Mega Millions jackpots cut small trade participation; individual investors less likely to trade in big-prize weeks in California and Germany",
+   "odds.py: C(59,5) x 35 = 175,223,510; C(69,5) x 26 = 292,201,338; 111 million / under 6 million > 18.5; NT$500 million = US$14.7-15.6 million at 32-34 TWD/USD"
+  ]
  }
 ]
