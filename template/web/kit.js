@@ -1290,3 +1290,40 @@ export function trophyGeo(s = 1) {
   return b.geo();
 }
 export const TROPHY_MAT = new THREE.MeshLambertMaterial({ vertexColors: true, emissive: 0x6A4400, emissiveIntensity: 0.45 });
+
+// ───────── Christmas living room and a floor board game (episode 95, The Busiest Square)
+// xmasTree(h): a low-poly Christmas tree, origin at ground centre: a pot, a trunk, four green tiers, baubles in userData.baubles
+// ([x, y, z, colour] for an InstancedMesh, so they can glow), a star on top at userData.star ([x, y, z]).
+export function xmasTree(h = 5, rand = Math.random) {
+  const b = new GB(), baubles = [], tiers = 4;
+  b.cyl(0.55, 0.45, 0.6, 10, 0xB8383B, 0, 0.3, 0); b.cyl(0.58, 0.58, 0.08, 10, 0xF2D27A, 0, 0.6, 0);
+  b.cyl(0.14, 0.18, h * 0.2, 6, 0x6B4A2E, 0, 0.6 + h * 0.1, 0);
+  for (let i = 0; i < tiers; i++) {
+    const y0 = 0.6 + h * 0.14 + i * h * 0.19, r = h * 0.3 * (1 - i * 0.2), th = h * 0.32;
+    b.cone(r, th, 9, [0x2F7A4A, 0x2A6E42, 0x358A52, 0x2F7A4A][i], 0, y0 + th / 2, 0);
+    const n = 9 - i * 2;
+    for (let k = 0; k < n; k++) { const a = k / n * Math.PI * 2 + i * 0.7 + rand() * 0.3, rr = r * 0.82; baubles.push([Math.cos(a) * rr, y0 + th * 0.12, Math.sin(a) * rr, [0xE0342C, 0xF7C200, 0x3FA7E0, 0xE8508A, 0xF6F3EC][(k + i) % 5]]); }
+  }
+  const m = b.mesh(); m.userData = { baubles, star: [0, 0.6 + h * 0.14 + (tiers - 1) * h * 0.19 + h * 0.32 + 0.12, 0] }; return m;
+}
+// giftBox(w, h, d, col, ribbon): a wrapped present with a ribbon cross and a bow, origin at ground centre
+export function giftBox(w = 0.6, h = 0.45, d = 0.6, col = 0xC8423A, ribbon = 0xF7C200) {
+  const b = new GB(); b.box(w, h, d, col, 0, h / 2, 0); b.box(w + 0.01, h + 0.01, d * 0.16, ribbon, 0, h / 2, 0); b.box(w * 0.16, h + 0.01, d + 0.01, ribbon, 0, h / 2, 0);
+  b.ball(w * 0.12, 0, ribbon, -w * 0.08, h + w * 0.06, 0, 1.3, 0.7, 0.8); b.ball(w * 0.12, 0, ribbon, w * 0.08, h + w * 0.06, 0, 1.3, 0.7, 0.8); return b.geo();
+}
+// pawnGeo(s): a board-game pawn (base, body, head), white so an InstancedMesh can colour it, origin at the base, about 0.5 m tall at s = 1
+export function pawnGeo(s = 1) { const b = new GB(); b.cyl(0.15 * s, 0.17 * s, 0.06 * s, 12, 0xFFFFFF, 0, 0.03 * s, 0); b.cone(0.12 * s, 0.34 * s, 12, 0xFFFFFF, 0, 0.23 * s, 0); b.cyl(0.07 * s, 0.07 * s, 0.03 * s, 10, 0xFFFFFF, 0, 0.38 * s, 0); b.ball(0.085 * s, 1, 0xFFFFFF, 0, 0.45 * s, 0); return b.geo(); }
+// cageGeo(w, h): a jail cage (four corner posts, a top frame, bars on the two outer sides), open on the two inner sides, origin at ground centre
+// (the inner sides face +x and -z); the door is a separate group in userData.door that swings on its hinge at the -z end of the +x side.
+export function cageGeo(w = 1.15, h = 1.95, col = 0x3A3F4A) {
+  const g = new THREE.Group(), b = new GB(), r = 0.035, hw = w / 2;
+  for (const [x, z] of [[-hw, -hw], [hw, -hw], [-hw, hw], [hw, hw]]) b.box(0.08, h, 0.08, col, x, h / 2, z);
+  for (const s of [-1, 1]) { b.box(w + 0.08, 0.08, 0.08, col, 0, h, s * hw); b.box(0.08, 0.08, w + 0.08, col, s * hw, h, 0); }
+  for (let i = 1; i < 6; i++) { const u = -hw + i * w / 6; b.cyl(r, r, h, 6, col, u, h / 2, hw); b.cyl(r, r, h, 6, col, -hw, h / 2, u); }   // bars on the +z and -x sides (the board's outer edges)
+  for (let i = 1; i < 6; i++) { const u = -hw + i * w / 6; b.cyl(r, r, h, 6, col, u, h / 2, -hw); }                                         // bars on the -z side
+  b.box(w + 0.12, 0.06, w + 0.12, 0x2A2E36, 0, 0.03, 0);
+  g.add(b.mesh());
+  const d = new GB(); for (let i = 0; i < 5; i++) d.cyl(r, r, h - 0.12, 6, col, 0, h / 2, -w / 2 + (i + 0.5) * w / 5); d.box(0.06, 0.06, w, col, 0, h - 0.1, 0); d.box(0.06, 0.06, w, col, 0, 0.12, 0);
+  const dm = d.mesh(); dm.position.set(0, 0, w / 2); const door = new THREE.Group(); door.position.set(hw, 0, -hw); door.add(dm); g.add(door); g.userData.door = door;
+  return g;
+}

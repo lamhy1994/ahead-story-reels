@@ -6,7 +6,7 @@ from scipy.signal import resample_poly
 from num2words import num2words
 from faster_whisper import WhisperModel
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking"), ("meters", "metres"), ("meter", "metre"), ("favorite", "favourite"), ("favorites", "favourites"), ("won", "one"), ("favor", "favour"), ("favors", "favours"), ("color", "colour")]   # brake / break sound the same (episode 28); won / one (episode 88); favor / favour (episode 94)
+HOMO = [("2", "too"), ("two", "too"), ("to", "too"), ("collette", "colette"), ("dominos", "dominoes"), ("corweave", "coreweave"), ("corweaves", "coreweaves"), ("break", "brake"), ("breaks", "brakes"), ("breaking", "braking"), ("meters", "metres"), ("meter", "metre"), ("favorite", "favourite"), ("favorites", "favourites"), ("won", "one"), ("favor", "favour"), ("favors", "favours"), ("color", "colour"), ("roles", "rolls"), ("role", "roll")]   # brake / break sound the same (episode 28); won / one (episode 88); favor / favour (episode 94); roles / rolls (episode 95)
 wav = sys.argv[1]; T = json.load(open(sys.argv[2] if len(sys.argv) > 2 else "audio/timing.json"))
 a, sr = sf.read(wav)
 if a.ndim > 1: a = a.mean(axis=1)
