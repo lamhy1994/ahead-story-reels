@@ -2966,7 +2966,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-25",
-  "posted": null,
+  "posted": "2026-12-25",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -2976,6 +2976,16 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhYD8GQARIq/",
+  "length_s": 48.6,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "It isn't making you right. It's making you brave. Before your next trade, ask: would I take it with half the charts?",
+  "sources": [
+   "Richards J. Heuer Jr., Psychology of Intelligence Analysis, CIA Center for the Study of Intelligence, 1999, ch. 5 'Do You Really Need More Information?' (mirror read 25 Dec 2026: all.net/journal/deception/ciabook2/www.cia.gov/csi/books/19104/art8.html): eight experienced horserace handicappers, 88 variables, 40 past races, each predicted four times with 5, 10, 20 and 40 variables; 'average accuracy of predictions remained the same regardless of how much information'; 'All, however, expressed steadily increasing confidence'; well calibrated at five items, 'overconfident as additional information was received' (Paul Slovic, 'Behavioral Problems of Adhering to a Decision Policy', unpublished manuscript, 1973); also Oskamp 1965 (32 clinical psychologists)",
+   "Tsai, Klayman & Hastie, 'Effects of amount of information on judgment accuracy and confidence', OBHDP 107(2), 2008, pp. 97-105 (abstract): 'when judges receive more information, their confidence increases more than their accuracy'",
+   "Barber & Odean, 'Online Investors: Do the Slow Die First?', Review of Financial Studies 15(2), 2002, pp. 455-488 (abstract and paper read 25 Dec 2026): 1,607 investors who switched from phone-based to online trading in the 1990s; 'beating the market by more than 2% annually' before, 'lagging the market by more than 3% annually' after; 'trade more actively, more speculatively, and less profitably'; 'Online investors have access to vast quantities of information'; overconfidence 'augmented by self-attribution bias and the illusions of knowledge and control'"
+  ]
  }
 ]

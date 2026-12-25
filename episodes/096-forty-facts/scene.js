@@ -168,9 +168,9 @@ const crowdP = new THREE.InstancedMesh(PAPG, new THREE.MeshLambertMaterial({ col
 const _m4 = new THREE.Matrix4(), _q4 = new THREE.Quaternion(), _p4 = new THREE.Vector3(), _s4 = new THREE.Vector3(), _e4 = new THREE.Euler();
 const papersUp = t => Math.max(win(t, T.beat2 - 0.05, T.turn + 0.4, 0.3, 0.5), 0.55 * win(t, T.gallop + 0.6, T.b8 + 0.2, 0.2, 0.5));
 function updateCrowd(t) {
-  const pu = papersUp(t), cheer = win(t, T.gallop + 0.8, T.b8 + 0.3, 0.2, 0.5);
+  const pu = papersUp(t), cheer = win(t, T.gallop + 0.8, T.b8 + 0.3, 0.2, 0.5), sway = seg(t, T.b12 + 0.4, T.b12 + 2.4);
   for (let i = 0; i < NC; i++) {
-    const p = SEATS[i], up = Math.max(0, Math.sin(t * 7 + p.ph)) * (0.04 + 0.22 * cheer);
+    const p = SEATS[i], up = Math.max(0, Math.sin(t * 7 + p.ph)) * (0.04 + 0.22 * cheer) + sway * 0.09 * (0.5 + 0.5 * Math.sin(t * 3.1 + p.ph * 1.7));   // at sunset the stand sways, applauding the last race
     const sy = p.s * (1 + up * 0.5);
     _p4.set(p.x, p.y + up, p.z); _s4.set(p.s, sy, p.s); _q4.identity(); _m4.compose(_p4, _q4, _s4); crowdB.setMatrixAt(i, _m4);
     _p4.set(p.x, p.y + up + 1.43 * sy, p.z); _s4.set(p.s, p.s, p.s); _m4.compose(_p4, _q4, _s4); crowdH.setMatrixAt(i, _m4); crowdR.setMatrixAt(i, _m4);
@@ -376,7 +376,7 @@ const CAM = [
   { t: T.b11 - 0.05, tg: [7.5, 2.0, -9.0], d: 13.0, az: 4, el: 9, dn: -5.0 },
   { t: T.fortyA + 0.4, tg: [7.0, 1.8, -8.8], d: 14.5, az: 9, el: 10, dn: 2.6, mv: 1 },                          // forty facts beside you, forty charts behind you
   { t: T.maybe1 + 0.6, tg: [7.2, 1.5, -8.4], d: 16.5, az: 12, el: 12, dn: 9.5, mv: 1 },                         // sunset under the last card
-  { t: DUR + 0.4, tg: [7.2, 1.5, -8.4], d: 15.6, az: 9, el: 12, dn: 9.5 },
+  { t: DUR + 0.4, tg: [7.2, 1.5, -8.4], d: 14.4, az: 5, el: 12, dn: 9.5 },
 ];
 { const OV = QP.get('cam0'); if (OV) { const [x, y, z, d, az, el, dn] = OV.split(',').map(Number); Object.assign(CAM[0], { tg: [x, y, z], d, az, el, dn }); } }
 for (const k of CAM) if (k.dn != null) { const e = k.el * Math.PI / 180; k.up = Math.sin(e) - Math.cos(e) * Math.tan(e - k.dn * Math.PI / 180); }
