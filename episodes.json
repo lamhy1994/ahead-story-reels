@@ -2929,7 +2929,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-25",
-  "posted": null,
+  "posted": "2026-12-25",
   "format": "turn",
   "open": {
    "words": "record",
@@ -2939,6 +2939,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhXL-pvzFX7/",
+  "length_s": 46.7,
+  "wpm": 164,
+  "pointer": false,
+  "lesson": "That stock didn't find you. The board sent everyone. Before you trade a top mover, ask: who else did this list just send?",
+  "sources": [
+   "Ian Stewart, 'Monopoly Revisited', Scientific American, Oct 1996 (copy: abel.math.harvard.edu/archive/21b_fall_05/Articles/monopolyrevisited.pdf): 'players are almost twice as likely to occupy the Jail square (5.89 percent) as any other'; Illinois Avenue next at 3.18%; jail by the Go to Jail square, the cards and three doubles",
+   "Faisal Rashed, 'Oh, the Places You'll Go in Monopoly', Towards Data Science, 15 Sep 2020: Jail 'by a large margin the most commonly landed-on space', 0.0587",
+   "Tim Heng, 'Actuarial Monopoly', SOA Compact, 2012: 'Jail is the most frequently occupied square'; red and orange '1-2 rolls from the Jail square'",
+   "Plus Magazine (Cambridge), 'Monte Carlo Monopoly', 1 May 1999 (John Haigh): the orange squares 'the handiest squares to own, because of their proximity to the Jail square'; Stanford MS&E 220 report, 2008: with jail modelled, 'Orange had the highest probability of being landed on'",
+   "Barber, Huang, Odean & Schwarz, 'Attention-Induced Trading and Returns: Evidence from Robinhood Users', Journal of Finance 77(6), 3141-3190, 2022 (EconPapers abstract; working paper July 2021 read in full): 'Average 20-day abnormal returns are -4.7% for the top stocks purchased each day'; the Top Mover list (20 stocks, biggest absolute moves; buying jumps at its $300 million cut-off); 'about 35% of all net buying is in the top 10 stocks' (34.6% a day, Table 3; other retail 23.6%)",
+   "UC Davis, Karen Nikos-Rose, 5 Feb 2021 (updated 18 Oct 2021): 'the top stocks bought by Robinhood users fall by five percent over the next month'",
+   "odds.py: exact Markov chain of the classic board and cards (checked by a 2,000,000-turn simulation): Jail corner 6.2% of stops (1.95 times Illinois, 3.18%), the orange set 8.8% (the busiest colour set; red 8.7%), 7/18 = 38.9% of ordinary rolls from the corner stop on orange (37.2% for a prisoner on the long stay)"
+  ]
  }
 ]
