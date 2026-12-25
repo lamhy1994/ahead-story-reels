@@ -2999,7 +2999,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-26",
-  "posted": null,
+  "posted": "2026-12-26",
   "format": "turn",
   "open": {
    "words": "versus",
@@ -3009,6 +3009,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhY55yMhWUp/",
+  "length_s": 47.5,
+  "wpm": 157,
+  "pointer": false,
+  "lesson": "You weren't unlucky. You were the only real player. When a chat is cheering a coin, ask: who bought before the call?",
+  "sources": [
+   "UK Gambling Commission, 'Tourists scammed by rigged street gambling game' (last updated 30 Nov 2022, read 26 Dec 2026): 'the game is rigged and there is no actual chance to win'; a cup-and-ball game on Tower Bridge, two men charged under section 33 of the Gambling Act 2005",
+   "berlin.de, 'Avoiding Street Scammers and Con Artists' (last edited 4 Feb 2022): the ball is hidden under one of three boxes; 'One of the bystanders now places a bet... and wins'; the perpetrator 'lets the ball disappear - unnoticed by the outsider'; the victim 'has no chance to win and always loses'; associates watch for police",
+   "Jim Waterson, London Centric, 22 Nov 2024, 'Ice cream wars and illegal gambling: How Westminster Bridge became lawless': 'the man's accomplices form a circle around him and place dummy bets'; HowStuffWorks ('In many shell games, the ball isn't under any of the shells!'; shills win a couple of times first); Wikipedia, 'Shell game' (sleight of hand to move or hide the ball)",
+   "Xu & Livshits, 'The Anatomy of a Cryptocurrency Pump-and-Dump Scheme', USENIX Security 2019 (pp. 1609-1625; arXiv 1811.10109): 412 pump-and-dump activities organised in Telegram channels, 17 Jun 2018 - 26 Feb 2019; the admin buys before the announcement and sells 'pre-hoarded coins at an inflated price to other group members during a pump'; 'A few minutes (sometimes tens of seconds) after the pump starts, the coin price will reach its peak'; case study (BVB, 14 Nov 2018): top after 18 seconds, below the open price after three and a half minutes",
+   "Hamrick, Rouhi, Mukherjee, Feder, Gandal, Moore & Vasek, 'An examination of the cryptocurrency pump-and-dump ecosystem', Information Processing & Management 2021 (slides, UChicago BFI): 3,417 pump signals, Jan-Jun 2018; 'administrators/insiders of the schemes typically make purchases before the beginning time of the pump'"
+  ]
  }
 ]
