@@ -2987,5 +2987,28 @@
    "Tsai, Klayman & Hastie, 'Effects of amount of information on judgment accuracy and confidence', OBHDP 107(2), 2008, pp. 97-105 (abstract): 'when judges receive more information, their confidence increases more than their accuracy'",
    "Barber & Odean, 'Online Investors: Do the Slow Die First?', Review of Financial Studies 15(2), 2002, pp. 455-488 (abstract and paper read 25 Dec 2026): 1,607 investors who switched from phone-based to online trading in the 1990s; 'beating the market by more than 2% annually' before, 'lagging the market by more than 3% annually' after; 'trade more actively, more speculatively, and less profitably'; 'Online investors have access to vast quantities of information'; overconfidence 'augmented by self-attribution bias and the illusions of knowledge and control'"
   ]
+ },
+ {
+  "n": 97,
+  "slug": "097-neither-cup",
+  "title": "Neither Cup",
+  "event": "Evergreen turn (theme luck): the street cup-and-ball game on a bridge: everyone around you seems to be winning, but by the time you bet the ball is in the man's hand and the winners are his team; Britain's gambling regulator: 'the game is rigged and there is no actual chance to win' (UK Gambling Commission, 2022; Berlin's official tourist page: a bystander bets and wins, then the ball disappears unnoticed, so the victim 'always loses'; London Centric 2024: accomplices place dummy bets) -> buying a coin a chat group is pumping because everyone's posting wins: the organisers bought before the call and sell into the rush, and in 412 pumps the price topped out within minutes, sometimes seconds (Xu & Livshits, USENIX Security 2019).",
+  "story": "the cup-and-ball game on a bridge: left cup or right cup, everyone around you is winning, and the ball is under neither",
+  "angle": "buying a coin a chat group is pumping because everyone's posting wins: the people who called it bought first and sell into you; the top comes within minutes",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-26",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "versus",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
