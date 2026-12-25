@@ -80,22 +80,23 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 76 | Somebody Has to Win | turn | 45.9 | 250 | 16.8 | 36.7 | 27.4 | 48% | 1 | 0 | 0 | 151 |
 | 77 | The Green Zero | turn | 46.0 | 1142 | 35.1 | 76.2 | 26.6 | 73% | 7 | 0 | 0 | 143 |
 | 78 | Don't Wash It | turn | 47.9 | 149 | 10.1 | 21.0 | 30.5 | 31% | 0 | 0 | 0 | 159 |
-| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 143 |
-| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 135 |
-| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 127 |
-| 82 | Too Short to Tell | turn | 48.8 | 1148 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 119 |
-| 83 | The Award Curse | turn | 47.8 | 161 | 8.4 | 17.5 | 46.9 | 25% | 0 | 0 | 0 | 111 |
-| 84 | Sounds Like Winning | turn | 48.9 | 190 | 11.5 | 23.5 | 33.9 | 34% | 0 | 0 | 0 | 103 |
-| 85 | The Lucky Nine | turn | 48.6 | 1149 | 15.5 | 31.8 | 30.1 | 44% | 2 | 0 | 2 | 95 |
-| 86 | The Away Stand | turn | 46.3 | 819 | 16.0 | 34.5 | 30.8 | 46% | 5 | 0 | 1 | 71 |
-| 87 | It'll Even Out | turn | 47.9 | 216 | 13.5 | 28.2 | 32.8 | 40% | 0 | 0 | 0 | 63 |
-| 88 | Just in Case | turn | 47.3 | 113 | 9.0 | 18.9 | 40.0 | 27% | 1 | 0 | 0 | 55 |
-| 89 | Double Bust | turn | 48.5 | 1194 | 15.2 | 31.3 | 25.1 | 45% | 6 | 0 | 0 | 47 |
-| 90 | One Number | turn | 47.8 | 58 | 11.1 | 23.1 | 24.5 | 35% | 0 | 0 | 0 | 39 |
-| 91 | Bottom at Christmas | turn | 45.2 | 284 | 13.5 | 29.9 | 44.1 | 38% | 1 | 0 | 2 | 31 |
-| 92 | Jackpot Sold Here | turn | 48.2 | 289 | 14.6 | 30.2 | 40.5 | 40% | 0 | 0 | 0 | 23 (too new) |
-| 93 | The Treble Twenty | turn | 48.6 | 1112 | 24.9 | 51.1 | 34.6 | 57% | 7 | 0 | 1 | 15 (too new) |
-| 94 | Harder to Win | turn | 46.4 | 121 | 13.8 | 29.7 | 32.4 | 41% | 0 | 0 | 0 | 7 (too new) |
+| 79 | The Long Shot | turn | 45.8 | 177 | 14.2 | 31.0 | 35.7 | 41% | 0 | 0 | 0 | 151 |
+| 80 | Double or Nothing | turn | 48.0 | 176 | 12.9 | 26.9 | 41.9 | 36% | 0 | 0 | 0 | 143 |
+| 81 | The Hundred-Year Flood | turn | 46.9 | 151 | 10.1 | 21.6 | 36.0 | 31% | 0 | 0 | 0 | 135 |
+| 82 | Too Short to Tell | turn | 48.8 | 1148 | 13.2 | 27.0 | 28.9 | 39% | 8 | 0 | 1 | 127 |
+| 83 | The Award Curse | turn | 47.8 | 161 | 8.4 | 17.5 | 46.9 | 25% | 0 | 0 | 0 | 119 |
+| 84 | Sounds Like Winning | turn | 48.9 | 190 | 11.5 | 23.5 | 33.9 | 34% | 0 | 0 | 0 | 111 |
+| 85 | The Lucky Nine | turn | 48.6 | 1149 | 15.5 | 31.8 | 30.1 | 44% | 2 | 0 | 2 | 103 |
+| 86 | The Away Stand | turn | 46.3 | 819 | 16.0 | 34.5 | 30.8 | 46% | 5 | 0 | 1 | 79 |
+| 87 | It'll Even Out | turn | 47.9 | 216 | 13.5 | 28.2 | 32.8 | 40% | 0 | 0 | 0 | 71 |
+| 88 | Just in Case | turn | 47.3 | 113 | 9.0 | 18.9 | 40.0 | 27% | 1 | 0 | 0 | 63 |
+| 89 | Double Bust | turn | 48.5 | 1194 | 15.2 | 31.3 | 25.1 | 45% | 6 | 0 | 0 | 55 |
+| 90 | One Number | turn | 47.8 | 58 | 11.1 | 23.1 | 24.5 | 35% | 0 | 0 | 0 | 47 |
+| 91 | Bottom at Christmas | turn | 45.2 | 284 | 13.5 | 29.9 | 44.1 | 38% | 1 | 0 | 2 | 39 |
+| 92 | Jackpot Sold Here | turn | 48.2 | 291 | 14.5 | 30.1 | 40.6 | 40% | 0 | 0 | 0 | 31 |
+| 93 | The Treble Twenty | turn | 48.6 | 1188 | 24.5 | 50.3 | 34.6 | 57% | 7 | 0 | 1 | 23 (too new) |
+| 94 | Harder to Win | turn | 46.4 | 123 | 13.7 | 29.4 | 32.7 | 40% | 0 | 0 | 0 | 15 (too new) |
+| 95 | The Busiest Square | turn | 46.7 | 118 | 10.0 | 21.4 | 36.4 | 31% | 0 | 0 | 1 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -105,14 +106,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 61 | 14.0 | 29.7 | 33.4 | 40% | 177 | 178 | 4 | 24 |
+| turn | 62 | 14.0 | 29.7 | 33.5 | 40% | 179 | 178 | 4 | 24 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 25 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 25 Dec 2026 21:59 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -120,15 +121,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 62) | 67% | 40% | 26% | 19% | 12% | 16 s | 5.6% |
+| turn (average of 63) | 67% | 40% | 26% | 19% | 12% | 16 s | 5.6% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 91 Bottom at Christmas (turn, 45 s) | 56% | 38% | 27% | 20% | 14% | 19 s | 4.2% |
-| ep 92 Jackpot Sold Here (turn, 48 s) | 60% | 40% | 28% | 21% | 14% | 18 s | 4.3% |
-| ep 93 The Treble Twenty (turn, 49 s) | 65% | 57% | 51% | 46% | 40% | 49 s | 1.5% |
-| ep 94 Harder to Win (turn, 46 s) | 68% | 41% | 26% | 18% | 11% | 14 s | 5.4% |
+| ep 92 Jackpot Sold Here (turn, 48 s) | 59% | 40% | 28% | 21% | 13% | 18 s | 4.3% |
+| ep 93 The Treble Twenty (turn, 49 s) | 65% | 57% | 50% | 45% | 38% | 49 s | 1.6% |
+| ep 94 Harder to Win (turn, 46 s) | 67% | 40% | 26% | 18% | 11% | 14 s | 5.5% |
+| ep 95 The Busiest Square (turn, 47 s) | 64% | 31% | 16% | 10% | 5% | 10 s | 7.7% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |

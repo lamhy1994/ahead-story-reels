@@ -2954,5 +2954,28 @@
    "UC Davis, Karen Nikos-Rose, 5 Feb 2021 (updated 18 Oct 2021): 'the top stocks bought by Robinhood users fall by five percent over the next month'",
    "odds.py: exact Markov chain of the classic board and cards (checked by a 2,000,000-turn simulation): Jail corner 6.2% of stops (1.95 times Illinois, 3.18%), the orange set 8.8% (the busiest colour set; red 8.7%), 7/18 = 38.9% of ordinary rolls from the corner stop on orange (37.2% for a prisoner on the long stay)"
   ]
+ },
+ {
+  "n": 96,
+  "slug": "096-forty-facts",
+  "title": "Forty Facts",
+  "event": "Evergreen turn (theme luck): ten minutes before the race, more homework won't pick you more winners: eight experienced racing handicappers predicted the same 40 past races four times, with 5, 10, 20 and 40 facts per horse from a list of 88; their accuracy stayed the same while their confidence rose steadily, from well calibrated at five facts to overconfident (Slovic 1973, in Heuer, Psychology of Intelligence Analysis, CIA 1999, ch. 5; Tsai, Klayman & Hastie, OBHDP 2008: 'when judges receive more information, their confidence increases more than their accuracy') -> 1,607 investors who switched from phone-based to online trading traded more and went from beating the market by more than 2% a year to lagging it by more than 3% (Barber & Odean, Review of Financial Studies 2002: overconfidence augmented by the illusions of knowledge and control).",
+  "story": "ten minutes before the race, more homework won't pick you more winners: racing experts given forty facts per horse picked no more winners than with five, only more confidently",
+  "angle": "adding charts, news and data to every trade: more information raises your confidence, not your hit rate, and confidence is what you trade on; investors who went online with far more information traded more and fell from beating the market to trailing it",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-25",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "clock",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
