@@ -3056,5 +3056,28 @@
    "Diether, Malloy & Scherbina, 'Differences of Opinion and the Cross Section of Stock Returns', Journal of Finance 57(5), 2002, pp. 2113-2141 (abstract on EconPapers; working paper of 25 Oct 2001 read in full): US stocks 1983-2000, the highest fifth of analysts' forecast dispersion 'underperforms' the lowest fifth 'by 9.48% per year', equal-weighted; 'prices will reflect the optimistic view whenever investors with the lowest valuations do not trade'",
    "'What Drives the Dispersion Anomaly?' (AUT, July 2017): the same 9.48% per year, equal-weighted, for the 2002 paper; its own sample 1976-2014: 0.44% a month, tied to future profitability"
   ]
+ },
+ {
+  "n": 99,
+  "slug": "099-not-the-ball",
+  "title": "Not the Ball",
+  "event": "Evergreen turn (theme luck): in Spot the Ball the winning spot is not where the ball really was: a panel decides where it should be (The Guardian, 14 Jan 2015: two former players, Ian Callaghan and David Sadler, 'decide where the centre of the ball should be, and that's then marked with a pin'; Sportsmann's Spot the Ball rules: the Panel 'use their professional judgment'), and the £250,000 jackpot went unpaid from 2004 (The Guardian; AOL Money, 13 Jan 2015) -> calling a price 'wrong' because you know what the coin is worth: a price is what buyers guess other buyers will pay (Keynes's newspaper beauty contest, General Theory 1936, ch. 12); in lab markets where every trader was told the share's value, inexperienced traders still pushed prices to 2-3 times that value (Porter & Smith 2003 on Smith, Suchanek & Williams 1988).",
+  "story": "Spot the Ball: you put your cross where the ball really was, but the prize goes to the spot two former players decide on and mark with a pin; from 2004 the jackpot went ten years without a winner",
+  "angle": "calling a price wrong because you know what the coin is worth: a price is everyone's guess about everyone else's guess (Keynes's beauty contest); in lab markets where everyone knew the value, prices still went to two or three times it",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-26",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "command",
+   "text": "word",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]

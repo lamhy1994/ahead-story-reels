@@ -164,6 +164,7 @@ def v3_report(T):
     if wd == "versus" and not re.search(r"\b(or|versus|vs\.?|than)\b", s1.lower()): print("WARN: OPEN words is versus, but the first sentence does not name two sides (X or Y, X versus Y, more X than Y)")
     if wd == "quote" and not (re.match(r"[\"“‘']", s1.strip()) and re.search(r"\b(says?|said|asks?|asked|tells?|told|shouts?|yells?)\b", s1.lower())): print("WARN: OPEN words is quote, but the first sentence does not start with a quoted line and say who says it (\u201c...,\u201d says ...)")
     if wd == "record" and not re.search(r"\b(biggest|largest|most|longest|only|first|last|worst|best|ever|record|all-time|highest|lowest|richest|oldest|fastest)\b", s1.lower()): print("WARN: OPEN words is record, but the first sentence states no record (biggest, most, longest, only, first, worst, ever ...)")
+    if wd == "command" and not (re.match(r"(don['’]t|do not|never|stop|wait|keep|put|drop|hold|leave|pick|take|skip|walk|look|try|change|throw|count|watch|forget)\b", s1.strip().lower()) or s1.strip().endswith("!")): print("WARN: OPEN words is command, but the first sentence does not start with a command (Don't..., Never..., Stop..., Keep...) or end with !")
     # two rules for every episode from the hook study of 28 Nov 2026 (research/hook-study-2026-11-28.md, SKILL.md §3)
     first4 = " ".join(plain(x[0]) for x in S[:4]).lower()
     if not re.search(r"\byou(r|'re|’re|'d|’d|'ll|’ll|'ve|’ve)?\b", first4): print("WARN: no you or your in the first four sentences: by about 15 s one line must turn the story onto the viewer")
