@@ -3022,5 +3022,28 @@
    "Xu & Livshits, 'The Anatomy of a Cryptocurrency Pump-and-Dump Scheme', USENIX Security 2019 (pp. 1609-1625; arXiv 1811.10109): 412 pump-and-dump activities organised in Telegram channels, 17 Jun 2018 - 26 Feb 2019; the admin buys before the announcement and sells 'pre-hoarded coins at an inflated price to other group members during a pump'; 'A few minutes (sometimes tens of seconds) after the pump starts, the coin price will reach its peak'; case study (BVB, 14 Nov 2018): top after 18 seconds, below the open price after three and a half minutes",
    "Hamrick, Rouhi, Mukherjee, Feder, Gandal, Moore & Vasek, 'An examination of the cryptocurrency pump-and-dump ecosystem', Information Processing & Management 2021 (slides, UChicago BFI): 3,417 pump signals, Jan-Jun 2018; 'administrators/insiders of the schemes typically make purchases before the beginning time of the pump'"
   ]
+ },
+ {
+  "n": 98,
+  "slug": "098-highest-guess",
+  "title": "The Highest Guess",
+  "event": "Evergreen turn (theme luck): you win an auction and feel lucky, but the winner's curse says otherwise: when economists auctioned jars worth $8.00 to MBA students, the average guess was $5.13 and the average winning bid $10.01, so the winners lost $2.01 on average (Bazerman & Samuelson, Journal of Conflict Resolution 1983; NPR Planet Money 2025: 'the winner of an auction is the outlier') -> buying a coin the crowd is arguing about: the people who rate it highest buy and the rest stay out, so the price leans to the highest guesses; US shares that analysts disagreed on most earned 9.48% a year less than the ones they agreed on (Diether, Malloy & Scherbina, Journal of Finance 2002, 1983-2000).",
+  "story": "you win the auction and feel lucky: everyone guessed the jar's value too low, yet the winning bid was too high, because an auction picks the highest guess (the winner's curse)",
+  "angle": "buying a coin everyone is arguing about: the people who rate it highest buy and the rest stay out, so the price is the high guesses; the most disputed US shares earned about 9.5% a year less than the least disputed",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-26",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "wrong",
+   "text": "word",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
