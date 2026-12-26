@@ -3091,5 +3091,28 @@
    "Porter & Smith, 'Stock Market Bubbles in the Laboratory', Journal of Behavioral Finance 4(1), 2003 (reprint of 1994), on Smith, Suchanek & Williams, Econometrica 1988: the expected dividend ($0.24 a period over 15 periods) reported to all subjects; 'inexperienced traders produced high amplitude bubbles that are 2-3 times intrinsic value'; 'In nearly all cases, prices crash to fundamental value by period 15'",
    "Keynes, The General Theory (1936), ch. 12, quoted in Thaler, 'Keynes's \"Beauty Contest\"', Chicago Booth Review, 2 Sep 2015: newspaper competitions where the prize goes to the choice nearest the average preferences; 'anticipating what average opinion expects the average opinion to be'"
   ]
+ },
+ {
+  "n": 100,
+  "slug": "100-one-jam",
+  "title": "One Jam",
+  "event": "Evergreen turn (theme luck): one jam on a new road and you never drive it again, so you never find out it was faster: a bad first try ends the test, while a lucky first try keeps getting tested until it is found out (the hot stove effect: Denrell & March, Organization Science 2001; BeanFest: Fazio, Eiser & Shook, JPSP 2004, 'There is no feedback, and thus there can be no learning, if one chooses to avoid the object') -> dropping a trading strategy the first time it falls behind: a strategy that wins six trades in ten (equal-sized wins and losses) is behind at some point two times in three (odds.py: exact 2/3; 63% within 20 trades, 66% within 50), and 85% of the good ones you quit would have ended 50 trades ahead.",
+  "story": "a new road jams on your first day and you never take it again: even a road that is faster seven days in ten jams on day one three times in ten, and a road you have turned back from can never prove you wrong",
+  "angle": "dropping a strategy the first time it falls behind: one that wins six trades in ten is behind at some point two times in three, so quitting then throws the good ones away, while a bad one that starts lucky gets traded until it is found out",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-27",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "command",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
