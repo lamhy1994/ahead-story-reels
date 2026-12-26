@@ -3034,7 +3034,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-26",
-  "posted": null,
+  "posted": "2026-12-26",
   "format": "turn",
   "open": {
    "words": "wrong",
@@ -3044,6 +3044,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhZvggSNd0Z/",
+  "length_s": 46.7,
+  "wpm": 164,
+  "pointer": false,
+  "lesson": "You weren't lucky to get it. You were the highest guess. Before you buy what everyone's arguing about, ask: what does the lowest guess know?",
+  "sources": [
+   "Bazerman & Samuelson, 'I Won the Auction But Don't Want the Prize', Journal of Conflict Resolution 27(4), 1983, pp. 618-634 (read in full, JSTOR scan on a Princeton course page): 419 MBA students in 12 classes at Boston University, four sealed-bid auctions per class, jars and bags of coins or paper clips each worth $8.00; 'the average value estimate was $5.13'; 'The mean AWB for the 48 auctions was $10.01'; 'the average auction resulted in a loss of $2.01 to the winning bidder'; the curse grows with uncertainty and the number of bidders",
+   "NPR Planet Money, 'How to avoid \"The Winner's Curse\"' (URL dated 11 Nov 2025): 'in competitive auctions, the winner is often the one who makes a mistake and overpays'; 'the winner of an auction is the outlier. They're the ones who offered to pay the most.'",
+   "Diether, Malloy & Scherbina, 'Differences of Opinion and the Cross Section of Stock Returns', Journal of Finance 57(5), 2002, pp. 2113-2141 (abstract on EconPapers; working paper of 25 Oct 2001 read in full): US stocks 1983-2000, the highest fifth of analysts' forecast dispersion 'underperforms' the lowest fifth 'by 9.48% per year', equal-weighted; 'prices will reflect the optimistic view whenever investors with the lowest valuations do not trade'",
+   "'What Drives the Dispersion Anomaly?' (AUT, July 2017): the same 9.48% per year, equal-weighted, for the 2002 paper; its own sample 1976-2014: 0.44% a month, tied to future profitability"
+  ]
  }
 ]
