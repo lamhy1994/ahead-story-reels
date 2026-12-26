@@ -3068,7 +3068,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-26",
-  "posted": null,
+  "posted": "2026-12-26",
   "format": "turn",
   "open": {
    "words": "command",
@@ -3078,6 +3078,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhanbMohGIw/",
+  "length_s": 48.6,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "You were right about the coin. You were looking for the ball. Before you call a price wrong, ask: who's setting it?",
+  "sources": [
+   "The Guardian, Paula Cocozza, 'Spot the Ball: why has no jackpot been paid out for 10 years?', 14 Jan 2015 (read in inkl's copy; the Guardian page did not load here): players guess 'the whereabouts of a fictional ball determined by a miniconference between two former players' (Ian Callaghan and David Sadler), who 'decide where the centre of the ball should be, and that's then marked with a pin'; 'The correct position of the ball was last identified in 2004'; 'No jackpot has been paid out since'; jackpot £250,000; 'players have to second-guess Callaghan and Sadler's best guess'",
+   "AOL Money, 'Spot The Ball hasn't paid out jackpot in over 10 years', 13 Jan 2015: 'there hasn't been a £250,000 jackpot payout since 2004'; the top prize needs the exact centre of the ball",
+   "Sportsmann's Spot the Ball rules (Sportsmann Limited, hosted by Rangers FC, 2017): the Panel ('at least two experts') 'use their professional judgment to decide the position of the football'; the entry closest to the Panel's centre wins",
+   "Porter & Smith, 'Stock Market Bubbles in the Laboratory', Journal of Behavioral Finance 4(1), 2003 (reprint of 1994), on Smith, Suchanek & Williams, Econometrica 1988: the expected dividend ($0.24 a period over 15 periods) reported to all subjects; 'inexperienced traders produced high amplitude bubbles that are 2-3 times intrinsic value'; 'In nearly all cases, prices crash to fundamental value by period 15'",
+   "Keynes, The General Theory (1936), ch. 12, quoted in Thaler, 'Keynes's \"Beauty Contest\"', Chicago Booth Review, 2 Sep 2015: newspaper competitions where the prize goes to the choice nearest the average preferences; 'anticipating what average opinion expects the average opinion to be'"
+  ]
  }
 ]
