@@ -3103,7 +3103,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-27",
-  "posted": null,
+  "posted": "2026-12-27",
   "format": "turn",
   "open": {
    "words": "command",
@@ -3113,6 +3113,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dhbc5m1BhP3/",
+  "length_s": 48.2,
+  "wpm": 161,
+  "pointer": false,
+  "lesson": "Never a bad road. You met it on a bad day. Before you drop a strategy, count its trades.",
+  "sources": [
+   "Denrell & March, 'Adaptation as Information Restriction: The Hot Stove Effect', Organization Science 12(5), 523-538 (2001), abstract on IDEAS and EconPapers: learning is biased 'against alternatives that initially may appear to be worse than they actually are'; Denrell's own page: 'people tend to avoid activities they have had a negative experience of', and by avoiding them a false belief 'cannot be disconfirmed'",
+   "Fazio, Eiser & Shook, 'Attitude formation through exploration: Valence asymmetries', JPSP 87(3), 293-311 (2004): 'There is no feedback, and thus there can be no learning, if one chooses to avoid the object'; BeanFest, 88 students: bad beans classified right 77% of the time, good beans 61% (background, not said)",
+   "odds.py (own exact sums, checked by simulation): a road faster 7 days in 10 is slow on day one 3 times in 10; a strategy that wins 6 trades in 10, equal-sized wins and losses, independent trades, falls behind at some point with chance q/p = 2/3 (63.1% within 20 trades, 65.9% within 50); 85.5% of those quit the first time they fall behind would have ended 50 trades ahead; one that wins 4 in 10 always falls behind",
+   "Background, not said: Mark Twain, Following the Equator (1897), the cat on the hot stove-lid (UVA Mark Twain site); Strahilevitz, Odean & Barber, 'Once Burned, Twice Shy', Journal of Marketing Research 48, S102-S120 (2011): investors are reluctant to buy back stocks they sold for a loss; Larcom, Rauch & Willems, QJE 2017 (the 2014 Tube strike, about one in 20 commuters kept a new route)"
+  ]
  }
 ]
