@@ -3137,7 +3137,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-27",
-  "posted": null,
+  "posted": "2026-12-27",
   "format": "turn",
   "open": {
    "words": "clock",
@@ -3147,6 +3147,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhcVJZnofPg/",
+  "length_s": 43.8,
+  "wpm": 161,
+  "pointer": false,
+  "lesson": "Not bad luck. Just another pull tab. Before you trust a signal, ask how rare the real thing is.",
+  "sources": [
+   "Fisher F44 owner's manual, p. 19 (ManualsLib): target ID band 30-39, newer pull-tabs from beverage cans 'will register here. Many gold rings will also register here'; band 40-49, 'A few newer pull-tabs and many gold rings will also register here'",
+   "Fisher CZ-3D manual, p. 14 (manualsonline): 'the combination of size, shape and conductivity of a particular ring will almost always add up to a target that is electronically identical to either a piece of foil, pull tab or nickel'",
+   "Garrett AT Gold owner's manual (2011): 'small, thin pieces of metal cannot conduct electrical current as well as thicker pieces of metal'; its DISC 2 mode 'is not recommended for use in hunting for gold nuggets, gold jewelry'",
+   "odds.py (own exact sums, Bayes' rule, checked by simulation): an example signal right 9 times in 10 (fires on 9 real bottoms in 10 and on 1 ordinary dip in 10) with 1 dip in 20 the real bottom is right 9/28 = 32.1% of the time it fires, wrong 67.9%; per 20 dips it beeps 2.8 times, 0.9 of them real; 1 in 50: wrong 84.5%",
+   "Background, not said: Serious Detecting, 'Pull Tabs and Pop Tops: What Every Metal Detectorist Should Know' (20 May 2026: dig every signal); DetectorProspector forum, 'Gold And Aluminum' (Jan 2022: 'It's governed by size, not the metal')"
+  ]
  }
 ]
