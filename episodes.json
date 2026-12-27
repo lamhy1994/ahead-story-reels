@@ -3160,5 +3160,28 @@
    "odds.py (own exact sums, Bayes' rule, checked by simulation): an example signal right 9 times in 10 (fires on 9 real bottoms in 10 and on 1 ordinary dip in 10) with 1 dip in 20 the real bottom is right 9/28 = 32.1% of the time it fires, wrong 67.9%; per 20 dips it beeps 2.8 times, 0.9 of them real; 1 in 50: wrong 84.5%",
    "Background, not said: Serious Detecting, 'Pull Tabs and Pop Tops: What Every Metal Detectorist Should Know' (20 May 2026: dig every signal); DetectorProspector forum, 'Gold And Aluminum' (Jan 2022: 'It's governed by size, not the metal')"
   ]
+ },
+ {
+  "n": 102,
+  "slug": "102-wind-at-your-back",
+  "title": "Wind at Your Back",
+  "event": "Evergreen turn (theme luck): the longest drive in tournament golf, 515 yards, came from a 64-year-old (Mike Austin, 1974 U.S. National Seniors Open, Las Vegas; Sports Illustrated 2000, AP 2005) with a tailwind of about 25-27 mph on a flat 450-yard par 4 (the ball ran past the green) -> mistaking a rising market for skill: when the whole market rises, every buy gets a push; in an example month that rises a fifth, buying on random days and selling a week later wins about seven trades in ten, and with the same push the other way about three (odds.py).",
+  "story": "the longest drive in tournament golf (515 yards) was hit by a 64-year-old, with a wind of about 25 mph at his back on a 450-yard hole",
+  "angle": "calling yourself a good trader after winning in a rising market: the market is the wind, every buy gets a push; in an example month up a fifth, random buys win about 7 in 10, and with the push reversed about 3 in 10",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-27",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
