@@ -3125,5 +3125,28 @@
    "odds.py (own exact sums, checked by simulation): a road faster 7 days in 10 is slow on day one 3 times in 10; a strategy that wins 6 trades in 10, equal-sized wins and losses, independent trades, falls behind at some point with chance q/p = 2/3 (63.1% within 20 trades, 65.9% within 50); 85.5% of those quit the first time they fall behind would have ended 50 trades ahead; one that wins 4 in 10 always falls behind",
    "Background, not said: Mark Twain, Following the Equator (1897), the cat on the hot stove-lid (UVA Mark Twain site); Strahilevitz, Odean & Barber, 'Once Burned, Twice Shy', Journal of Marketing Research 48, S102-S120 (2011): investors are reluctant to buy back stocks they sold for a loss; Larcom, Rauch & Willems, QJE 2017 (the 2014 Tube strike, about one in 20 commuters kept a new route)"
   ]
+ },
+ {
+  "n": 101,
+  "slug": "101-two-beeps",
+  "title": "Two Beeps in Three",
+  "event": "Evergreen turn (theme luck): ten minutes of metal detecting on a beach and every beep is junk: to a detector a small gold ring and a can's pull tab can read the same (Fisher CZ-3D and F44 owner's manuals; Garrett AT Gold manual), and the sand holds far more junk than gold, so even a good detector beeps mostly for junk (base rates) -> trusting a trading signal that is right nine times in ten: when the thing it hunts is rare (say one dip in twenty is the real bottom), a signal that catches nine bottoms in ten and cries wolf on one dip in ten is wrong about two times in three when it fires (odds.py), and the rarer the target, the worse it gets.",
+  "story": "on the beach with a metal detector, every beep is junk: a gold ring and a can's pull tab read the same to the detector, and the sand holds far more tabs than rings, so even a good detector beeps mostly for junk",
+  "angle": "trusting a signal that is right nine times in ten: when the thing it hunts is rare (one dip in twenty is the real bottom), it is wrong about two times in three when it beeps, and the rarer the target, the worse it gets",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-27",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "clock",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
