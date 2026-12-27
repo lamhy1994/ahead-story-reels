@@ -3194,5 +3194,28 @@
    "Golf Monthly, '10 Incredible Golf World Records' (updated 21 Apr 2023): 'Longest Drive in competition - 515 yds', 64-year-old Mike Austin; 'left him 50 yards past the green on the 450-yard par 4'",
    "odds.py (own model, checked by simulation): a month that rises 20%, daily swing 3%, buy on a random day and sell a week later: wins 70.4% ('about seven in ten'); the same push reversed: 29.6% ('three')"
   ]
+ },
+ {
+  "n": 103,
+  "slug": "103-batted-once",
+  "title": "Batted Once",
+  "event": "Evergreen turn (theme luck): cricket's greatest batsman needed four runs in his last Test innings to average 100 and was out for 0 (Don Bradman, The Oval, 14 Aug 1948: 99.94 from 80 innings), yet two men have better Test averages because they batted only twice and once (Kurtis Patterson 144.00, Andy Ganteaume 112.00) -> trusting the top of a list of traders sorted by win rate: the fewer the trades, the wilder the win rate, so the shortest records rise to the top; a coin goes five for five one time in 32, and over a thousand flips it almost never beats 55% (odds.py).",
+  "story": "the best Test batting averages belong to men who batted once or twice, above Bradman's 99.94 from 80 innings (he needed four runs in his last innings to average 100 and was out for 0)",
+  "angle": "copying the trader at the top of a list sorted by win rate: small samples swing furthest (de Moivre's equation), so short records fill the top; five lucky coin flips are a perfect record one time in 32",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-28",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "climax",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
