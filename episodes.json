@@ -3206,7 +3206,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-28",
-  "posted": null,
+  "posted": "2026-12-28",
   "format": "turn",
   "open": {
    "words": "climax",
@@ -3216,6 +3216,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DheB0zaIFEH/",
+  "length_s": 45.3,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "Maybe the best record isn't the best trader. It's just the shortest. Before you copy a win rate: out of how many trades?",
+  "sources": [
+   "Wikipedia, 'Fifth Test, 1948 Ashes series': 'With 6,996 Test career runs, Bradman needed only four runs to average exactly 100 in Test cricket'; bowled by Hollies's second ball, a googly, for 0; ESPNcricinfo 'A whimper not a bang' and cricket.com.au ('bowled second ball by Eric Hollies'; 99.94)",
+   "ESPNcricinfo Bradman batting record: 52 Tests, 80 innings, 10 not outs, 6,996 runs, average 99.94; ICC Hall of Fame: 6,996 runs at 99.94",
+   "Wikipedia 'Kurtis Patterson' (30 and 114*, 144.00, 'the highest average of any Test batsman who has lost their wicket at least once') and Wisden ('the highest in cricket'); Wikipedia 'Andy Ganteaume' (one Test, 112, 'surpassed by Kurtis Patterson') and ESPNcricinfo ('eclipsed even Don Bradman')",
+   "Wainer, 'The Most Dangerous Equation', American Scientist 95 (May-June 2007): de Moivre's equation; the smallest counties and schools at both extremes; Evan Miller, 'How Not To Sort By Average Rating' (2009)",
+   "odds.py (exact, checked by simulation): five fair flips all heads 1 in 32; a coin past 55% over 1,000 trades 0.07%, about 1 in 1,400; lists of 1,000 no-edge traders sorted by win rate: 9.5 of the top 10 have under 10 trades"
+  ]
  }
 ]

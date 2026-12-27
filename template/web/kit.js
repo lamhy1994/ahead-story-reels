@@ -992,7 +992,7 @@ export function runner(o = {}) {
   });
   g.add(body);
   const legs = [-1, 1].map(s => { const p = new THREE.Group(); p.position.set(0, 0.95, s * 0.12);
-    p.add(part(b => { b.box(0.2, 0.3, 0.19, shorts, 0, -0.12, 0); b.box(0.14, 0.62, 0.14, skin, 0, -0.55, 0); b.box(0.3, 0.1, 0.15, shoe, 0.06, -0.9, 0); })); g.add(p); return p; });
+    p.add(part(b => { b.box(0.2, 0.3, 0.19, shorts, 0, -0.12, 0); b.box(0.14, 0.62, 0.14, o.legs ?? skin, 0, -0.55, 0); b.box(0.3, 0.1, 0.15, shoe, 0.06, -0.9, 0); })); g.add(p); return p; });
   const arms = [-1, 1].map(s => { const p = new THREE.Group(); p.position.set(0, 1.5, s * 0.29);
     p.add(part(b => { b.box(0.11, 0.32, 0.11, o.sleeve ?? skin, 0, -0.15, 0); b.box(0.3, 0.1, 0.1, skin, 0.12, -0.3, 0); b.ball(0.06, 0, skin, 0.27, -0.3, 0); })); g.add(p); return p; });
   g.userData = { body, legs, arms, pose(ph, amp = 0.7, lean = 0.1) {

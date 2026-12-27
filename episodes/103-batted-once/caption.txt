@@ -1,0 +1,5 @@
+Ever picked a trader to copy because the win rate looked perfect? Check how many trades are behind it.
+
+Cricket figures: ESPNcricinfo, Wikipedia and Wisden (no minimum innings). The coin odds are our own exact sums in odds.py. Not advice.
+
+#tradingpsychology #cricket #copytrading #probability #luck
