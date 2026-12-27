@@ -3172,7 +3172,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-27",
-  "posted": null,
+  "posted": "2026-12-27",
   "format": "turn",
   "open": {
    "words": "record",
@@ -3182,6 +3182,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhdNqGLpu25/",
+  "length_s": 44.8,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "You weren't that good. The wind was at your back. Before you call it skill, check what the whole market did.",
+  "sources": [
+   "Sports Illustrated Vault, 20 Nov 2000: 'Austin was 64 when he crushed his record drive'; 515 yards at the 1974 U.S. National Senior Open, Winterwood Golf Course, Las Vegas; 'listed in the Guinness Book of Sports Records as the longest hit in competition'; 'Austin estimates that he had a tailwind of about 25 mph'; 'a flat, 450-yard par-4 that was playing with the wind'",
+   "AP obituary (Golf Channel, 28 Nov 2005; The Star, 29 Nov 2005): '515-yard drive in 1974 stands as the longest ever in a professional golf tournament'; 'With help from a 27-mph tail wind, the ball ran well clear of the green 450 yards away'",
+   "Golf Monthly, '10 Incredible Golf World Records' (updated 21 Apr 2023): 'Longest Drive in competition - 515 yds', 64-year-old Mike Austin; 'left him 50 yards past the green on the 450-yard par 4'",
+   "odds.py (own model, checked by simulation): a month that rises 20%, daily swing 3%, buy on a random day and sell a week later: wins 70.4% ('about seven in ten'); the same push reversed: 29.6% ('three')"
+  ]
  }
 ]
