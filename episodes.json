@@ -3263,5 +3263,28 @@
    "Roland-Garros, 'Roger Federer's career in figures' (21 Sep 2022): 1,251 victories in 1,526 singles matches (82%), a cross-check of 'about 80%', not shown",
    "odds.py (exact, checked by simulation): a 54% trader (same-size wins and losses, no fees) is ahead after 100 trades 75.9% of the time and after 10 trades 47.8%; a model tennis match at 54% a point is won 85.9% (best of three), about 149 points"
   ]
+ },
+ {
+  "n": 105,
+  "slug": "105-the-biggest-swing",
+  "title": "The Biggest Swing",
+  "event": "Evergreen turn (theme luck): midnight at a roulette table, a stranger puts every chip on one number and wins thirty-five times his bet; on a single-zero wheel every standard bet loses the same on average, one chip in 37 (Scores and Stats, Brightside, the gambling-stats bookdown; odds.py), so his bet was not better, it only swung harder: over a night of 100 spins the table's biggest winner bet single numbers about 9 times in 10, and so did its biggest loser (odds.py). The same on a list of traders sorted by profit: 100 example traders with the same coin-flip odds, half at 2x and half at 20x, the top spot goes to a 20x trader almost every time and 3 in 4 of them lost more than half (odds.py); copying gets people to take more risk (Apesteguia, Oechssler & Weidenholzer, Management Science 2020)",
+  "story": "the biggest winner at a roulette table took the biggest swing: every bet on a single-zero wheel loses the same on average (one chip in 37), so a night's biggest winner, and its biggest loser, bet single numbers about 9 times in 10 (odds.py)",
+  "angle": "copying the trader at the top of a list sorted by profit: with the same odds, the top spot goes to the trader who took the most leverage, and most of those who took it lost (odds.py: 100 example traders, half at 20x, the top is 20x almost every time, 3 in 4 of the 20x lost more than half)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-28",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
