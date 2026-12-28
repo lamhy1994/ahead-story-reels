@@ -3241,7 +3241,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-28",
-  "posted": null,
+  "posted": "2026-12-28",
   "format": "turn",
   "open": {
    "words": "climax",
@@ -3251,6 +3251,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dhe6JzPhBqu/",
+  "length_s": 48.4,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "Maybe losing almost half isn't failing. It's what winning looks like. Before you quit: judge 100 trades, not the last 10.",
+  "sources": [
+   "Dartmouth, 'Roger Federer Holds Court at Dartmouth Commencement' (9 Jun 2024; also home.dartmouth.edu): 'In the 1,526 singles matches I played in my career, I won almost 80% of those matches'; 'he won only 54% of the points he played'",
+   "Fortune (Chloe Berger, 11 Jun 2024): 'won 80% of his 1,526 singles matches, but only 54% of all points'; Sports Illustrated (Madison Williams, 10 Jun 2024): 'won 80% of his matches but only won 54% of the points he played'",
+   "Roland-Garros, 'Roger Federer's career in figures' (21 Sep 2022): 1,251 victories in 1,526 singles matches (82%), a cross-check of 'about 80%', not shown",
+   "odds.py (exact, checked by simulation): a 54% trader (same-size wins and losses, no fees) is ahead after 100 trades 75.9% of the time and after 10 trades 47.8%; a model tennis match at 54% a point is won 85.9% (best of three), about 149 points"
+  ]
  }
 ]

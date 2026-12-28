@@ -984,7 +984,7 @@ export function runner(o = {}) {
   const part = fn => { const b = new GB(); fn(b); const m = new THREE.Mesh(b.geo(), mat); m.castShadow = true; return m; };
   const body = part(b => {
     b.cyl(0.25, 0.21, 0.6, 8, shirt, 0, 1.27, 0); b.cyl(0.23, 0.25, 0.22, 8, shorts, 0, 0.98, 0);          // shirt, shorts band
-    b.box(0.04, 0.24, 0.28, 0xFAF8F2, 0.225, 1.22, 0); b.box(0.045, 0.07, 0.16, 0x23262E, 0.232, 1.22, 0);   // race bib
+    if (!o.nobib) { b.box(0.04, 0.24, 0.28, 0xFAF8F2, 0.225, 1.22, 0); b.box(0.045, 0.07, 0.16, 0x23262E, 0.232, 1.22, 0); }   // race bib (o.nobib: none, e.g. tennis players)
     b.cyl(0.08, 0.09, 0.12, 6, skin, 0, 1.6, 0); b.ball(0.2, 1, skin, 0.01, 1.8, 0);                       // neck, head
     if (o.hair) b.ball(0.21, 1, o.hair, -0.04, 1.86, 0, 1, 0.7, 1.02);
     if (o.cap) { b.ball(0.215, 1, o.cap, -0.02, 1.88, 0, 1, 0.62, 1.04); b.box(0.2, 0.03, 0.26, o.cap, 0.19, 1.86, 0); }
