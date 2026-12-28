@@ -3298,5 +3298,28 @@
    "Apesteguia, Oechssler & Weidenholzer, 'Copy Trading', Management Science 66(12), 5608-5622, Dec 2020 (DOI 10.1287/mnsc.2019.3508; abstract on EconPapers, UPF, BSE): showing others' success raises risk taking, more so with the option to copy; 'copy trading leads to excessive risk taking'",
    "odds.py: every standard single-zero bet averages -1/37 (exact); a table of 4 on red and 4 on one number, 100 spins: biggest winner bets one number 91.9% of nights, biggest loser 94.6% (200,000 simulated nights); 100 example traders, coin-flip trades of 2%, 20 trades, no fees, half 2x and half 20x: the same average, a 20x trader on top 99.91% of months (exact), 74.8% of the 20x lost more than half"
   ]
+ },
+ {
+  "n": 106,
+  "slug": "106-chips-on-seven",
+  "title": "Chips on Seven",
+  "event": "Evergreen turn (theme luck): the dice are still in the air at a craps table and your chips are on seven, the one-roll 'any seven' bet: a seven comes once in six rolls but the bet pays only 4 to 1, so it keeps 16.67% of every dollar against 1.41% for the pass line, about twelve times as much (Palms, Scores and Stats, HowStuffWorks; odds.py). The same in trading at 100x: the fee is charged on the whole position, not on your stake (Kraken, BloFin, Phemex, Kalshi), so at an example fee of 0.05% each way a $100 stake at 100x pays $10 a round trip, a tenth of the stake, and ten trades' fees add up to the whole $100 (odds.py)",
+  "story": "your chips are on 'any seven' at a craps table while the dice are in the air: a seven comes once in six rolls but the bet pays only 4 to 1, so it keeps about 17 cents of every dollar, about twelve times the pass line's 1.41%",
+  "angle": "trading at 100x: the fee is charged on the whole position, not on your stake, so at an example 0.05% each way $100 at 100x pays $10 every round trip (a tenth of the stake) and ten trades' fees add up to the whole $100; a win on the bet feels like proof that it was a good bet",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-29",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "climax",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
