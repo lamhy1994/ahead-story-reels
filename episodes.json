@@ -3229,5 +3229,28 @@
    "Wainer, 'The Most Dangerous Equation', American Scientist 95 (May-June 2007): de Moivre's equation; the smallest counties and schools at both extremes; Evan Miller, 'How Not To Sort By Average Rating' (2009)",
    "odds.py (exact, checked by simulation): five fair flips all heads 1 in 32; a coin past 55% over 1,000 trades 0.07%, about 1 in 1,400; lists of 1,000 no-edge traders sorted by win rate: 9.5 of the top 10 have under 10 trades"
   ]
+ },
+ {
+  "n": 104,
+  "slug": "104-half-the-points",
+  "title": "Half the Points",
+  "event": "Evergreen turn (theme luck): match point in a tennis final, the ball clips the net tape and drops back on the champion's side; he loses the point and still wins the match. Even Roger Federer won only 54% of the points he played, yet about 80% of his 1,526 singles matches (his own figures, Dartmouth commencement speech, 9 Jun 2024): over a long match a small edge adds up",
+  "story": "a tennis champion loses almost half his points: Federer won only 54% of the points he played and about 80% of his matches (Dartmouth, 9 Jun 2024)",
+  "angle": "losing almost half your trades and quitting: an example trader who wins 54% of trades (same-size wins and losses, no fees) is ahead after 100 trades about three times in four and after 10 trades less than half the time (odds.py); up close, winning looks like losing almost half",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-28",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "climax",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
