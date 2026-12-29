@@ -22,7 +22,7 @@ S = [
 ]
 PARAS = [[0], [1], [2, 3], [4, 5], [6], [7, 8], [9], [10]]            # sentence indices spoken in one breath
 PAUSE = [0.22, 0.30, 0.22, 0.24, 0.26, 0.30, 0.45, 0.0]               # silence after each paragraph (s); longer before the last line
-TAIL = 2.9                                                            # seconds held after the last word (default 1.25): the last card needs time to be read
+TAIL = 3.6                                                            # seconds held after the last word (default 1.25): the last card's check line, then the pointer, each read once
 PARTS = {"hook": [0], "lock": [1, 2], "body1": [3, 4, 5, 6], "rehook": [7], "body2": [8], "lesson": [9, 10]}
 
 # Open and close loops (Keith, 11 Dec 2026, SKILL.md §0): for each sentence, what the viewer was wondering that it answers, and the
@@ -52,6 +52,9 @@ WORD = None
 LESSON_LABEL = "Maybe"
 LESSON = ["It was never the wrong line.", "You just never *stayed*."]
 LESSON_USE = "Before you switch: has it had enough trades to judge?"
+# The pointer card (Keith, 29 Dec 2026; SKILL.md §0, "The pointer card"): what the last card points to, behind the profile link.
+# Copy these two lines exactly as SKILL.md gives them this week; POINTER = None only when that paragraph says the card is off.
+POINTER = ("Run your own numbers", "tap @ahead.learn ↙ then the link")
 
 import re
 def plain(s): return re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s)

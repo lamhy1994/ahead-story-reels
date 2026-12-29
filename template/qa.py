@@ -24,7 +24,10 @@ fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w).astype(np.float32); d = np.a
 cuts = [round(i / 30, 2) for i in np.where(d > 45)[0]]; print("hard cuts:", cuts or "none")
 for b in range(240, len(fr), 240):
     nb = np.r_[d[b - 6:b - 1], d[b:b + 5]]
-    if d[b - 1] > max(nb.max() * 1.6, nb.mean() + 0.3): bad.append(f"segment join at {b/30:.1f}s jumps ({d[b-1]:.2f} vs {nb.max():.2f}); re-render the segments on both sides from the same code")
+    # In a calm stretch (the hold on the last card) the first frame of a segment is a keyframe, and that alone shows as a change of about 0.6
+    # where the frames around it change by 0.3 (measured on 30 Dec 2026: the same 24 frames rendered as one segment show 0.27 across the join).
+    # So a calm join needs a bigger jump before it counts; a busy one is judged as before.
+    if d[b - 1] > max(nb.max() * 1.6, nb.mean() + (0.7 if nb.max() < 0.8 else 0.3)): bad.append(f"segment join at {b/30:.1f}s jumps ({d[b-1]:.2f} vs {nb.max():.2f}); re-render the segments on both sides from the same code")
 # the opening comes from the hook lab (OPEN in script.py): what must be on the first frame (the Reel's cover) and how much must move in the first second
 try: OPEN = dict(getattr(script, "OPEN", None) or {})
 except Exception: OPEN = {}

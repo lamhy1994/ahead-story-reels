@@ -86,6 +86,8 @@ def build(voice, speed, lead=0.12, tail=1.25 + EXTRA):
     if big and op.get("beat2", "dark") != "event": T["big"] = {"value": big[0], "label": big[1] if len(big) > 1 else "", "when": big[2] if len(big) > 2 else "", "dir": big[3] if len(big) > 3 else ""}   # dir "down"/"up": red diving line or amber climbing (default: red when the value starts with a minus)
     les = getattr(script, "LESSON", None)         # the lesson card: 2 short lines (*word* = amber) + the check the viewer can use
     if les: T["lesson"] = {"lines": list(les), "use": getattr(script, "LESSON_USE", ""), "label": getattr(script, "LESSON_LABEL", "The lesson")}
+    pt = getattr(script, "POINTER", None)         # the pointer on the last card (SKILL.md §0, "The pointer card"): (big line, small line), or None for no pointer
+    if les and pt: T["lesson"]["point"] = [str(pt[0]), str(pt[1]) if len(pt) > 1 else ""]
     arm = getattr(script, "CTA_ARM", None); c = getattr(script, "CTA", None) or {}
     if arm: T["cta"] = {"arm": arm, "word": c.get("word", ""), "get": c.get("get", ""), "ask": c.get("ask", "")}
     parts = getattr(script, "PARTS", None)        # when each part starts and ends, and its sentence numbers (1-based, as in scene.js)
@@ -199,6 +201,16 @@ def v3_report(T):
     if TURN:
         # the "turn" format (Keith, 28 Nov 2026): an odd thing from ordinary life, a jump to trading, the logic that joins them, an ending that is felt. No CTA.
         if arm != "N": bad.append('FORMAT "turn" ends on its last line: CTA_ARM = "N" and no cta in PARTS')
+        # the pointer card (Keith, 29 Dec 2026: videos may point to the profile link, never name Bybit; SKILL.md §0, "The pointer card")
+        if not hasattr(script, "POINTER"): bad.append('no POINTER in script.py: the two lines SKILL.md §0 ("The pointer card") gives, or POINTER = None when that paragraph says the card is off')
+        else:
+            pt = getattr(script, "POINTER") or ()
+            ptx = " ".join(str(x) for x in pt)
+            if pt and (len(pt) != 2 or not all(isinstance(x, str) and x.strip() for x in pt)): bad.append("POINTER must be two short lines of text: (big line, small line)")
+            if len(str(pt[0]).split()) > 5 if pt else False: print(f"WARN: POINTER's big line has {len(str(pt[0]).split())} words; 5 at most, it is read in two seconds")
+            m = re.search(r"bybit|\bfree\b|\bprofits?\b|\bearn(s|ings)?\b|guarantee|\bbonus\b|sign.?up|\bUSDT\b|https?:|www\.|\.app\b|\.com\b", ptx, re.I)
+            if m: bad.append(f"POINTER must not name Bybit, promise anything or carry an address (\"{m.group(0)}\"): it says what is behind the profile link, in a few words")
+            if pt and float(getattr(script, "TAIL", 1.25)) < 3.4: bad.append(f"TAIL is {float(getattr(script, 'TAIL', 1.25)):.1f} s: with a pointer card the last card needs 3.4 to 3.8 s (the check line, then the pointer, each read once)")
         if Pt:
             lk = " ".join(plain(S[i][0]) for i in parts["lock"]).lower(); t0 = Pt["lock"]["s"]
             if not re.search(r"\b(trad(e|es|ing|er|ers)|money|invest(ing|or|ors)?|market|markets|crypto|stocks?|savings|stop-?loss(es)?|leverage|portfolio)\b", lk): print("WARN: turn format: the lock-in (sentences 2-3) does not jump to trading or money")

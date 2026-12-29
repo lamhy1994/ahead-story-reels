@@ -44,6 +44,7 @@ const T = {
   end: E(11),                                               // the last word ends here; the rest is the hold on the last card
 };
 T.h4 = T.but + 0.15; T.use = T.end + 0.3;
+if (TIM.lesson && TIM.lesson.point) T.point = T.use + 1.0;          // the pointer card: the amber foot of the last card opens 1 s after the check line (SKILL.md §0)
 T.wordOut = E(1) + 0.1;                                              // text: word -> the giant word lifts away when the first sentence ends
 const shAt = t => WRD ? SH0 * (1 - eio(seg(t, T.wordOut, T.wordOut + 0.45))) : SH0;
 window.T = T;
@@ -376,11 +377,13 @@ const DOT_T = [...SEQ].map((c, i) => T.strat + 0.2 + i * (T.l3 - 0.3 - T.strat -
 const milkEl = mk('strip two', '<div class="rw"><span>10 minutes · for milk</span><div class="d">' + '<i></i>'.repeat(10) + '</div></div><div class="rw"><span>10 trades · for a strategy</span><div class="d">' + '<i></i>'.repeat(10) + '</div></div><div class="f">gone after <b>3</b></div>');
 const mRows = [...milkEl.querySelectorAll('.d')].map(d => [...d.children]), mF = milkEl.querySelector('.f');
 const homeTag = mk('tag grey', 'the line you left · everyone’s home'), milkTag = mk('tag', 'milk');
-const LS = TIM.lesson, lcard = LS ? mk('lcard', `<div class="k">${LS.label || 'The lesson'}</div><div class="n"><span>${mark(LS.lines[0])}</span>\n<span>${mark(LS.lines[1] || '')}</span></div>` + (LS.use ? `<div class="u">${LS.use}</div>` : '')) : null, lUse = lcard ? lcard.querySelector('.u') : null, lL2 = lcard ? lcard.querySelectorAll('.n span')[1] : null;
+const LS = TIM.lesson, lcard = LS ? mk('lcard', `<div class="k">${LS.label || 'The lesson'}</div><div class="n"><span>${mark(LS.lines[0])}</span>\n<span>${mark(LS.lines[1] || '')}</span></div>` + (LS.use ? `<div class="u">${LS.use}</div>` : '') + (LS.point ? `<div class="p"><div><b>${LS.point[0]}</b><span>${LS.point[1]}</span></div></div>` : '')) : null, lUse = lcard ? lcard.querySelector('.u') : null, lL2 = lcard ? lcard.querySelectorAll('.n span')[1] : null, lPt = lcard ? lcard.querySelector('.p') : null;
+let PT_H = 0;                                                         // the pointer foot's full height, measured once the fonts are in
 function fitHook() {
   if (banEl) { const n = banEl.querySelector('.n'), w = n.offsetWidth; if (w > 980) n.style.fontSize = (72 * 980 / w).toFixed(1) + 'px'; }
   if (wrdEl) { const w = wrdEl.querySelector('.f').offsetWidth; if (w > 960) wrdEl.querySelectorAll('span').forEach(s => { s.style.fontSize = (210 * 960 / w).toFixed(1) + 'px'; }); }
-  if (lcard) { const n = lcard.querySelector('.n'); if (n.scrollWidth > 812) n.style.fontSize = (80 * 812 / n.scrollWidth).toFixed(1) + 'px'; if (lUse && lUse.scrollWidth > 812) lUse.style.fontSize = (38 * 812 / lUse.scrollWidth).toFixed(1) + 'px'; }
+  if (lcard) { const n = lcard.querySelector('.n'); if (n.scrollWidth > 812) n.style.fontSize = (80 * 812 / n.scrollWidth).toFixed(1) + 'px'; if (lUse && lUse.scrollWidth > 812) lUse.style.fontSize = (38 * 812 / lUse.scrollWidth).toFixed(1) + 'px';
+    if (lPt) { const b = lPt.querySelector('b'), sp = lPt.querySelector('span'); if (b.scrollWidth > 820) b.style.fontSize = (46 * 820 / b.scrollWidth).toFixed(1) + 'px'; if (sp.scrollWidth > 820) sp.style.fontSize = (31 * 820 / sp.scrollWidth).toFixed(1) + 'px'; PT_H = lPt.firstChild.offsetHeight; lPt.style.height = '0px'; } }
 }
 const foot = document.getElementById('foot');
 foot.textContent = 'Three equally fast lines: yours is the fastest 1 time in 3. Streak odds: exact, for a 60% win rate and independent trades.\nAn illustration of how chance works, not a trading rule. Not financial advice.';
@@ -425,7 +428,9 @@ function updateUI(t) {
   putW(milkTag, proj(y[0] + 1.12, y[1] + 2.12, y[2]), win(t, T.b10 + 0.6, T.but + 0.1, 0.2, 0.15), pop(t, T.b10 + 0.6), 915);
   // the end: the line you left has gone home; the last card
   { const p = proj(-4.2, 0.3, 0); place(homeTag, Math.min(800, Math.max(270, p[0])), Math.min(1560, Math.max(1150, p[1])), seg(t, T.b11 + 1.0, T.b11 + 1.3), pop(t, T.b11 + 1.0)); }
-  if (lcard) { lL2.style.opacity = seg(t, T.maybe2, T.maybe2 + 0.3).toFixed(3); const u = seg(t, T.use, T.use + 0.35); lUse.style.opacity = u.toFixed(3); lUse.style.transform = `translateY(${((1 - eo(u)) * 16).toFixed(1)}px)`; put(lcard, W / 2, 940, seg(t, T.maybe1, T.maybe1 + 0.3), pop(t, T.maybe1)); }
+  if (lcard) { lL2.style.opacity = seg(t, T.maybe2, T.maybe2 + 0.3).toFixed(3); const u = seg(t, T.use, T.use + 0.35); lUse.style.opacity = u.toFixed(3); lUse.style.transform = `translateY(${((1 - eo(u)) * 16).toFixed(1)}px)`;
+    if (lPt) { const q = eo(seg(t, T.point, T.point + 0.4)); lPt.style.height = (PT_H * q).toFixed(1) + 'px'; lPt.style.marginTop = (30 * q).toFixed(1) + 'px'; lPt.style.marginBottom = (-40 * q).toFixed(1) + 'px'; lPt.firstChild.style.opacity = seg(t, T.point + 0.12, T.point + 0.45).toFixed(3); }   // the pointer card: the amber foot opens under the check line
+    put(lcard, W / 2, 940, seg(t, T.maybe1, T.maybe1 + 0.3), pop(t, T.maybe1)); }
 }
 
 // ───────────────────────── one frame

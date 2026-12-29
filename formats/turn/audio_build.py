@@ -188,6 +188,7 @@ for to, l in CU["off"]: sfx(tick(700, 0.05, 0.8), to, 0.3 * l, db(-24)); sfx(bli
 sfx(noise_bed(DUR - T["b11"], 150, 700, 0.1, 0.6, 1.5), T["b11"], 0, db(-36)); cue("night", T["b11"])
 # the last card: a clear bell, a softer one for the second line, a small one for the check
 sfx(ding([587.3, 880, 1174.7], 1.6), T["maybe1"], 0, db(-23)); sfx(ding([523.3, 784], 1.4), T["maybe2"], 0, db(-25)); sfx(ding([784, 1174.7], 1.2), T["use"], 0, db(-27)); cue("last card", T["maybe1"])
+if T.get("point"): sfx(ding([880, 1318.5], 1.1), T["point"], 0, db(-26)); sfx(tick(2400, 0.03, 0.3), T["point"] + 0.02, 0, db(-30)); cue("pointer card", T["point"])   # the pointer card opens: one small bright note (SKILL.md §0)
 
 # ───────── mix: voice in the middle, bed ~14 dB under it, effects on top; the bed ducks a little under the voice
 vo, sr = sf.read("audio/vo_proc.wav"); assert sr == SR
