@@ -90,23 +90,24 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 86 | The Away Stand | turn | 46.3 | 819 | 16.0 | 34.5 | 30.8 | 46% | 5 | 0 | 1 | 159 |
 | 87 | It'll Even Out | turn | 47.9 | 216 | 13.5 | 28.2 | 32.8 | 40% | 0 | 0 | 0 | 151 |
 | 88 | Just in Case | turn | 47.3 | 113 | 9.0 | 18.9 | 40.0 | 27% | 1 | 0 | 0 | 143 |
-| 89 | Double Bust | turn | 48.5 | 1194 | 15.2 | 31.3 | 25.1 | 45% | 6 | 0 | 0 | 135 |
-| 90 | One Number | turn | 47.8 | 58 | 11.1 | 23.1 | 24.5 | 35% | 0 | 0 | 0 | 127 |
-| 91 | Bottom at Christmas | turn | 45.2 | 284 | 13.5 | 29.9 | 44.1 | 38% | 1 | 0 | 2 | 119 |
-| 92 | Jackpot Sold Here | turn | 48.2 | 291 | 14.5 | 30.1 | 40.6 | 40% | 0 | 0 | 0 | 111 |
-| 93 | The Treble Twenty | turn | 48.6 | 1196 | 24.4 | 50.2 | 34.8 | 56% | 7 | 0 | 1 | 103 |
-| 94 | Harder to Win | turn | 46.4 | 123 | 13.5 | 29.2 | 33.6 | 40% | 0 | 0 | 0 | 95 |
-| 95 | The Busiest Square | turn | 46.7 | 124 | 9.6 | 20.6 | 38.9 | 29% | 0 | 0 | 1 | 87 |
-| 96 | Forty Facts | turn | 48.6 | 150 | 13.0 | 26.7 | 39.8 | 37% | 0 | 0 | 0 | 79 |
-| 97 | Neither Cup | turn | 47.5 | 168 | 9.9 | 20.9 | 44.4 | 29% | 1 | 0 | 0 | 71 |
-| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 63 |
-| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 55 |
-| 100 | One Jam | turn | 48.2 | 114 | 8.2 | 16.9 | 27.5 | 25% | 0 | 0 | 0 | 47 |
-| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 39 |
-| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 31 |
-| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.7 | 27.4 | 48% | 7 | 0 | 1 | 23 (too new) |
-| 104 | Half the Points | turn | 48.4 | 130 | 13.1 | 27.1 | 33.0 | 38% | 0 | 0 | 0 | 15 (too new) |
-| 105 | The Biggest Swing | turn | 48.3 | 292 | 16.6 | 34.4 | 32.2 | 46% | 6 | 0 | 0 | 7 (too new) |
+| 89 | Double Bust | turn | 48.5 | 1194 | 15.2 | 31.3 | 25.1 | 45% | 6 | 0 | 0 | 143 |
+| 90 | One Number | turn | 47.8 | 58 | 11.1 | 23.1 | 24.5 | 35% | 0 | 0 | 0 | 135 |
+| 91 | Bottom at Christmas | turn | 45.2 | 284 | 13.5 | 29.9 | 44.1 | 38% | 1 | 0 | 2 | 127 |
+| 92 | Jackpot Sold Here | turn | 48.2 | 291 | 14.5 | 30.1 | 40.6 | 40% | 0 | 0 | 0 | 119 |
+| 93 | The Treble Twenty | turn | 48.6 | 1196 | 24.4 | 50.2 | 34.8 | 56% | 7 | 0 | 1 | 111 |
+| 94 | Harder to Win | turn | 46.4 | 123 | 13.5 | 29.2 | 33.6 | 40% | 0 | 0 | 0 | 103 |
+| 95 | The Busiest Square | turn | 46.7 | 124 | 9.5 | 20.4 | 38.9 | 29% | 0 | 0 | 1 | 95 |
+| 96 | Forty Facts | turn | 48.6 | 150 | 12.9 | 26.5 | 39.8 | 37% | 0 | 0 | 0 | 87 |
+| 97 | Neither Cup | turn | 47.5 | 168 | 9.9 | 20.9 | 44.4 | 29% | 1 | 0 | 0 | 79 |
+| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 71 |
+| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 63 |
+| 100 | One Jam | turn | 48.2 | 114 | 8.2 | 16.9 | 27.5 | 25% | 0 | 0 | 0 | 55 |
+| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 47 |
+| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 39 |
+| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.6 | 27.5 | 48% | 7 | 0 | 1 | 31 |
+| 104 | Half the Points | turn | 48.4 | 130 | 13.0 | 26.9 | 33.0 | 38% | 0 | 0 | 0 | 23 (too new) |
+| 105 | The Biggest Swing | turn | 48.3 | 336 | 15.9 | 33.0 | 33.7 | 44% | 6 | 0 | 0 | 15 (too new) |
+| 106 | Chips on Seven | turn | 47.3 | 218 | 15.6 | 33.0 | 33.8 | 44% | 0 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -116,14 +117,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 72 | 13.8 | 29.3 | 33.5 | 39% | 177 | 193 | 4 | 29 |
+| turn | 73 | 13.8 | 29.4 | 33.4 | 39% | 177 | 200 | 4 | 30 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 29 Dec 2026 05:53 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 29 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -131,15 +132,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 73) | 67% | 39% | 26% | 18% | 12% | 15 s | 5.8% |
+| turn (average of 74) | 67% | 39% | 26% | 18% | 12% | 15 s | 5.7% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 102 Wind at Your Back (turn, 45 s) | 69% | 37% | 21% | 14% | 8% | 12 s | 6.7% |
-| ep 103 Batted Once (turn, 45 s) | 73% | 48% | 33% | 25% | 17% | 18 s | 4.5% |
-| ep 104 Half the Points (turn, 48 s) | 67% | 38% | 24% | 16% | 9% | 13 s | 5.9% |
-| ep 105 The Biggest Swing (turn, 48 s) | 68% | 46% | 33% | 25% | 16% | 19 s | 4.2% |
+| ep 103 Batted Once (turn, 45 s) | 72% | 48% | 33% | 25% | 17% | 18 s | 4.4% |
+| ep 104 Half the Points (turn, 48 s) | 67% | 38% | 24% | 16% | 8% | 12 s | 6.0% |
+| ep 105 The Biggest Swing (turn, 48 s) | 66% | 44% | 31% | 23% | 15% | 18 s | 4.4% |
+| ep 106 Chips on Seven (turn, 47 s) | 66% | 44% | 31% | 23% | 15% | 18 s | 4.4% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
