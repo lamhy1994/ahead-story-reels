@@ -39,3 +39,20 @@ formats/wave/render/
 formats/wave/out/
 formats/wave/frames*/
 formats/wave/web/timing.js
+# Tutorials (formats/tutorial/TUTORIAL.md) and the kit: sources only. A tutorial folder is a working copy of the kit; git keeps
+# its script, the pulled pages and pictures (what the site said on the day), its sources and the upload's words.
+formats/tutorial/audio/
+formats/tutorial/render/
+formats/tutorial/out/
+formats/tutorial/frames*/
+formats/tutorial/web/data.js
+tutorials/*/audio/
+tutorials/*/render/
+tutorials/*/out/
+tutorials/*/frames*/
+tutorials/*/web/data.js
+tutorials/*/web/fonts/
+tutorials/*/web/index.html
+tutorials/*/*.py
+tutorials/*/*.sh
+!tutorials/*/script.py

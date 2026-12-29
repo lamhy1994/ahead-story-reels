@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Ahead tutorial</title>
+<!-- The film page of the tutorial format (TUTORIAL.md). 1920x1080, filmed frame by frame by template/render.mjs (VW=1920 VH=1080),
+     which calls window.renderAt(t). Nothing here animates by itself: every style is worked out from t, so a frame is the same
+     whenever it is drawn. Everything shown comes from data.js (written by tts_tut.py from script.py and pages.json).
+     ?thumb=1 draws the thumbnail instead (thumb.sh). The look is the Ahead site's: black, amber, Funnel Display and Funnel Sans,
+     and the site's own diagram styles (.dg-*), copied from its site.css on 30 Dec 2026. -->
+<style>
+@font-face{font-family:"Funnel Display";src:url("fonts/funnel-display-latin-wght.woff2") format("woff2");font-weight:300 800;font-style:normal}
+@font-face{font-family:"Funnel Sans";src:url("fonts/funnel-sans-latin-wght.woff2") format("woff2");font-weight:300 800;font-style:normal}
+:root{--bg:#000;--surface:#111113;--surface-2:#1c1c20;--line:#2a2a2f;--line-2:#44444c;--text:#f4f2ed;--muted:#a4a4ab;--amber:#ffb020;--on-amber:#181000;--amber-ink:#ffb020;
+  --display:"Funnel Display","Avenir Next","Segoe UI",system-ui,sans-serif;--body:"Funnel Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --dg-phone:#26262c;--dg-screen:#0c0c0e;--dg-b1:#34343b;--dg-b2:#1e1e23;--dg-hl:rgba(255,176,32,.16);--dg-tab:#9a9aa2;--dg-dim:rgba(0,0,0,.55)}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;color:var(--text);font-family:var(--body);-webkit-font-smoothing:antialiased}
+b{font-weight:700;color:#fff}
+/* the site's diagram styles */
+.dg,.picbox .p svg{display:block;width:100%;height:100%}
+.dg-ph{fill:var(--dg-phone)}.dg-scr{fill:var(--dg-screen)}.dg-b1{fill:var(--dg-b1)}.dg-b2,.dg-bar{fill:var(--dg-b2)}.dg-on{fill:var(--amber)}
+.dg-tab{font:500 9.5px var(--body);fill:var(--dg-tab);text-anchor:middle}.dg-tab-on{fill:var(--text);font-weight:700}
+.dg-hl,.dg-row{fill:var(--dg-hl);stroke:var(--amber);stroke-width:2.5}.dg-row2{fill:var(--dg-b2);stroke:var(--amber);stroke-width:2.5}
+.dg-btn{fill:var(--amber)}.dg-btn-t{font:700 11px var(--body);fill:var(--on-amber);text-anchor:middle}.dg-sm{font-size:10px}
+.dg-h1{font:700 17px var(--display);fill:var(--text)}.dg-h2{font:700 13px var(--display);fill:var(--text)}
+.dg-back{font:400 18px var(--body);fill:var(--muted)}.dg-sub{font:600 10px var(--body);fill:var(--muted);letter-spacing:.03em}
+.dg-stars{font:700 15px var(--body);fill:var(--text);letter-spacing:1px}.dg-coin{font:700 12px var(--body);fill:var(--text)}
+.dg-pick{font:600 10.5px var(--body);fill:var(--text)}.dg-chev{font:400 16px var(--body);fill:var(--muted)}
+.dg-max{font:700 10.5px var(--body);fill:var(--amber-ink);text-anchor:end}.dg-url{font:500 8px var(--body);fill:var(--muted)}
+.dg-tabw{font:700 9px var(--body);fill:var(--text)}.dg-qr-bg{fill:#fff;stroke:var(--line-2);stroke-width:1}.dg-qr{fill:#111}
+.dg-tiny{font:500 9px var(--body);fill:var(--muted)}.dg-tiny2{font:600 9.5px var(--body);fill:var(--text)}.dg-dim{fill:var(--dg-dim)}
+.dg-sheet{fill:var(--dg-screen)}.dg-swap{fill:none;stroke:var(--text);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.dg-mk-ring{fill:#fff}.dg-mk-dot{fill:#111}.dg-mk-n{font:700 12px var(--display);fill:#ffb020;text-anchor:middle}
+
+#glow{position:absolute;inset:0;background:radial-gradient(1200px 700px at 78% 8%,rgba(255,176,32,.07),transparent 60%),radial-gradient(900px 600px at 8% 100%,rgba(255,176,32,.045),transparent 60%)}
+#bar{position:absolute;left:0;top:0;width:1920px;height:92px;display:flex;align-items:center;gap:28px;padding:0 64px;border-bottom:1px solid var(--line)}
+#bar .brand{display:flex;align-items:center;gap:14px;font:700 34px/1 var(--display);letter-spacing:-.01em}
+#bar .brand svg{width:44px;height:44px}
+#chap{flex:1;font:500 28px/1 var(--body);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:26px;border-left:1px solid var(--line-2)}
+#chap i{font-style:normal;color:var(--amber);font-weight:700;margin-right:14px}
+#site{font:500 26px/1 var(--body);color:var(--muted)}
+#prog{position:absolute;left:0;top:89px;height:4px;width:1920px;background:transparent}
+#prog u{position:absolute;left:0;top:0;height:4px;background:var(--amber);display:block}
+#prog s{position:absolute;top:-4px;width:2px;height:12px;background:var(--line-2)}
+
+#scenes{position:absolute;left:0;top:92px;width:1920px;height:808px}
+.sc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;visibility:hidden}
+.panel{display:flex;align-items:center;gap:72px;width:1776px;padding:0}
+.picwrap{flex:none}
+.picbox{position:relative}
+.picbox .p{position:absolute;inset:0}
+.picbox .p > div{position:absolute;border-radius:18px;overflow:hidden}
+.picbox .p img{display:block;width:100%;height:100%;background:#fff}
+.picbox .p.img > div{border:1px solid var(--line-2);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.picbox.win{overflow:hidden;border-radius:30px;border:1px solid var(--line-2);background:var(--dg-phone)}
+.picbox.win .p > div{border-radius:0}
+.hl{position:absolute;pointer-events:none;border:6px solid var(--amber);box-shadow:0 0 0 2px rgba(0,0,0,.55),0 0 34px rgba(255,176,32,.55)}
+.hl.pt{border-radius:50%}.hl.bx{border-radius:20px}
+.hl2{position:absolute;pointer-events:none;border:5px solid var(--amber)}
+.hl2.pt{border-radius:50%}.hl2.bx{border-radius:24px}
+.note{margin-top:18px;font:400 22px/1.4 var(--body);color:var(--muted);max-width:960px}
+.side{flex:1;min-width:0}
+.label{display:inline-block;font:700 30px/1.15 var(--body);letter-spacing:.15em;text-transform:uppercase;color:var(--amber)}
+.codefield{display:inline-block;margin:22px 0 8px;padding:18px 44px 22px;border:2px solid var(--line-2);border-radius:28px;background:var(--surface);font:800 168px/1 var(--display);letter-spacing:.07em;color:#fff}
+.head{margin:0 0 30px;font:700 44px/1.14 var(--display);letter-spacing:-.005em;color:var(--muted)}
+/* the steps: a row of numbers, and the one step being said in large type (a phone shows this picture 4 cm high) */
+.stepper{display:flex;gap:18px;margin:0 0 30px}
+.stepper span{width:68px;height:68px;border-radius:50%;background:#111;color:var(--muted);box-shadow:0 0 0 2px var(--line-2);font:700 36px/68px var(--display);text-align:center}
+.stepper span.done{color:var(--amber);box-shadow:0 0 0 2px var(--amber)}
+.stepper span.on{background:var(--amber);color:var(--on-amber);box-shadow:0 0 0 8px rgba(255,176,32,.22)}
+.now{position:relative}
+.now p{position:absolute;left:0;top:0;width:100%;margin:0;font:500 64px/1.18 var(--body);letter-spacing:-.01em}
+.now p b{color:var(--amber)}
+.now p.intro{color:var(--text)}
+.lines{margin-top:30px;display:grid;gap:18px}
+.lines p{margin:0;font:500 46px/1.25 var(--body)}
+.side .lines p{padding-left:36px;position:relative}
+.side .lines p:before{content:"";position:absolute;left:0;top:.4em;width:16px;height:16px;border-radius:50%;background:var(--amber)}
+
+.cardbox{width:1560px;padding:54px 72px 50px;border:1px solid var(--line);border-radius:36px;background:var(--surface)}
+.cardbox .big{margin:24px 0 0;font:700 96px/1.06 var(--display);letter-spacing:-.015em}
+.cardbox .big.short{font-size:132px}.cardbox .big.long{font-size:74px}
+.cardbox .big b{color:var(--amber);font-weight:800}
+.cardbox.quote .big{font:600 70px/1.18 var(--display);padding-left:44px;border-left:10px solid var(--amber)}
+.rows{width:100%;margin-top:22px;border-collapse:separate;border-spacing:0 10px}
+.rows td{padding:15px 32px 17px;background:var(--surface-2);font:600 46px/1.12 var(--body)}
+.cardbox.hasrows{padding-top:46px;padding-bottom:42px}.cardbox.hasrows .big{font-size:84px;margin-top:18px}
+.rows td:first-child{border-radius:20px 0 0 20px}.rows td:last-child{border-radius:0 20px 20px 0;text-align:right;font:800 62px/1 var(--display);color:var(--amber);white-space:nowrap}
+.rows td i{display:block;margin-top:4px;font:500 30px/1.2 var(--body);font-style:normal;color:var(--muted)}
+.rows tr.on td{background:#2a2412}
+.cardbox .lines p{color:var(--text)}
+.src{margin-top:28px;font:400 24px/1.4 var(--body);color:var(--muted)}
+
+.endbox{text-align:center}
+.endbox .codefield{font-size:230px;padding:22px 64px 30px;margin:26px 0 30px}
+.endbox .lines p{font:500 52px/1.3 var(--body)}
+.endbox .fine{margin:34px auto 0;max-width:1400px;font:400 25px/1.45 var(--body);color:var(--muted)}
+
+#cap{position:absolute;left:160px;top:912px;width:1600px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font:600 56px/1.2 var(--body);letter-spacing:-.005em}
+#cap span{color:rgba(255,255,255,.46)}#cap span.d{color:#fff}#cap span.c{color:var(--amber)}
+
+#thumb{display:none;position:absolute;inset:0}
+body.thumb #bar,body.thumb #scenes,body.thumb #cap,body.thumb #prog{display:none}
+body.thumb #thumb{display:block}
+#thumb .tt{position:absolute;left:96px;top:250px;width:980px;font:800 196px/.95 var(--display);letter-spacing:-.02em;text-transform:uppercase}
+#thumb .tt em{font-style:normal;color:var(--amber)}
+#thumb .tb{position:absolute;left:100px;top:96px;display:flex;align-items:center;gap:20px;font:700 60px/1 var(--display)}
+#thumb .tb svg{width:78px;height:78px}
+#thumb .tp{position:absolute;left:1060px;top:110px;width:780px;height:860px}
+#thumb .tp .picbox{transform:rotate(-3deg);transform-origin:50% 50%}
+#thumb .hl{border-width:14px}
+</style></head>
+<body>
+<div id="glow"></div>
+<div id="bar"><div class="brand"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#ffb020"/><path fill="#000" fill-rule="evenodd" d="M16 8 23 24h-3.4l-1.2-3h-4.8l-1.2 3H9L16 8Zm0 6.4-1.3 3.6h2.6L16 14.4Z"/></svg><span>Ahead</span></div><div id="chap"></div><div id="site">aheadlearn.app</div></div>
+<div id="prog"><u></u></div>
+<div id="scenes"></div>
+<div id="cap"></div>
+<div id="thumb"><div class="tb"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#ffb020"/><path fill="#000" fill-rule="evenodd" d="M16 8 23 24h-3.4l-1.2-3h-4.8l-1.2 3H9L16 8Zm0 6.4-1.3 3.6h2.6L16 14.4Z"/></svg><span>Ahead</span></div><div class="tt"></div><div class="tp"></div></div>
+<script src="data.js"></script>
+<script>
+'use strict';
+const T = window.TIMING, SC = T.scenes, PICS = window.PICS, META = window.META;
+const DUR = T.duration + 1.25; window.DUR = DUR;
+const seg = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+const eo = x => 1 - Math.pow(1 - x, 3);
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const scenesEl = document.getElementById('scenes');
+
+// ---- a picture box: one or more pictures stacked, each fitted inside the box, with a highlight that can sit on a marker.
+// A tall picture (a phone screen) is not shrunk to fit: it fills the box's width and the box is a window on it that slides to
+// the mark being talked about, so that the labels on the phone stay large enough to read.
+function picBox(keys, maxW, maxH, marks) {
+  const k0 = PICS[keys[0]], tall0 = k0.h / k0.w > 1.5; let W, H;
+  if (tall0) { W = Math.min(maxW, 600); H = maxH; } else { const a = k0.w / k0.h; W = maxW; H = W / a; if (H > maxH) { H = maxH; W = H * a; } }
+  const box = el('div', 'picbox' + (tall0 ? ' win' : '')); box.style.width = W + 'px'; box.style.height = H + 'px';
+  const rect = {}, layer = {};
+  keys.forEach(key => {
+    const P = PICS[key], tall = tall0 && P.h / P.w > 1.5, s = tall ? W / P.w : Math.min(W / P.w, H / P.h), w = P.w * s, h = P.h * s, x = (W - w) / 2, y = tall ? 0 : (H - h) / 2;
+    const p = el('div', 'p ' + (P.kind === 'svg' ? 'svg' : 'img')), inner = el('div');
+    inner.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+    inner.innerHTML = P.kind === 'svg' ? P.svg : `<img src="${P.src}" alt="">`;
+    p.appendChild(inner); box.appendChild(p); layer[key] = p; rect[key] = { x, y, w, h, el: inner, max: tall ? Math.max(0, h - H) : 0, o: 0 };
+  });
+  const hl = el('div', 'hl'), hl2 = el('div', 'hl2'); box.appendChild(hl2); box.appendChild(hl);
+  const mark = (key, name) => (name && ((marks && marks[name]) || (PICS[key].marks || {})[name])) || null;
+  // how far a tall picture is slid up so that the mark sits a little above the middle of the window
+  function off(key, name) { const r = rect[key], m = mark(key, name); if (!r.max || !m) return 0; return Math.max(0, Math.min(r.max, (m.length === 4 ? (m[1] + m[3]) / 2 : m[1]) * r.h - 0.42 * H)); }
+  // where a mark sits, in box pixels: a point [x, y] or a box [x0, y0, x1, y1], as fractions of the picture
+  function spot(key, name) {
+    const m = mark(key, name); if (!m) return null; const r = rect[key], y0 = r.y - r.o;
+    if (m.length === 4) return { bx: true, x: r.x + m[0] * r.w - 10, y: y0 + m[1] * r.h - 10, w: (m[2] - m[0]) * r.w + 20, h: (m[3] - m[1]) * r.h + 20 };
+    const rad = (PICS[key].kind === 'svg' ? 19 / PICS[key].w : 0.062) * r.w;
+    return { bx: false, x: r.x + m[0] * r.w - rad, y: y0 + m[1] * r.h - rad, w: rad * 2, h: rad * 2 };
+  }
+  // show picture `key` (mixing from `prev` by `mix`), highlight mark `name` with a pulse of phase `ph` (0..1) and strength `on`;
+  // `prevName` and `slide` (0..1) move a tall picture from the last mark to this one
+  function draw(key, prev, mix, name, on, ph, prevName, slide) {
+    for (const k in layer) {
+      layer[k].style.opacity = k === key ? (prev && prev !== key ? mix : 1) : (k === prev ? 1 - mix : 0);
+      let o = k === key ? off(key, name) : k === prev ? off(prev, prevName) : 0;
+      if (k === key && prev === key) { const o0 = off(key, prevName); o = o0 + (o - o0) * (slide == null ? 1 : slide); }
+      rect[k].o = o; rect[k].el.style.top = (rect[k].y - o) + 'px';
+    }
+    const s = name ? spot(key, name) : null;
+    if (!s || on <= 0) { hl.style.opacity = 0; hl2.style.opacity = 0; return; }
+    hl.className = 'hl ' + (s.bx ? 'bx' : 'pt'); hl2.className = 'hl2 ' + (s.bx ? 'bx' : 'pt');
+    hl.style.cssText = `left:${s.x}px;top:${s.y}px;width:${s.w}px;height:${s.h}px;opacity:${on}`;
+    const g = (s.bx ? 26 : 30) * ph;
+    hl2.style.cssText = `left:${s.x - g}px;top:${s.y - g}px;width:${s.w + 2 * g}px;height:${s.h + 2 * g}px;opacity:${on * 0.75 * (1 - ph)}`;
+  }
+  return { box, draw, W, H };
+}
+// shrink a block's type until it fits its height
+function fit(node, maxH, props) {
+  for (let k = 0; k < 14 && node.scrollHeight > maxH; k++) node.querySelectorAll(props).forEach(e => { e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * 0.94) + 'px'; });
+}
+
+// ---- build every scene once
+SC.forEach((d, i) => {
+  const s = el('section', 'sc ' + d.kind); d.el = s; d.beat = k => d.bt[Math.max(0, Math.min(d.bt.length - 1, k))][0];
+  if (d.kind === 'pic') {
+    const keys = [...new Set([d.pic, ...(d.steps || []).map(x => x.pic)].filter(Boolean))];
+    const pb = picBox(keys, 960, d.note ? 630 : 700, d.marks); d.pb = pb;
+    const panel = el('div', 'panel'), wrap = el('div', 'picwrap'), side = el('div', 'side');
+    wrap.appendChild(pb.box); if (d.note) { const n = el('div', 'note', d.note); n.style.maxWidth = Math.max(pb.W, 620) + 'px'; wrap.appendChild(n); }
+    if (d.label) side.appendChild(el('div', 'label', d.label));
+    if (d.big) { side.appendChild(el('br')); side.appendChild(el('div', 'codefield', d.big)); }
+    if (d.head) side.appendChild(el('h2', 'head', d.head));
+    if (d.steps) {
+      const row = el('div', 'stepper'), now = el('div', 'now'); d.now = now;
+      if (d.intro) { d.introEl = el('p', 'intro', d.intro); now.appendChild(d.introEl); }
+      d.steps.forEach(st => { st.dot = el('span', '', st.n); row.appendChild(st.dot); st.el = el('p', '', st.html); now.appendChild(st.el); });
+      side.appendChild(row); side.appendChild(now);
+    } else if (d.intro) side.appendChild(el('p', 'intro', d.intro));
+    if (d.lines) { const L = el('div', 'lines'); d.lines.forEach(l => { l.el = el('p', '', l.html); L.appendChild(l.el); }); side.appendChild(L); }
+    panel.appendChild(wrap); panel.appendChild(side); s.appendChild(panel); d.side = side;
+    // the pictures over time: [time, key, marker]
+    const seq = [[d.t0 - 1, d.pic || keys[0], null]];
+    (d.focus || []).forEach(f => seq.push([d.beat(f[0]), seq[seq.length - 1][1], f[1]]));
+    (d.steps || []).forEach(st => seq.push([d.beat(st.at), st.pic || d.pic || keys[0], st.n]));
+    seq.sort((a, b) => a[0] - b[0]); d.seq = seq;
+  } else if (d.kind === 'card') {
+    const c = el('div', 'cardbox' + (d.quote ? ' quote' : '') + (d.rows ? ' hasrows' : ''));
+    if (d.label) c.appendChild(el('div', 'label', d.label));
+    if (d.big) { const n = d.big.replace(/<[^>]+>/g, '').length; c.appendChild(el('div', 'big' + (d.quote ? '' : n <= 30 ? ' short' : n > 64 ? ' long' : ''), d.big)); }
+    if (d.rows) { const tb = el('table', 'rows'); d.rows.forEach(r => { r.el = el('tr', '', `<td>${r.c[0]}<i>${r.c[1]}</i></td><td>${r.c[2]}</td>`); tb.appendChild(r.el); }); c.appendChild(tb); }
+    if (d.lines) { const L = el('div', 'lines'); d.lines.forEach(l => { l.el = el('p', '', l.html); L.appendChild(l.el); }); c.appendChild(L); }
+    if (d.src) c.appendChild(el('div', 'src', d.src));
+    s.appendChild(c); d.card = c;
+  } else {
+    const c = el('div', 'endbox');
+    if (d.label) c.appendChild(el('div', 'label', d.label));
+    c.appendChild(el('br')); c.appendChild(el('div', 'codefield', d.code || META.code));
+    const L = el('div', 'lines'); (d.lines || []).forEach(l => L.appendChild(el('p', '', typeof l === 'string' ? l : l.html))); c.appendChild(L);
+    if (d.fine) c.appendChild(el('div', 'fine', d.fine));
+    s.appendChild(c);
+  }
+  scenesEl.appendChild(s);
+});
+
+// ---- captions: each beat's words in chunks of a few words
+const CH = [];
+T.sentences.forEach((sen, si) => {
+  const ws = T.words.filter(w => w.si === si + 1); let cur = [];
+  ws.forEach((w, k) => {
+    cur.push(w); const last = k === ws.length - 1, punct = /[,.;:?!]$/.test(w.t), num = /^\d/.test(w.t) && !last && /^\d/.test(ws[k + 1].t);
+    if (last || (!num && (cur.length >= 8 || (punct && cur.length >= 4 && ws.length - k - 1 >= 3)))) { CH.push({ ws: cur, s: cur[0].s, e: sen.e }); cur = []; }
+  });
+});
+CH.forEach((c, k) => { c.e = k + 1 < CH.length ? Math.min(CH[k + 1].s, c.ws[c.ws.length - 1].e + 0.9) : c.ws[c.ws.length - 1].e + 0.6; });
+const capEl = document.getElementById('cap'); let capShown = -2;
+// ---- the bar
+const chapters = SC.filter(d => d.chapter).map(d => ({ t: d.t0, name: d.chapter }));
+const chapEl = document.getElementById('chap'), progU = document.querySelector('#prog u'), prog = document.getElementById('prog');
+chapters.slice(1).forEach(c => { const tick = el('s'); tick.style.left = (c.t / DUR * 1920) + 'px'; prog.appendChild(tick); });
+let chapShown = -1;
+
+function drawScene(d, t) {
+  const k = d.bt.reduce((a, b, j) => (b[0] <= t + 0.02 ? j : a), -1);              // the beat being spoken (-1 before the first)
+  if (d.kind === 'pic') {
+    let j = 0; d.seq.forEach((q, n) => { if (q[0] <= t) j = n; });
+    const cur = d.seq[j], prev = j > 0 ? d.seq[j - 1] : null, since = t - cur[0];
+    const zoom = 1 + 0.02 * seg(t, d.t0, d.t1);
+    if (!d.pb.box.classList.contains('win')) d.pb.box.style.transform = `scale(${zoom})`;
+    d.pb.draw(cur[1], prev ? prev[1] : null, eo(seg(since, 0, 0.32)), cur[2], cur[2] ? eo(seg(since, 0.05, 0.3)) : 0, (Math.max(0, since - 0.15) % 1.5) / 1.5, prev ? prev[2] : null, eo(seg(since, 0, 0.6)));
+    if (d.steps) {
+      let act = -1; d.steps.forEach((st, n) => { if (t >= d.beat(st.at)) act = n; });
+      d.steps.forEach((st, n) => {
+        const ts = d.beat(st.at), te = n + 1 < d.steps.length ? d.beat(d.steps[n + 1].at) : 1e9;
+        const a = eo(seg(t, ts - 0.02, ts + 0.28)) * (1 - seg(t, te - 0.22, te - 0.04));
+        st.el.style.opacity = a; st.el.style.transform = `translateY(${(1 - eo(seg(t, ts - 0.02, ts + 0.28))) * 18}px)`;
+        st.dot.className = n === act ? 'on' : n < act ? 'done' : '';
+      });
+      if (d.introEl) d.introEl.style.opacity = 1 - seg(t, d.beat(d.steps[0].at) - 0.22, d.beat(d.steps[0].at) - 0.04);
+    }
+    (d.lines || []).forEach(l => { const a = eo(seg(t, d.beat(l.at) - 0.02, d.beat(l.at) + 0.3)); l.el.style.opacity = a; l.el.style.transform = `translateY(${(1 - a) * 14}px)`; });
+  } else if (d.kind === 'card') {
+    (d.rows || []).forEach(r => { const ts = d.beat(r.at), a = eo(seg(t, ts - 0.02, ts + 0.3)); r.el.style.opacity = 0.16 + 0.84 * a; r.el.className = (k === r.at) ? 'on' : ''; });
+    (d.lines || []).forEach(l => { const a = eo(seg(t, d.beat(l.at) - 0.02, d.beat(l.at) + 0.3)); l.el.style.opacity = a; l.el.style.transform = `translateY(${(1 - a) * 14}px)`; });
+  }
+}
+window.renderAt = function (t) {
+  SC.forEach((d, i) => {
+    const a = i === 0 ? 1 : eo(seg(t, d.t0 - 0.04, d.t0 + 0.3)), o = i === SC.length - 1 ? 0 : seg(t, d.t1 - 0.26, d.t1 - 0.05), v = Math.min(a, 1 - o);
+    if (v <= 0.001) { d.el.style.visibility = 'hidden'; return; }
+    d.el.style.visibility = 'visible'; d.el.style.opacity = v; d.el.style.transform = `translateY(${(1 - a) * 26}px)`;
+    drawScene(d, t);
+  });
+  // captions
+  let ci = -1; for (let k = 0; k < CH.length; k++) if (t >= CH[k].s - 0.06 && t < CH[k].e) ci = k;
+  if (ci !== capShown) { capShown = ci; capEl.innerHTML = ci < 0 ? '' : '<div>' + CH[ci].ws.map(w => `<span>${w.t}</span>`).join(' ') + '</div>'; }
+  if (ci >= 0) { const sp = capEl.querySelectorAll('span'); CH[ci].ws.forEach((w, k) => { sp[k].className = t >= w.e ? 'd' : t >= w.s - 0.03 ? 'c' : ''; }); }
+  // chapter and progress
+  let hi = 0; chapters.forEach((c, k) => { if (t >= c.t - 0.02) hi = k; });
+  if (hi !== chapShown) { chapShown = hi; chapEl.innerHTML = `<i>${hi + 1}/${chapters.length}</i>${chapters[hi].name}`; }
+  chapEl.style.opacity = 0.35 + 0.65 * seg(t, chapters[hi].t, chapters[hi].t + 0.35) + (hi === 0 ? 1 : 0);
+  progU.style.width = (Math.min(1, t / DUR) * 1920) + 'px';
+};
+
+// ---- the thumbnail (?thumb=1): three words at most, the picture, the mark on what matters
+function buildThumb() {
+  document.body.classList.add('thumb'); const th = META.thumb || {};
+  document.querySelector('#thumb .tt').innerHTML = (th.text || '').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  if (th.pic && PICS[th.pic]) { const pb = picBox([th.pic], 780, 860, th.marks); const tp = document.querySelector('#thumb .tp'); pb.box.style.margin = ((860 - pb.H) / 2) + 'px auto 0'; tp.appendChild(pb.box); pb.draw(th.pic, null, 1, th.focus || null, 1, 0.4); }
+}
+const params = new URLSearchParams(location.search);
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => Promise.all([...document.images].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; })))).then(() => {
+  SC.forEach(d => {
+    d.el.style.visibility = 'visible';
+    if (d.kind === 'pic') {
+      const size = () => { if (d.now) d.now.style.height = Math.max(...[...d.now.children].map(c => c.offsetHeight)) + 'px'; };
+      size(); for (let k = 0; k < 12 && d.side.scrollHeight > 700; k++) { d.side.querySelectorAll('.now p, .lines p').forEach(e => { e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * 0.94) + 'px'; }); size(); }
+    }
+    if (d.kind === 'card') fit(d.card, 770, '.big, .rows td, .lines p');
+    d.el.style.visibility = 'hidden';
+  });
+  if (params.get('thumb')) buildThumb();
+  window.renderAt(0); window.__ready = true;
+});
+</script></body></html>

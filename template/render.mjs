@@ -10,7 +10,7 @@ await new Promise(r => srv.listen(0, '127.0.0.1', r));
 const port = srv.address().port;
 const [mode, a1, a2, a3] = process.argv.slice(2);
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true, args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--enable-webgl', '--disable-dev-shm-usage', '--hide-scrollbars', '--font-render-hinting=none'] });
-const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+const page = await browser.newPage({ viewport: { width: Number(process.env.VW ?? 1080), height: Number(process.env.VH ?? 1920) }, deviceScaleFactor: 1 });   // VW/VH: the tutorial format films at 1920x1080 (formats/tutorial)
 const errs = [];
 page.on('pageerror', e => { errs.push(String(e)); console.log('PAGEERROR', String(e).slice(0, 400)); });
 page.on('console', m => { const s = m.text(); if (m.type() === 'error' && !/GPU stall|404/.test(s)) console.log('console.error', s.slice(0, 300)); });
