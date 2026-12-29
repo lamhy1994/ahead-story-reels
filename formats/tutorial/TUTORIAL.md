@@ -135,6 +135,9 @@ on the right thing, and that the video would help a person who has never opened 
 
 ## Posting to YouTube
 Keith's choice of 29 Dec 2026 ("自动发 Bybit 教学影片") is the approval to post these publicly without waiting for him.
+On 30 Dec 2026, 1:40am, looking at the first draft's card with its Publish button, he added: "以后自己publish ，不要让我按". So a
+run never leaves a draft for him to press and never asks him to: it publishes. The only step that stays his is Google's own
+authorization when vidIQ answers that YouTube verification is required (below): no tool can do that for him.
 1. Just before posting, pull main and make sure tutorials.json does not already show this task posted or waiting.
 2. `BRANCH=media-yt ./host_video.sh tutorials/NNN-slug/out/NAME.mp4 tutorials/NNN-slug/out/thumb.jpg` prints two addresses
    (the tutorial has its own hosting branch, so it can never overwrite the video a daily run is posting).
