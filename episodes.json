@@ -3366,5 +3366,28 @@
    "Karl Sigman, Columbia, 'Gambler's Ruin Problem' (IEOR 4700 notes): https://www.columbia.edu/%7Eks20/FE-Notes/4700-07-Notes-GR.pdf : P_i = i/N for p = q = 0.5; P(hit a before -b) = b/(a+b)",
    "odds.py: 1 v 9 -> 1/10 exact (0.0996 simulated), 2 v 8 -> 1/5; $100 chasing $1,000 on a price with no trend, no fees: 10x 0.098, 20x 0.100, 100x 0.099 (exact 0.100), 1x the same 0.100; with an example 0.05% fee each way at 100x 0.096; bold play 0.0996; 10x games last 100 times as many 0.1% wiggles as 100x"
   ]
+ },
+ {
+  "n": 108,
+  "slug": "108-five-thousand-to-one",
+  "title": "Five Thousand to One",
+  "event": "Evergreen turn (theme luck): seconds to go, and a five-thousand-to-one team is about to win the league; they win (Leicester City, 2 May 2016), but Aston Villa were five thousand to one that season too, and they went down: you only ever hear the long shot that came in (survivorship). The same with coins: you hear about the one that went up a hundred times, while more than half of the 25.2 million coins listed on GeckoTerminal from Jul 2021 to Dec 2025, 13.4 million, have stopped trading (CoinGecko Research)",
+  "story": "seconds to go and a five-thousand-to-one team is about to win the league (Leicester City, 2016); Aston Villa started that season at five thousand to one too and were relegated, and nobody tells the long shot that lost",
+  "angle": "buying a coin because you heard about the one that went up a hundred times: you only hear about the survivors, and more than half of all coins listed since 2021 have stopped trading (CoinGecko Research: 13.4 million of 25.2 million)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-29",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "climax",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
