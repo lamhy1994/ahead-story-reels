@@ -174,3 +174,17 @@ GitHub：`lamhy1994/ahead-story-reels`，main 在 `571839c`（写这个文件之
 - Keith 看完第 71 集（足球换教练）后说：「我觉得刚才的那个football 很好，我觉得我们围绕topic 在那些侥幸心理的场景，比如 好象刚刚的足球 之前的塞车 或者赌博 抛硬币 类似这类不确定和有点赌博的相识话题 这样比较多人看这种生活中不确定性的东西」。以后每天 3 支的日常那一半，优先选不确定、靠运气、有点赌博感的生活场景（足球、塞车、排队、抛硬币、骰子、轮盘、彩票、刮刮乐、投注单、夹娃娃、天气）。规则写在 SKILL.md §0「Topic focus」，题目在 ideas.md「Chance and luck first」，episodes.json 记 `"theme": "luck"`。
 - 同时是测试：15 Dec 为止，跟运气/概率有关的 15 支 turn 片中位播放 144、10 秒留存估计 38%，其他 29 支 187、41%，差别在噪音内（每支只给约 130 人看）。约 30 支 luck 片之后，周复盘对比并告诉 Keith。
 - Keith 同一条消息：「claude kill xxx 这类话题终止」。wave 系列（Claude × Trading，9:37am 那个任务）停。那个任务 14 Dec 起已经关着（它用的模型要额外额度，服务器停了它），现在按 Keith 的决定保持关闭；文件留作记录。aheadlearn.app/claude 和 /bot/ 页面不动。
+
+
+## 18. 29–30 Dec：片尾指向主页链接；YouTube 教学影片；每周一个实验
+- Keith（29 Dec 23:02）：「以后你要每个星期都帮我进步，直到每个星期有10个注冊或者有很多人点击我的网站位置。可以先问我最多20个问题」。问了 4 题，他的回答：影片规则选「提链接，不提 Bybit」；YouTube 选「自动发 Bybit 教学影片」；两个没在用的任务「两个都停」；每周怎么决定，他自己打字：「不要问我问题，你要全自动思考。」所以没有再问。默认：不向他要 Bybit 后台数字；预算 RM0；不开新账号、新平台。
+- 起因的数字（29 Dec 读）：IG 30 天 30,425 次观看、触及 24,995 个账号、3 条留言，主页链接每天 0 次点击（30 Nov–29 Dec）；粉丝 9 → 14。网站一周约 16 次浏览，0 次点 Bybit 按钮。YouTube 90 天约 173 次观看，165 次来自搜索，全是一年前的旧 Shorts。
+- 片尾指向卡（30 Dec 05:50 那一档开始）：每支 turn 片最后一张卡的底部打开琥珀色一栏「RUN YOUR OWN NUMBERS / tap @ahead.learn ↙ then the link」，文案在来源行之后加一行「Run your own numbers: the calculator is in our profile link.」。不念出来，永不提 Bybit。script.py 的 `POINTER`、`TAIL = 3.6`；引擎在 formats/turn/scene.js（`lPt`、`PT_H`、`T.point`）、template/web/index.html（`.lcard .p`）、audio_build.py、tts_build.py（检查）。规则和「现行版本」写在 SKILL.md §0「The pointer card」，只有周一复盘可以改它。它承诺的东西在 aheadlearn.app/ig：首屏「Run your own numbers ↓」和注册按钮下面三个计算器（连亏机率、杠杆下的手续费、翻倍或归零）。
+- qa.py：片尾停得久，8 秒一段的接缝会落在静止画面里，新段第一帧（关键帧）本身就有约 0.6 的变化；静止处的接缝门槛放宽（整段重渲染对比过，画面没有跳）。
+- 判断线（GROWTH.md §6b）：一周 10 次主页链接点击算过第一关；到 10 Jan 的 12 天里 ≤2 次就只改一样再看两周；带卡的片中位播放掉到 16–29 Dec 的三分之二以下就关掉。阶梯 10 → 50 → 150（约等于每周 10 个注册，推断）。
+- YouTube 教学（第三种格式）：`formats/tutorial/`（TUTORIAL.md 是全部规则），16:9、1.5–5 分钟、约 150 wpm。事实、按钮名、步骤、图全部来自网站自己的页面（pull_page.py 读 ../aheadlearn-site/dist），当天再读一次 Bybit 原页；口播披露联盟关系；说明栏第 2 行是注册链接和邀请码。画面是网站的样子：左边图加标记，右边一次只放一步的大字，下面字幕；手机形状的图用会滑动的放大窗。检查在 tts_tut.py（开头、披露、禁词和地名、粗体按钮名和画面数字必须在页面上、来源当天读过、章节、标题、缩图）和 qa_tut.py。
+- 教学 1：「Bybit Referral Code 2027 (23956): Sign Up + the 14-Day Rule」，2:45，检查全过。已上传到 vidIQ、存成公开草稿（含缩图）。发布时 vidIQ 回「YouTube verification is required」，要 Keith 自己点一个授权链接，所以 tutorials.json 里是 `waiting`。之后的任务会先试发 waiting 的草稿；同一条 postId 重复发布是安全的。
+- 题目顺序 `tutorials/queue.md`，按 YouTube 搜索量（vidIQ，30 Dec）：bybit referral code 约 51,000/月；how to withdraw from bybit 34,000；bybit futures tutorial 17,600；how to create bybit account 7,100；how to find bybit verification 5,300。下一支：KYC。
+- 任务：「Ahead 网站增长」（周三、周六 6:20）改成「Ahead YouTube 教学影片（周三、周六）」，提示词是 TUTORIAL_TASK_PROMPT.md；「Ahead 每周增长复盘」改成「Ahead 每周进步（复盘＋一个实验）」，每周判断上一个实验、再做一个改动，提示词在网站 repo 的 REVIEW_TASK_PROMPT.md；「每日关注＋留言清单」和「回测博主赚钱法」已关。每日 3 支的任务照旧，提示词（TASK_PROMPT.md）整份重写过：片尾卡、vidIQ 现在的发布工具、Windsor 免费读数。
+- 还没解决、要记得的：Bybit 的 Rewards Hub 页面 30 Dec 读不到任务清单（只看到 "$600"），影片和说明栏里的 20/30/50 USDT 都标了 15 Nov 的日期（tutorials/site-notes.md）；YouTube Studio 的「付费宣传」勾选工具做不到；排程任务里 WebFetch 直接开 bybit.com 可能卡在没人批准，所以规则写成先 WebSearch 再 WebFetch。
+

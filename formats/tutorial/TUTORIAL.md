@@ -32,7 +32,11 @@ Facts
 - Every fact said or shown is on one of the Ahead site's own pages (aheadlearn.app; `PAGES` in script.py, pulled by
   `pull_page.py` into pages.json). The site takes its facts from Bybit's Help Center and Bybit Learn and dates every one.
   Nothing from memory, from another video, from a forum or from an AI answer.
-- On the day, read again every Bybit page behind the facts you use (WebFetch, one page at a time: two at once are refused).
+- On the day, read again every Bybit page behind the facts you use. Find each page with WebSearch first (the article's exact
+  title and "Bybit Help Center") and WebFetch the address the search returns, one page at a time: in a scheduled run a fetch of
+  an address that did not come from a search can wait for an approval nobody is there to give, and two fetches at once are
+  refused. Never retry a page more than once. The page the steps come from must be read on the day: if it cannot be, take the
+  next row of the queue, and if no row's page can be read, report that and stop.
   `CHECKED` is that day. A source you could not read again keeps its old date in `SOURCES`, says why, and the video says the fact
   with its date ("when we read Bybit's page in November"). If a Bybit page now says something else than the site: do not make
   that tutorial. Take the next one in the queue and write what you found into `tutorials/site-notes.md` for the weekly review.
