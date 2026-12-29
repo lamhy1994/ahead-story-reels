@@ -158,7 +158,8 @@ Keith's choice of 29 Dec 2026 ("自动发 Bybit 教学影片") is the approval t
 - Never publish the same tutorial twice, never delete or edit another video on the channel, never reply to comments.
 
 ## After posting
-- `tutorials/tutorials.json`: n, slug, title, key, pages, made, posted, url, length_s, wpm, status ("posted" or "waiting"),
+- `tutorials/tutorials.json`: n, slug, title, key, pages, made, made_at (the time, with +08:00: the next run counts its 20 hours
+  from it), posted, url, length_s, wpm, status ("posted" or "waiting"),
   postId, revision, thumb ("set" or "refused"), and `next`: the next tutorial in the course, named on the end card.
 - `tutorials/queue.md`: mark the row done with the date and the link.
 - Commit script.py, pages.json, web/pics/, sources.md and upload/ (the .gitignore keeps the rest out). Never commit renders.
