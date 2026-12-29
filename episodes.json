@@ -3403,5 +3403,28 @@
    "CoinGecko Research, 'How Many Cryptocurrencies Have Failed?' (updated 17 Apr 2026; https://www.coingecko.com/research/publications/how-many-cryptocurrencies-failed): 53.2% of the 25.2 million coins and tokens listed on GeckoTerminal (data 1 Jul 2021 to 31 Dec 2025), 13.4 million, no longer actively traded; CryptoPotato 12 Jan 2026 and Crowdfund Insider 11 Jan 2026 report the same",
    "odds.py: CoinGecko's table by year sums to 13,407,627 = 53.2% of 25.2 million (86.3% in 2025); the stand in the video: 992 of 1,865 cards turn grey (53.2%)"
   ]
+ },
+ {
+  "n": 109,
+  "slug": "109-still-no-six",
+  "title": "Still No Six",
+  "event": "Ludo: everyone is out on the board and you still can't throw a six; at a table of four, someone throws ten times without a six in half the games (odds.py) -> quitting a strategy that wins one trade in six after ten losses: over 100 trades it goes ten without a win 98 times in 100",
+  "story": "game night: everyone else's pieces are out on the Ludo board and you still can't throw the six you need to start (a six comes one throw in six, but long waits are normal: one player in six throws ten times without one, and at a table of four someone does in half the games)",
+  "angle": "walking away from a strategy that wins one trade in six after ten losing trades: with a win rate that low, a run of ten losses turns up in 98 of 100 stretches of 100 trades, so the dry spell is not proof it is broken (an example, independent trades)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
