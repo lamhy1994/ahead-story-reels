@@ -3378,7 +3378,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-29",
-  "posted": null,
+  "posted": "2026-12-29",
   "format": "turn",
   "open": {
    "words": "climax",
@@ -3388,6 +3388,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhiVrARTbug/",
+  "length_s": 47.8,
+  "wpm": 159,
+  "pointer": false,
+  "lesson": "Maybe you're not early. Maybe you only see the one that made it. Check first: how many coins like it stopped trading?",
+  "sources": [
+   "Premier League, '2015/16 Season Review' (https://premierleague.com/news/693680): 'with Leicester City going from 5,000-1 outsiders to top-flight champions for the first time'; 'Aston Villa were cut adrift and relegated from the Premier League for the first time in April'",
+   "Wikipedia, '2015-16 Premier League' (mirror https://wikiwand.com/en/articles/2015%E2%80%9316_Premier_League): bookmakers had given Leicester City odds of 5000/1; confirmed champions after Chelsea 2-2 Tottenham on 2 May 2016; Aston Villa 'the first team to be relegated, after a 1-0 loss at Manchester United on 16 April'",
+   "The Week, 'The intelligent punter's guide to the Premier League 2015-16', 6 Aug 2015 (https://theweek.com/premier-league/64700/the-intelligent-punters-guide-to-the-premier-league-2015-16): Aston Villa 'Best odds: 5,000-1' (Leicester, Sunderland, Newcastle and West Brom also 5,000-1)",
+   "Business Insider after the WSJ (https://www.businessinsider.in/the-5000-1-odds-on-leicester-city-were-a-sham-and-it-cost-bookmakers-15-million/articleshow/52157102.cms): 'Aston Villa and Sunderland were also 5,000-1 before the season'; CBS Sports, 3 May 2016: 'Bookmakers lose $11.4 million thanks to 5000-to-1 Leicester City'",
+   "Shermer, 'How the Survivor Bias Distorts Reality', Scientific American 2014 (https://www.scientificamerican.com/article/how-the-survivor-bias-distorts-reality/)",
+   "CoinGecko Research, 'How Many Cryptocurrencies Have Failed?' (updated 17 Apr 2026; https://www.coingecko.com/research/publications/how-many-cryptocurrencies-failed): 53.2% of the 25.2 million coins and tokens listed on GeckoTerminal (data 1 Jul 2021 to 31 Dec 2025), 13.4 million, no longer actively traded; CryptoPotato 12 Jan 2026 and Crowdfund Insider 11 Jan 2026 report the same",
+   "odds.py: CoinGecko's table by year sums to 13,407,627 = 53.2% of 25.2 million (86.3% in 2025); the stand in the video: 992 of 1,865 cards turn grey (53.2%)"
+  ]
  }
 ]
