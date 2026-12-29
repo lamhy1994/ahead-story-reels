@@ -3345,7 +3345,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-29",
-  "posted": null,
+  "posted": "2026-12-29",
   "format": "turn",
   "open": {
    "words": "command",
@@ -3355,6 +3355,16 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhhgPM0iDa3/",
+  "length_s": 47.1,
+  "wpm": 160,
+  "pointer": false,
+  "lesson": "Maybe you weren't unlucky. Maybe you were one chip against nine. Check first: stake ÷ goal = your best odds with no edge.",
+  "sources": [
+   "Lehman, Leighton & Meyer, Mathematics for Computer Science (MIT OCW), §20.1 'Gambler's Ruin', Theorem 20.1.1, on LibreTexts (last modified 30 Jun 2021): https://eng.libretexts.org/Bookshelves/Computer_Science/Programming_and_Computation_Fundamentals/Mathematics_for_Computer_Science_(Lehman_Leighton_and_Meyer)/04%3A_Probability/20%3A_Random_Walks/20.01%3A_Gamblers_Ruin : fair game, Pr[reach the target before going broke] = n/T; 'The probability of Albert winning is 500/600 = 5/6'; 'The gambler's average win remains zero dollars, which is what you'd expect when making fair bets.'",
+   "Karl Sigman, Columbia, 'Gambler's Ruin Problem' (IEOR 4700 notes): https://www.columbia.edu/%7Eks20/FE-Notes/4700-07-Notes-GR.pdf : P_i = i/N for p = q = 0.5; P(hit a before -b) = b/(a+b)",
+   "odds.py: 1 v 9 -> 1/10 exact (0.0996 simulated), 2 v 8 -> 1/5; $100 chasing $1,000 on a price with no trend, no fees: 10x 0.098, 20x 0.100, 100x 0.099 (exact 0.100), 1x the same 0.100; with an example 0.05% fee each way at 100x 0.096; bold play 0.0996; 10x games last 100 times as many 0.1% wiggles as 100x"
+  ]
  }
 ]
