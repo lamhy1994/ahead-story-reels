@@ -168,14 +168,47 @@ through and tutorial 1 was live at 2:13am. Whether vidIQ will one day ask again 
   one that already went out is returned as it is and is never posted twice.
 - A refused thumbnail does not fail the upload (only verified channels may set one): say so in the report. Tutorial 1's
   thumbnail was accepted (30 Dec 2026), so the channel may set one.
-- The "paid promotion" box in YouTube Studio cannot be ticked through the tool. The disclosure is spoken, on screen and in the
-  description; say in the report that the box is still Keith's to tick if he wants it.
+- The paid promotion declaration. YouTube requires it when a video has "branded content, sponsorships, endorsements, or other
+  commercial relationships" (YouTube Help, "Add branded content restrictions & disclosure labels", and its Branded Content
+  Policies; both read 30 Dec 2026), and Keith's own rule is to tick it for any video with the affiliate link. No vidIQ or
+  Windsor tool can set it: a draft's YouTube destination has no such field. It is set in YouTube Studio through Keith's own
+  Chrome, as "The paid promotion declaration" below says. A tutorial run does not do that itself: it logs `paid: "not set"` and
+  says so in one line of its report. The session that looks after the run (Claude's own check-in after each run, or any chat
+  with Keith) sets it and logs `paid: "declared <date>"`. The spoken, on-screen and written disclosures stay as they are.
 - Never publish the same tutorial twice, never delete or edit another video on the channel, never reply to comments.
+
+## The paid promotion declaration (YouTube Studio, through Keith's Chrome)
+Keith, 30 Dec 2026: "以后自己publish ，不要让我按" and "我授权了，以后你自己操作". So the box is not left for him. It was first set that
+night, at 2:28am, on tutorial 1, with the Claude in Chrome tools on his laptop's browser (it is often on all night). This is
+how the page was then. If a page does not look like this, change nothing, close the tab and write what you saw.
+1. Only for a video in tutorials.json whose `paid` is "not set". Load the chrome-browser skill, list the connected browsers:
+   none connected means not today (say so; the next check-in tries again). Never ask Keith to open his laptop for this.
+2. In a new tab open `https://studio.youtube.com/video/<videoId>/edit`. The tab's title must be "Video details - YouTube
+   Studio" and the left column must show this tutorial's title. A sign-in page, an account chooser or another channel: stop.
+   Never type a password or a code.
+3. The form opens with "Undo changes" and "Save" already lit although nothing was changed (something edits the form as it loads;
+   the vidIQ extension is the likely cause). Click "Undo changes" first and see both buttons go grey. Never press "Save" before
+   that: it would save edits nobody chose.
+4. Scroll to "Paid promotion" (under "Show less", after "Age restriction"). Click "Yes, my video includes paid promotion".
+   "Custom age and country restrictions" with a "Set up" button appears under it: leave it alone (below). Leave "AI use" alone.
+5. Click "Save" and wait for the "Changes saved" note.
+6. Open the same address again: "Custom age and country restrictions" still shows under "Yes", so the choice was kept. The
+   form is lit again (step 3): click "Undo changes" before closing the tab, or Chrome refuses to close it.
+7. Read the video back once (`vidiq_get_videos_by_ids`, 5 credits, in a chat with Keith or a check-in only; never in a
+   scheduled run): title, description and tags must be what upload/ has. Log `paid: "declared <date>"`.
+- What the declaration does: YouTube shows its own paid-promotion label at the start of the video.
+- "Custom age and country restrictions" is not set, and setting it is Keith's decision, not a run's: it changes who can watch.
+  What "Set up" offers (seen 30 Dec 2026): a default minimum age ("Allow all ages", then 18+ to 25+ years) and, for countries
+  pasted as a list, a minimum age or "Block all ages". YouTube's Branded Content Policies name Financial Services as a
+  restricted category: the creator is to confirm the brand is "certified by Google as necessary" and to follow the law,
+  "including using age and country restrictions" (stored copy of 21 Dec 2026). Whether Bybit holds that certification, and
+  where, we could not find out. GROWTH.md in the site repo (§6b, "Still Keith's own hands") has what was recommended to him.
 
 ## After posting
 - `tutorials/tutorials.json`: n, slug, title, key, pages, made, made_at (the time, with +08:00: the next run counts its 20 hours
   from it), posted, posted_at, url, videoId, length_s, wpm, status ("posted" or "waiting"),
-  postId, revision, publicationId, thumb ("set" or "refused"), and `next`: the next tutorial in the course, named on the end card.
+  postId, revision, publicationId, thumb ("set" or "refused"), paid ("not set", or "declared <date>"), and `next`: the next
+  tutorial in the course, named on the end card.
 - `tutorials/queue.md`: mark the row done with the date and the link.
 - Commit script.py, pages.json, web/pics/, sources.md and upload/ (the .gitignore keeps the rest out). Never commit renders.
 - Report to Keith in short Chinese: the title, the link (or that it waits for his tap), the task it teaches and the searched
