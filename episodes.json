@@ -3415,7 +3415,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-30",
-  "posted": null,
+  "posted": "2026-12-30",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -3425,6 +3425,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhjKcSPKoUh/",
+  "length_s": 47.7,
+  "wpm": 160,
+  "lesson": "Maybe / You were never cursed. You left before your six. / Before you quit: is this dry spell normal for its win rate?",
+  "pointer": "card",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Ludo",
+   "https://www.ymimports.com/pages/how-to-play-ludo",
+   "https://www.mastersofgames.com/rules/uckers-rules-instructions-guide.htm",
+   "https://openstax.org/books/introductory-business-statistics-2e/pages/4-3-geometric-distribution",
+   "https://math.growingswe.com/lessons/geometric-distribution",
+   "odds.py"
+  ]
  }
 ]
