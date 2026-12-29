@@ -6,7 +6,7 @@ read on 30 Dec 2026; "not measured" means nobody has looked yet.
 
 | # | The task | Searched phrase (KEY) | Searches a month | Site pages (PAGES) | Pictures the site has | State |
 |---|---|---|---|---|---|---|
-| 1 | The referral code, signing up with it, adding it within 14 days | bybit referral code | 51,000 | guides/bybit-referral-code, start/sign-up, guides/bybit-welcome-rewards | the sign-up form (our screenshot), 3 diagrams | made 30 Dec 2026; waits for Keith's YouTube verification (tutorials.json) |
+| 1 | The referral code, signing up with it, adding it within 14 days | bybit referral code | 51,000 | guides/bybit-referral-code, start/sign-up, guides/bybit-welcome-rewards | the sign-up form (our screenshot), 3 diagrams | done 30 Dec 2026: https://www.youtube.com/watch?v=-SXd5MwKfRE |
 | 2 | Verify your identity (KYC) in the app | bybit kyc ("how to find bybit verification" 5,300) | 5,300 | start/verify-identity, guides/bybit-welcome-rewards | 4 diagrams, 5 steps | open |
 | 3 | Futures for beginners: the first trade, leverage, closing it | bybit futures tutorial | 17,600 | ig, guides/bybit-trading-fees | the picture tiles of /ig/ (first trade in six pictures; liquidation, margin mode, fees) | open |
 | 4 | Deposit: crypto, card or P2P, and what to turn on first | how to deposit on bybit | not measured | start/deposit, guides/bybit-deposit-withdraw-local-currency | 4 diagrams, 5 steps | open |

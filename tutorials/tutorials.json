@@ -11,15 +11,18 @@
   ],
   "made": "2026-12-30",
   "made_at": "2026-12-30T01:05+08:00",
-  "posted": null,
-  "url": null,
+  "posted": "2026-12-30",
+  "posted_at": "2026-12-30T02:13+08:00",
+  "url": "https://www.youtube.com/watch?v=-SXd5MwKfRE",
+  "videoId": "-SXd5MwKfRE",
   "length_s": 165.1,
   "wpm": 147,
-  "status": "waiting",
-  "waiting_for": "Keith's YouTube verification in vidIQ (asked 30 Dec 2026, about 01:20 MYT)",
+  "status": "posted",
   "postId": "326b5681-6415-4ebc-a082-59e96194ea84",
   "revision": "b5539e22",
-  "thumb": "set in the draft",
+  "publicationId": "c193bc9f-2ac0-4446-9791-7b925a4de384",
+  "thumb": "set",
+  "note": "Waited about 50 minutes for Keith's YouTube authorization in vidIQ (he gave it on 30 Dec 2026, about 2:09am). The publish then finished on vidIQ's third attempt, about four minutes after the call: YouTube limited requests twice. Read back on YouTube: title, 12 tags and the description match upload/, length 2:46, the thumbnail is ours.",
   "next": "Verify your identity (KYC)"
  }
 ]

@@ -138,6 +138,8 @@ Keith's choice of 29 Dec 2026 ("自动发 Bybit 教学影片") is the approval t
 On 30 Dec 2026, 1:40am, looking at the first draft's card with its Publish button, he added: "以后自己publish ，不要让我按". So a
 run never leaves a draft for him to press and never asks him to: it publishes. The only step that stays his is Google's own
 authorization when vidIQ answers that YouTube verification is required (below): no tool can do that for him.
+He gave that authorization the same night, at about 2:09am, and wrote "我授权了，以后你自己操作". The publish call after it went
+through and tutorial 1 was live at 2:13am. Whether vidIQ will one day ask again is not known: if it does, the rule below holds.
 1. Just before posting, pull main and make sure tutorials.json does not already show this task posted or waiting.
 2. `BRANCH=media-yt ./host_video.sh tutorials/NNN-slug/out/NAME.mp4 tutorials/NNN-slug/out/thumb.jpg` prints two addresses
    (the tutorial has its own hosting branch, so it can never overwrite the video a daily run is posting).
@@ -146,24 +148,34 @@ authorization when vidIQ answers that YouTube verification is required (below): 
    privacyStatus "public", categoryId 27, thumbnailImageId, tags}]`, media `[{type "video", id uploadId}]`, text = the whole
    description, exactly as upload/description.txt has it. Leave containsSyntheticMedia out (diagrams and a narrator are not
    realistic altered footage). Read the draft the tool returns: the text must be complete.
-5. `vidiq_social_post_publish` with the postId and revision, then `vidiq_social_post_status` every ~10 s until the YouTube
-   destination is completed and gives the link.
-6. `BRANCH=media-yt ./clear_media.sh`.
+5. `vidiq_social_post_publish` with the postId and revision, then `vidiq_social_post_status` every 30 s or so until the YouTube
+   destination is completed and gives the link, for up to 15 minutes. Tutorial 1 took four minutes: the status stayed
+   "submitted" with the reason "YouTube is temporarily limiting requests" while vidIQ tried again by itself, and it completed
+   on the third attempt. So a reason shown while the status is still "submitted" or "inProgress" is not a failure: keep
+   checking, and do not call publish again while it runs.
+6. Look at the live video, free: `vidiq_get_images` with `{kind "youtube_video", id <the video id>}` shows the thumbnail
+   YouTube serves. Ours means it was accepted (`thumb: "set"`); a frame of the video means it was refused (`"refused"`).
+7. `BRANCH=media-yt ./clear_media.sh`.
 - If publishing answers "YouTube verification is required" with a link: that is Keith's to open, never yours. Do not retry and do
   not look for another way to upload. Log the tutorial in tutorials.json with `status: "waiting"`, the postId and revision, send
   Keith the link with the three steps below, and stop. The video is already in vidIQ's library, so nothing is lost.
   The next run publishes every waiting draft first (the same postId and revision; publishing twice is safe, it posts once).
   For Keith, in Chinese: 1) 点开这个链接（用手机浏览器）；2) 选 YouTube 频道的 Google 账号，把每个权限的框都打勾，按 Continue；
   3) 看到成功页面就完成，不用回覆。
-- A refused thumbnail does not fail the upload (only verified channels may set one): say so in the report.
+- If the upload has not completed after 15 minutes, or ends "failed": do not upload the file again and do not make a second
+  draft. Log the tutorial with `status: "waiting"`, the postId, revision and publicationId, and what the status said. The next
+  run's publish call (the same postId and revision, with that publicationId in `publicationIds`) tries the destination again;
+  one that already went out is returned as it is and is never posted twice.
+- A refused thumbnail does not fail the upload (only verified channels may set one): say so in the report. Tutorial 1's
+  thumbnail was accepted (30 Dec 2026), so the channel may set one.
 - The "paid promotion" box in YouTube Studio cannot be ticked through the tool. The disclosure is spoken, on screen and in the
   description; say in the report that the box is still Keith's to tick if he wants it.
 - Never publish the same tutorial twice, never delete or edit another video on the channel, never reply to comments.
 
 ## After posting
 - `tutorials/tutorials.json`: n, slug, title, key, pages, made, made_at (the time, with +08:00: the next run counts its 20 hours
-  from it), posted, url, length_s, wpm, status ("posted" or "waiting"),
-  postId, revision, thumb ("set" or "refused"), and `next`: the next tutorial in the course, named on the end card.
+  from it), posted, posted_at, url, videoId, length_s, wpm, status ("posted" or "waiting"),
+  postId, revision, publicationId, thumb ("set" or "refused"), and `next`: the next tutorial in the course, named on the end card.
 - `tutorials/queue.md`: mark the row done with the date and the link.
 - Commit script.py, pages.json, web/pics/, sources.md and upload/ (the .gitignore keeps the rest out). Never commit renders.
 - Report to Keith in short Chinese: the title, the link (or that it waits for his tap), the task it teaches and the searched
