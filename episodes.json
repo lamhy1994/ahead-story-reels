@@ -3475,5 +3475,28 @@
    "https://www.noaa.gov/jetstream/lightning/frequently-asked-questions",
    "odds.py"
   ]
+ },
+ {
+  "n": 111,
+  "slug": "111-sneaker-wave",
+  "title": "The Sneaker Wave",
+  "event": "you lay your towel just past the highest wave you've seen, but the sea can send small waves for 10 to 20 minutes and then one that runs 150 feet up the dry beach (NWS), which is why lifeguards watch it for at least 20 minutes -> sizing up after twenty trades because the worst losing run so far was three: for a strategy that wins six trades in ten, five losses in a row shows up within 20 trades about 1 time in 10 and within 200 trades about 7 times in 10 (odds.py)",
+  "story": "you lay your towel just past the highest wave you've watched, and a sneaker wave soaks it: the sea can send small waves for 10 to 20 minutes before one surges at least 150 feet up the beach (National Weather Service), so the highest wave of a few minutes is not the highest of the day; lifeguards watch for at least 20 minutes before they trust it",
+  "angle": "sizing up after twenty trades because the worst losing run so far was three in a row: the longest run you've seen grows with how long you've watched; for an example strategy that wins six trades in ten, three in a row is the worst of the first 20 trades about 3 times in 4, yet five in a row turns up within 200 trades about 7 times in 10 (odds.py; trades independent)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
