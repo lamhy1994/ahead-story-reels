@@ -1,6 +1,6 @@
 # Hook lab: which opening keeps people to 10 seconds
 
-As of 30 Dec 2026 21:53 Malaysia time. 96 Reels scored (85 made by the lab, 43 different openings tried out of 2,016).
+As of 31 Dec 2026 06:19 Malaysia time. 96 Reels scored (86 made by the lab, 43 different openings tried out of 2,016).
 
 **Goal: 60% of viewers still watching at 10 s, averaged over the last 10 scored Reels. Now: 37%** (estimated; 67% get past 3 s, measured).
 
@@ -8,7 +8,7 @@ As of 30 Dec 2026 21:53 Malaysia time. 96 Reels scored (85 made by the lab, 43 d
 
 | part | best so far | est. at 10 s | lead over the average | sure? |
 |---|---|---|---|---|
-| words | **climax** | 43% | +3.2 pts | 24% chance it is the best (4 Reels) |
+| words | **climax** | 43% | +3.3 pts | 25% chance it is the best (4 Reels) |
 | text | **captions** | 41% | +1.6 pts | 69% chance it is the best (40 Reels) |
 | picture | **action** | 40% | +0.2 pts | 23% chance it is the best (51 Reels) |
 | beat2 | **event** | 39% | +0.0 pts | 57% chance it is the best (79 Reels) |
@@ -23,10 +23,10 @@ What the hook says: the card text (if there is a card) and the first spoken sent
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
 | contrast | -2 | 15 | 15 | 37% | 58% | -1.1 | – | retired |
-| number | +3 | 2 | 2 | 44% | 72% | +6.4 | 55% |  |
+| number | +3 | 2 | 2 | 44% | 72% | +6.4 | 54% |  |
 | question | +2 | 6 | 6 | 37% | 65% | -2.2 | – | retired |
-| you | +2 | 10 | 10 | 42% | 69% | +2.5 | – | retired |
-| scene | +0 | 23 | 21 | 41% | 67% | +2.0 | 9% |  |
+| you | +2 | 10 | 10 | 42% | 69% | +2.4 | – | retired |
+| scene | +0 | 24 | 21 | 41% | 67% | +2.0 | 9% |  |
 | whatif | +3 | 6 | 6 | 38% | 68% | -1.9 | – | retired |
 | mystery | +2 | 0 | 0 | – | – | – | – |  |
 | wrong | +1 | 6 | 5 | 37% | 62% | -2.4 | 3% |  |
@@ -35,7 +35,7 @@ What the hook says: the card text (if there is a card) and the first spoken sent
 | quote | +1 | 8 | 7 | 39% | 67% | -0.2 | – | retired |
 | record | +1 | 7 | 5 | 40% | 63% | +0.5 | 9% |  |
 | command | +1 | 3 | 3 | 31% | 74% | -8.6 | 0% |  |
-| climax | +1 | 4 | 4 | 43% | 66% | +3.2 | 24% |  |
+| climax | +1 | 4 | 4 | 43% | 67% | +3.3 | 25% |  |
 
 ## text
 
@@ -44,7 +44,7 @@ What is written on the first frame (it is also the cover).
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
 | card | -3 | 17 | 17 | 38% | 59% | -0.2 | 18% |  |
-| captions | +0 | 45 | 40 | 41% | 67% | +1.6 | 69% |  |
+| captions | +0 | 46 | 40 | 41% | 67% | +1.6 | 69% |  |
 | banner | +4 | 20 | 20 | 38% | 66% | -1.4 | – | retired |
 | board | +1 | 8 | 7 | 37% | 66% | -2.8 | – | retired |
 | word | +1 | 12 | 12 | 38% | 65% | -1.3 | 13% |  |
@@ -55,7 +55,7 @@ What the camera shows from frame 0 to 1.5 s. Whatever the level, something moves
 
 | level | study guess | tried | scored | est. at 10 s | past 3 s | vs average | chance best | |
 |---|---|---|---|---|---|---|---|---|
-| place | -2 | 44 | 39 | 39% | 62% | +0.2 | 22% |  |
+| place | -2 | 45 | 39 | 39% | 62% | +0.2 | 21% |  |
 | action | +2 | 52 | 51 | 40% | 68% | +0.2 | 23% |  |
 | object | +2 | 2 | 2 | 39% | 62% | +0.2 | 49% |  |
 | person | +1 | 1 | 1 | 23% | 69% | -15.2 | 7% |  |
@@ -68,7 +68,7 @@ What happens at 1.5-3 s.
 |---|---|---|---|---|---|---|---|---|
 | dark | -2 | 16 | 16 | 38% | 59% | -0.3 | 43% |  |
 | world | +1 | 0 | 0 | – | – | – | – |  |
-| event | +1 | 85 | 79 | 39% | 67% | +0.0 | 57% |  |
+| event | +1 | 86 | 79 | 39% | 67% | +0.0 | 57% |  |
 
 ## lock
 
@@ -83,7 +83,7 @@ The lock-in, 3-10 s (sentences 2-3): why the rest is worth watching. It ends on 
 | proof | +0 | 0 | 0 | – | – | – | – |  |
 | yours | +3 | 0 | 0 | – | – | – | – |  |
 | tease | +2 | 0 | 0 | – | – | – | – |  |
-| turn | +0 | 85 | 79 | 39% | 67% | +0.0 | 53% |  |
+| turn | +0 | 86 | 79 | 39% | 67% | +0.0 | 53% |  |
 
 ## CTA test (Keith, 28 Nov 2026: alternate the two for about two weeks)
 
@@ -93,7 +93,7 @@ K = "Comment WORD and I'll reply with the cheat sheet" (even episodes). O = the 
 |---|---|---|---|---|---|
 | K | 0 | | | | |
 | O | 0 | | | | |
-| N (turn format: no CTA) | 83 | 177 | 4 | 0.11 | 33 |
+| N (turn format: no CTA) | 84 | 177 | 4 | 0.11 | 33 |
 | before (one-word poll) | 25 | 134 | 1 | 0.22 | 13 |
 
 The K and O test is paused: since 2026-11-28 every episode is made in the turn format, which has no CTA (Keith). Compare the N row with the rows above.
@@ -102,8 +102,8 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 
 ## The long road
 
-- Views so far: 40,903 of 100,000,000. Followers: 14 of 100,000.
-- Typical Reel now: 201 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 1 of 5.
+- Views so far: 41,044 of 100,000,000. Followers: 14 of 100,000.
+- Typical Reel now: 162 plays (median of the 9 Reels before the newest 3). Steps to pass: 150 → 500 → 2,000 → 10,000 → 100,000 plays a Reel. Passed: 1 of 5.
 - At 3 Reels a day, 100 million views in a year needs about 91,000 views a Reel. So the job is not more Reels: it is Reels that Instagram keeps showing, and that starts with the first 10 seconds.
 
 ## To do for the next run
@@ -213,9 +213,10 @@ Likes, comments, shares and saves are 0 for Reels whose row in insights.csv has 
 | 105 | scene | captions | action | event | turn | N | 378 | 64% | 42% |
 | 106 | climax | captions | action | event | turn | N | 436 | 68% | 46% |
 | 107 | command | captions | action | event | turn | N | 162 | 73% | 30% |
-| 108 | climax | captions | action | event | turn | N | 132 | 57% | 38% |
+| 108 | climax | captions | action | event | turn | N | 137 | 58% | 39% |
 | 109 | scene | word | place | event | turn | N | 115 | 53% | 20% |
-| 110 | record | captions | action | event | turn | N | 8 | too new | |
+| 110 | record | captions | action | event | turn | N | 9 | too new | |
+| 111 | scene | captions | place | event | turn | N | 135 | too new | |
 
 \* labelled by hand afterwards (hooklab/labels.json): a hint, not a test.
 
