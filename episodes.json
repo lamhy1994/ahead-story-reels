@@ -3451,7 +3451,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-30",
-  "posted": null,
+  "posted": "2026-12-30",
   "format": "turn",
   "open": {
    "words": "record",
@@ -3461,6 +3461,19 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhkFow4POH5/",
+  "length_s": 48.4,
+  "wpm": 159,
+  "lesson": "Maybe / The sky was never after you. You kept walking back out. / Before you reopen: how often does a day move 100 ÷ leverage %?",
+  "pointer": "card",
+  "sources": [
+   "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived",
+   "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932",
+   "https://en.wikipedia.org/wiki/Roy_Sullivan",
+   "https://www.weather.gov/safety/lightning-odds",
+   "https://www.noaa.gov/jetstream/lightning/frequently-asked-questions",
+   "odds.py"
+  ]
  }
 ]
