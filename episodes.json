@@ -3522,7 +3522,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-31",
-  "posted": null,
+  "posted": "2026-12-31",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -3532,6 +3532,21 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dhlx0dWBJBx/",
+  "length_s": 46.0,
+  "wpm": 161,
+  "lesson": "Maybe / You never needed the umbrella. You needed to know who gets blamed. / Before you follow a call: how often does it ever say sell?",
+  "pointer": "card",
+  "sources": [
+   "https://utw10181.utweb.utexas.edu/Papers/TWC_Calibration.pdf",
+   "https://en.wikipedia.org/wiki/Wet_bias",
+   "https://gizmodo.com/why-do-we-force-weather-forecasters-to-lie-to-us-1662528900",
+   "https://www.mcgill.ca/oss/article/environment/problematic-perceptions-probability-precipitation",
+   "https://insight.factset.com/where-are-analysts-most-optimistic-and-pessimistic-on-ratings-for-sp-500-companies-heading-into-2027",
+   "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
+   "https://ideas.repec.org/a/bla/jfinan/v58y2003i1p313-351.html",
+   "odds.py"
+  ]
  }
 ]
