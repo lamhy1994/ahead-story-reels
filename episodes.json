@@ -3439,5 +3439,28 @@
    "https://math.growingswe.com/lessons/geometric-distribution",
    "odds.py"
   ]
+ },
+ {
+  "n": 110,
+  "slug": "110-seven-strikes",
+  "title": "Seven Strikes",
+  "event": "a park ranger was struck by lightning seven times, the most ever recorded (Guinness): he was outdoors in the storms of the Blue Ridge for decades, and lightning has no memory -> reopening at 50x after a liquidation because it can't strike twice: a 2% move takes the margin, and a coin that moves about 3% a day comes 2% at you on about half of all days, whether it hit you yesterday or not (odds.py)",
+  "story": "a park ranger was struck by lightning seven times between 1942 and 1977, the most lightning strikes anyone has survived (Guinness World Records): not a curse but exposure, years outdoors in the storms of Shenandoah National Park (NOAA names park rangers among the people most at risk), and lightning does strike the same place, and the same man, again",
+  "angle": "reopening at fifty times right after a liquidation, sure it can't strike twice: at 50x a 2% move takes everything you put in, and an example coin that moves about 3% a day with no trend comes 2% at you within a day on about half of all days, whether it got you yesterday or not (odds.py; days independent)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-30",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
