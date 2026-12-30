@@ -3510,5 +3510,28 @@
    "https://en.wikipedia.org/wiki/Sneaker_wave",
    "odds.py"
   ]
+ },
+ {
+  "n": 112,
+  "slug": "112-chance-of-rain",
+  "title": "Chance of Rain",
+  "event": "the forecast says rain, you carry your umbrella all day and not one drop falls: forecasters lean towards rain on purpose, because nobody blames them for an umbrella you didn't need (when The Weather Channel forecast a 20% chance of rain for the same day, it rained 5.5% of the time: Bickel & Kim, Monthly Weather Review 2008) -> buying because the analysts say buy: they lean the same way (of 13,599 analyst ratings on S&P 500 stocks, 59.6% are Buy and 4.7% Sell: FactSet, 18 Dec 2026)",
+  "story": "you carry your umbrella all day because the forecast said rain, and it stays dry: forecasters lean towards rain on purpose, because a soaked viewer blames them and a dry one doesn't; when The Weather Channel forecast a 20% chance of rain for the same day, it rained 5.5% of the time (Bickel & Kim, Monthly Weather Review 2008, 169,163 forecasts from 2004-06)",
+  "angle": "buying because the experts say buy: a forecaster whose two mistakes are blamed differently leans towards the forgiven one; analysts who lean optimistic get the better jobs (Hong & Kubik, Journal of Finance 2003), and of 13,599 analyst ratings on S&P 500 stocks 59.6% are Buy and 4.7% Sell (FactSet, 18 Dec 2026): about one rating in twenty says sell",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-31",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
