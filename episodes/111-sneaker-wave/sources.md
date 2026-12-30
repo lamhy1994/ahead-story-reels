@@ -1,0 +1,27 @@
+# The Sneaker Wave (episode 111, 30 Dec 2026, 21:50 run)
+
+**Mechanism both halves share:** the biggest you have seen depends on how long you have watched. The more random draws, the more extreme the most extreme one: the highest wave of twenty minutes beats the highest of a few, and the longest losing streak of 200 trades beats the longest of 20. Judging the worst from a short watch puts the towel, or the trade size, too close.
+
+Everyday half: you watch the sea for a few minutes and lay your towel just past the highest wave. Trading half: you size up after twenty trades because the worst losing streak so far was three in a row.
+News channel: looked (CoinGecko 24 h and 7 d lists, news, a web search; trends/2026-12-30.md, 21:50 run); nothing passed, so this is an evergreen episode, theme luck.
+Opening (hooklab.py pick, built as picked): words scene ("You lay your towel down just past the highest wave.": present tense, one action, 10 words, no figure), text captions, picture place (the whole beach in daylight, pushing in), beat2 event (at 1.5 s a sneaker wave runs past the others and soaks a family's towels down the beach), lock turn ("You size your trades the same way. Here's why.").
+
+## Facts
+1. "The sea can stay small for twenty minutes, then send one wave far past the rest."
+   - National Weather Service, "Sneaker Waves" (weather.gov/safety/sneaker-waves, page of 22 Oct 2021, read 30 Dec 2026): "Sneaker waves are potentially deadly waves that surge further up the beach than expected, overtaking the unaware." "There can be 10 to 20 minutes of small waves right before a sneaker wave strikes." "Sneaker waves can run up the beach by at least 150 feet (45 meters) into the dry beach."
+   - National Weather Service, "Sneaker/High Waves and Log Rolls Can Be Deadly" (weather.gov/safety/ripcurrent-waves, page of 9 Sep 2025): "lulls that can last for 10 to 20 minutes"; "People arriving on the beach see the smaller waves and assume they are not going to run up on the beach any higher than what they are currently observing." "Survivors all say the same thing: They thought they were far enough from the surf to be safe."
+   - Andrea Thompson, LiveScience (also NBC News), "Deadly 'Sneaker Waves' Get Warnings, Thanks to Forecaster": NWS Eureka forecaster Troy Nicolini, the sneaker waves "can come after a relatively long period of quiet (anywhere from five to 20 minutes)"; "by that time, the unsuspecting person has his or her towel down". Wikipedia, "Sneaker wave": "A sneaker wave can occur following a period of 10 to 20 minutes of gentle, lapping waves" (citing the NWS).
+   - Why they happen is not settled: Wikipedia says "Scientists do not yet understand what causes sneaker waves" and that there is no scientific coverage of them as a distinct kind of wave; Nicolini's explanation (the peaks of waves of the same period combining) is his, not tested. So the script says only what the NWS states (the lull, the run-up) and the general point that a short watch does not show the biggest wave. On screen: "10–20 min of small waves · then one runs 150 ft (45 m) up the beach · NWS". The drawing is not to scale.
+2. "Lifeguards watch that long before they trust it." NWS (sneaker-waves page): "Do what experienced surfers and lifeguards do: watch the ocean for at least 20 minutes." and "Never turn your back on the ocean."
+3. "Twenty trades in, your worst streak is three" and "Over two hundred trades, it loses five in a row seven times in ten." Our own calculation, odds.py (exact by dynamic programming, checked by simulation, 200,000 runs), for an example strategy that wins 6 trades in 10 with every trade independent:
+   - the worst losing streak of the first 20 trades is 3 or fewer 74.9% of the time (the usual worst, the median, is 3);
+   - 5 losses in a row: within 20 trades 10.0%, within 50 25.6%, within 100 45.9%, within 200 71.4% (on screen: "1 in 10" and "7 in 10", 71%); the usual worst of 200 trades is 5.
+   - Runnable on aheadlearn.app/ig (losing streak: win rate 60%, 200 trades, a streak of 5 gives 71.4%; 20 trades gives 10.0%).
+   - The strip of 200 trades on screen is one example drawn from the same model (odds.py, seed 12: 122 wins, the worst of the first 20 trades is 3, the first run of 5 starts at trade 148), labelled "our example".
+   - "You size up" is said to "you" as a picture of a habit, not as a finding about traders. A strategy "that wins six trades in ten" is an example, not a claim about a real one.
+4. "You would never trust the sea after twenty waves. But you trust a strategy after twenty trades." The ending: twenty waves is a minute or two of watching; the NWS asks for twenty minutes. Figure of speech, no fact beyond facts 1-3.
+5. The last card: "Maybe · It wasn't a freak wave. / You hadn't watched long enough." and the check "Before you size up: what's its worst run over 200 trades?" (the losing-streak calculator on /ig/ runs it). Then the pointer card, as SKILL.md §0 gives it on 30 Dec 2026. No advice to buy, sell or hold, no promise, no prediction, no Bybit.
+
+## Not sure
+- Real trades are not independent, and win rates drift: real losing streaks can be longer than this model says, not shorter. The footnote says the numbers are an example.
+- The NWS gives "at least 150 feet" on one page and "more than 150 feet" on the other; Wikipedia says 150 feet (50 m) beyond the foam line. The screen uses the NWS figure (150 ft, 45 m).

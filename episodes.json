@@ -3487,7 +3487,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-30",
-  "posted": null,
+  "posted": "2026-12-30",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -3497,6 +3497,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/Dhk5BBws8pB/",
+  "length_s": 46.1,
+  "wpm": 160,
+  "lesson": "Maybe / It wasn't a freak wave. You hadn't watched long enough. / Before you size up: what's its worst run over 200 trades?",
+  "pointer": "card",
+  "sources": [
+   "https://www.weather.gov/safety/sneaker-waves",
+   "https://www.weather.gov/safety/ripcurrent-waves",
+   "https://www.livescience.com/43567-sneaker-waves-forecast.html",
+   "https://en.wikipedia.org/wiki/Sneaker_wave",
+   "odds.py"
+  ]
  }
 ]

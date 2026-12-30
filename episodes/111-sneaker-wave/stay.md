@@ -1,0 +1,25 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | You lay your towel down just past the highest wave. |  | frame 0: the whole beach in daylight, the kid running along the water with a bucket, the family on their towels, you laying your towel by the dark wet line (tag: highest wave so far); at 1.5 s the camera swings to the family as a wave runs far past the rest and soaks their towels (SOAKED) | is my towel far enough? a wave just soaked theirs |  |
+| 3–6 s | hook | You size your trades the same way. Here's |  | the family's soaked towels; then close on you from the sea side, a stack of coins drops onto your towel: your trade size, chip 'your trades · sized the same way' | how is a trade like a towel? |  |
+| 6–9 s | lock | why. The sea can stay small for twenty minutes, |  | the camera rises high over the beach: waves rolling in, the wet line; the clock panel opens and runs 0 → 15 min while small waves lap fast and you lie down on your towel | so is my towel safe if the waves stay small? |  |
+| 9–12 s | body1 | then send one wave far past the rest. |  | the clock hits 20:00, 'then one runs far up the sand'; the camera drops low at the side as a white sneaker wave floods past every towel, you jump up and run (tag: sneaker wave · 150 ft up the beach) | payoff: one wave far past the rest; new: how long do you have to watch? |  |
+| 12–15 s | body1 | Lifeguards watch that long before they trust |  | the lifeguard on his tower scans the sea with binoculars, the sign WATCH 20 MIN FIRST pops, the camera pulls back to the tower, the palms and the beach | how long they watch lands (twenty minutes); new: so what is my sea? |  |
+| 15–18 s | body1 | it. In trading, the waves are your losing |  | high over your fresh towel; the sand dries and dashed lines appear one by one: 1 loss, 2 in a row ... 5 in red; chip 'the waves · your losing streaks' | so what is my highest wave? |  |
+| 18–21 s | body1 | streaks. Twenty trades in, your worst streak |  | the panel of your first 20 trades fills square by square while each losing run sends a wave up to its line; the worst reaches 3 in a row, highlighted | is three the worst it gets? |  |
+| 21–24 s | rehook | is three, so you size up. But take a |  | 'size up': your towel doubles and the coin stack doubles (SIZE ×2); the 200-trade panel opens | rehook: isn't three the worst? what happens over more trades? |  |
+| 24–27 s | body2 | strategy that wins six trades in ten. Over |  | chip 'a strategy · wins 6 trades in 10' pops, the camera pulls back from your bigger towel, small waves keep rolling, the first 20 squares of the 200 panel | what happens over two hundred trades? |  |
+| 27–30 s | body2 | two hundred trades, it loses five in a row seven | 3+ numbers | the 200 squares fill fast as waves rush in; '1 in 10' (within 20 trades); a wave of five runs past the red line, soaks your towel and washes the coins away (5 IN A ROW); '7 in 10' grows in | payoff: five in a row comes seven times in ten | 3+ numbers: one number at a time on the panel, each lands with its picture (the 200 squares, 1 in 10, the wave of five, 7 in 10); this is the number that teaches |
+| 30–33 s | body2 | times in ten. You would never trust the sea |  | the panel completes with '5 losses in a row · exact odds 71%'; the camera cuts to the lifeguard tower and the two-row panel opens: the sea · 20 waves | so why do I trust twenty trades? |  |
+| 33–36 s | lesson | after twenty waves. But you trust a strategy |  | 'you wait' turns green by the tower sign; the camera swings round to face you on the wet sand: second row 'a strategy · 20 trades' | and in trading? |  |
+| 36–39 s | lesson | after twenty trades. Maybe it wasn't |  | 'you size up' turns amber beside your face; the last card opens: Maybe · It wasn't a freak wave. | so was I just unlucky? |  |
+| 39–42 s | lesson | a freak wave. Maybe you just hadn't watched long enough. |  | the card's second line (You hadn't watched long enough.); the camera pulls back over the golden beach, you sitting high on the dry sand with the family | the hook closes: the towel was never far enough |  |
+| 42–45 s | lesson | (no words) |  | the check line slides in (Before you size up: what's its worst run over 200 trades?), then the amber pointer foot opens (Run your own numbers) | the check to use; the pointer to the calculator |  |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5 frames/k`
