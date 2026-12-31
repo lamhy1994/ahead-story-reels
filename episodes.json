@@ -3581,5 +3581,28 @@
    "Kahneman & Tversky, Econometrica 1979, p. 287 (citing McGlothlin 1956)",
    "Wikipedia, End-of-the-day betting effect"
   ]
+ },
+ {
+  "n": 114,
+  "slug": "114-rigged-for-you",
+  "title": "Rigged for You",
+  "event": "Game night: your archer misses a ninety-percent shot and it feels like the game cheated; games quietly bend the odds in your favour because fair misses at high odds feel like cheating; nobody bends a trade's odds",
+  "story": "game night on the sofa: you miss a shot the screen gave ninety percent, and it feels rigged; game makers bend the odds for you because players call fair misses cheating (Sid Meier, GDC 2010: players who lost battles at 3-to-1 felt cheated, so Civilization Revolution's maths was changed to favour them; AdHoc's Dispatch, GDC 2026: anything over 76% succeeded automatically, 1-14% was raised to 15%; PC Gamer and GamesRadar, 11 Mar 2026)",
+  "angle": "calling the market rigged when a trade you were nearly sure of loses: nobody bends a trade's odds, so a setup that wins nine trades in ten still loses two in a row within 100 trades 59.8% of the time (odds.py, independent trades; runnable on /ig/: 90%, 100 trades, a streak of 2)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-31",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
