@@ -3593,7 +3593,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-31",
-  "posted": null,
+  "posted": "2026-12-31",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -3603,6 +3603,17 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhnfeW5hNDr/",
+  "length_s": 47.0,
+  "wpm": 160,
+  "lesson": "Maybe / The market isn't rigged against you. Your games were rigged for you. / Before you call it rigged: how often should you lose twice in a row?",
+  "pointer": "card",
+  "sources": [
+   "PC Gamer, Jody Macgregor, 11 Mar 2026 (Dispatch's directors at GDC 2026: over 76% succeeded automatically, back on after any miss over 76%; 1-14% raised to 15%)",
+   "GamesRadar, Jordan Gerblick, 11 Mar 2026 (the same talk)",
+   "Sid Meier at GDC 2010: VentureBeat and Game Informer, 12 Mar 2010; Shacknews, 15 Mar 2010",
+   "odds.py: two losses in a row within 100 trades at 9 wins in 10, 59.8% (exact; simulation 59.9%)"
+  ]
  }
 ]
