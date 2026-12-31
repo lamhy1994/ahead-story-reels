@@ -3615,5 +3615,28 @@
    "Sid Meier at GDC 2010: VentureBeat and Game Informer, 12 Mar 2010; Shacknews, 15 Mar 2010",
    "odds.py: two losses in a row within 100 trades at 9 wins in 10, 59.8% (exact; simulation 59.9%)"
   ]
+ },
+ {
+  "n": 115,
+  "slug": "115-picked-for-luck",
+  "title": "Picked for Luck",
+  "event": "The busiest wedding day in Las Vegas history was 7-7-07, picked for its lucky sevens; marriages on special dates ended more often (Dutch registers), and traders who put their orders at lucky prices lost more",
+  "story": "the busiest wedding day in Las Vegas history was seven-seven-oh-seven, chosen for its lucky sevens; in the Netherlands, marriages on special dates ended more often (by year nine 19% of same-number-date marriages against 16%: Kabatek & Ribar, J Popul Econ 2018), and the authors call the date a marker, not a cause",
+  "angle": "putting your order at a lucky price: on Taiwan's futures exchange individuals put about ten orders in a hundred at prices ending in 8 and six at 4 (institutions showed no lean), and the most superstitious lost more, mainly through bad timing and orders left unwatched (Bhattacharya, Kuo, Lin & Zhao, Management Science 2018)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "record",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
