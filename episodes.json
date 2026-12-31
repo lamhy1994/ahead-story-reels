@@ -3560,7 +3560,7 @@
   "news": null,
   "keyword": null,
   "made": "2026-12-31",
-  "posted": null,
+  "posted": "2026-12-31",
   "format": "turn",
   "open": {
    "words": "scene",
@@ -3570,6 +3570,16 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhmoOL7h_jC/",
+  "length_s": 49.3,
+  "wpm": 159,
+  "lesson": "Maybe / You didn't find a better trade. It feels like the last one. / Before a year-end trade: would you take it on January 2?",
+  "pointer": "card",
+  "sources": [
+   "McKenzie, Sher, Müller-Trede, Lin, Liersch & Rawstron, J Behav Decision Making 29 (2016) 25-36, Exp. 3 (65% vs 50%, N = 224)",
+   "Kahneman & Tversky, Econometrica 1979, p. 287 (citing McGlothlin 1956)",
+   "Wikipedia, End-of-the-day betting effect"
+  ]
  }
 ]
