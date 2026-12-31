@@ -96,23 +96,23 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 92 | Jackpot Sold Here | turn | 48.2 | 291 | 14.5 | 30.1 | 40.6 | 40% | 0 | 0 | 0 | 160 |
 | 93 | The Treble Twenty | turn | 48.6 | 1196 | 24.4 | 50.2 | 34.8 | 56% | 7 | 0 | 1 | 151 |
 | 94 | Harder to Win | turn | 46.4 | 123 | 13.5 | 29.2 | 33.6 | 40% | 0 | 0 | 0 | 143 |
-| 95 | The Busiest Square | turn | 46.7 | 125 | 9.5 | 20.3 | 39.5 | 29% | 0 | 0 | 1 | 135 |
-| 96 | Forty Facts | turn | 48.6 | 150 | 12.9 | 26.5 | 39.8 | 37% | 0 | 0 | 0 | 127 |
-| 97 | Neither Cup | turn | 47.5 | 168 | 9.9 | 20.9 | 44.4 | 29% | 1 | 0 | 0 | 119 |
-| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 112 |
-| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 103 |
-| 100 | One Jam | turn | 48.2 | 114 | 8.1 | 16.8 | 27.5 | 25% | 0 | 0 | 0 | 96 |
-| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 87 |
-| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 79 |
-| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.6 | 27.5 | 48% | 7 | 0 | 1 | 72 |
-| 104 | Half the Points | turn | 48.4 | 130 | 13.0 | 26.9 | 33.0 | 38% | 0 | 0 | 0 | 63 |
-| 105 | The Biggest Swing | turn | 48.3 | 378 | 15.3 | 31.6 | 36.0 | 42% | 6 | 0 | 0 | 55 |
-| 106 | Chips on Seven | turn | 47.3 | 436 | 16.4 | 34.6 | 31.5 | 46% | 2 | 0 | 1 | 47 |
-| 107 | Not Fifty-Fifty | turn | 47.1 | 162 | 9.7 | 20.5 | 27.3 | 30% | 0 | 0 | 0 | 39 |
-| 108 | Five Thousand to One | turn | 47.8 | 137 | 14.3 | 30.0 | 41.7 | 39% | 0 | 0 | 0 | 31 |
-| 109 | Still No Six | turn | 47.7 | 115 | 6.9 | 14.6 | 47.2 | 20% | 0 | 0 | 0 | 24 (too new) |
-| 110 | Seven Strikes | turn | 48.4 | 9 | 6.6 | 13.5 | 57.1 | 19% | 0 | 0 | 0 | 15 (too new) |
-| 111 | The Sneaker Wave | turn | 46.1 | 135 | 14.6 | 31.7 | 27.9 | 43% | 0 | 0 | 0 | 8 (too new) |
+| 95 | The Busiest Square | turn | 46.7 | 125 | 9.5 | 20.3 | 39.5 | 29% | 0 | 0 | 1 | 143 |
+| 96 | Forty Facts | turn | 48.6 | 150 | 12.9 | 26.5 | 39.8 | 37% | 0 | 0 | 0 | 135 |
+| 97 | Neither Cup | turn | 47.5 | 168 | 9.9 | 20.9 | 44.4 | 29% | 1 | 0 | 0 | 127 |
+| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 119 |
+| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 111 |
+| 100 | One Jam | turn | 48.2 | 114 | 8.1 | 16.8 | 27.5 | 25% | 0 | 0 | 0 | 103 |
+| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 95 |
+| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 87 |
+| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.6 | 27.5 | 48% | 7 | 0 | 1 | 79 |
+| 104 | Half the Points | turn | 48.4 | 130 | 13.0 | 26.9 | 33.0 | 38% | 0 | 0 | 0 | 71 |
+| 105 | The Biggest Swing | turn | 48.3 | 378 | 15.3 | 31.6 | 36.0 | 42% | 6 | 0 | 0 | 63 |
+| 106 | Chips on Seven | turn | 47.3 | 436 | 16.4 | 34.6 | 31.5 | 46% | 2 | 0 | 1 | 55 |
+| 107 | Not Fifty-Fifty | turn | 47.1 | 162 | 9.7 | 20.5 | 27.3 | 30% | 0 | 0 | 0 | 47 |
+| 108 | Five Thousand to One | turn | 47.8 | 137 | 14.3 | 30.0 | 41.7 | 39% | 0 | 0 | 0 | 39 |
+| 109 | Still No Six | turn | 47.7 | 115 | 6.9 | 14.6 | 47.2 | 20% | 0 | 0 | 0 | 31 |
+| 110 | Seven Strikes | turn | 48.4 | 30 | 13.3 | 27.5 | 32.0 | 39% | 0 | 0 | 0 | 23 (too new) |
+| 111 | The Sneaker Wave | turn | 46.1 | 138 | 14.4 | 31.2 | 28.0 | 43% | 0 | 0 | 0 | 15 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -122,14 +122,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 78 | 13.8 | 29.3 | 33.4 | 39% | 177 | 208 | 4 | 31 |
+| turn | 79 | 13.8 | 29.2 | 33.6 | 39% | 176 | 208 | 4 | 31 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 31 Dec 2026 06:19 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 31 Dec 2026 13:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -146,6 +146,6 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 | ep 107 Not Fifty-Fifty (turn, 47 s) | 73% | 30% | 14% | 8% | 3% | 8 s | 9.1% |
 | ep 108 Five Thousand to One (turn, 48 s) | 58% | 39% | 28% | 21% | 13% | 18 s | 4.3% |
 | ep 109 Still No Six (turn, 48 s) | 53% | 20% | 9% | 4% | 2% | 8 s | 10.0% |
-| ep 111 The Sneaker Wave (turn, 46 s) | 72% | 43% | 28% | 19% | 12% | 14 s | 5.4% |
+| ep 111 The Sneaker Wave (turn, 46 s) | 72% | 43% | 27% | 19% | 11% | 14 s | 5.5% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
