@@ -3548,5 +3548,28 @@
    "https://ideas.repec.org/a/bla/jfinan/v58y2003i1p313-351.html",
    "odds.py"
   ]
+ },
+ {
+  "n": 113,
+  "slug": "113-the-last-race",
+  "title": "The Last Race",
+  "event": "The last race of the day, and you bet on the outsider: people go out with a bang at the end of a series of bets, winning or losing; tonight is the last race of the trading year, in a market that never closes",
+  "story": "the last race of the day at the racecourse: you bet on the outsider, because the end of a series makes a long shot look better, winning or losing (McKenzie et al., J Behav Decision Making 2016: real horses, real odds, race eight as the last race 65% took the long shot, as the eighth of ten 50%)",
+  "angle": "the last trading night of the year: the wild trade you would skip in March looks like a big finish, though the market never closes (crypto trades every hour of the year; midnight only ends hour 8,760); not about losses: winners took the long shot too",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2026-12-31",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "scene",
+   "text": "word",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
