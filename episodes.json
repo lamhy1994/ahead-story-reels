@@ -3653,5 +3653,28 @@
    "HKUST Business School, 21 Sep 2018: individuals superstitious, institutions not; more imbalance, more losses; bad timing; institutions take the other side (https://bm.hkust.edu.hk/bizinsight/2018/09/influence-lucky-numbers-investment-decisions)",
    "AI-CIO, 'The Cost of Looking for Luck': TWD 105,341 (US$3,507) a year for the top superstition quintile (https://www.ai-cio.com/news/the-cost-of-looking-for-luck/)"
   ]
+ },
+ {
+  "n": 116,
+  "slug": "116-two-minutes-in",
+  "title": "Two Minutes In",
+  "event": "The team that scores first wins about seven football matches in ten, and even two equal teams with random goals give the first scorer two wins in three, because one goal is about a third of a football score; a week is one of fifty-two, so a winning first week says little about the trading year",
+  "story": "one-nil after two minutes and the pub is already singing: the team that scores first wins just under 70% of matches (CIES Football Observatory, 92 top divisions, 2015-19); in a model of two equal teams with random goals the first scorer still wins about two in three (Haigh, Plus Magazine 2002; odds.py), because in a game of two or three goals one goal is about a third of the score",
+  "angle": "reading your first week of the trading year as a sign of the year: with no edge, 52 independent weeks, a winning first week ends in a winning year about 54 times in 100 and a losing one about 46 (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "climax",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
