@@ -3722,5 +3722,28 @@
    "Olympics.com (Sean McAlister): 9.784 v Thompson 9.789, five-thousandths of a second; Thompson's 9.77 at the Jamaican trials 0.04 faster than Lyles had ever run; Lyles to Eurosport: 'I think you had that one' (https://olympics.com/en/news/noah-lyles-wins-paris-2024-athletics-olympic-mens-100m-gold)",
    "odds.py: 53 v 52 wins in 100, same-size wins and losses, 40 trades each: the weaker one ahead 42.0%, level 8.9%, ahead or level 50.9% (exact; simulation 50.8%); the better one strictly ahead 9 times in 10 from 8,291 trades each (about 17 years at 40 a month); 0.005 s at 11.5-12 m/s = 5.8-6.0 cm"
   ]
+ },
+ {
+  "n": 118,
+  "slug": "118-signs-point-to-yes",
+  "title": "Signs Point to Yes",
+  "event": "A Magic 8 Ball's twenty-sided die carries 10 answers that say yes, 5 that say no and 5 that tell you to ask again, so asked anything it ends on yes two times in three; a trader who asks one more chart, video or chat until one says yes ends on a yes 97 times in 100 after up to five, even if none of them knows more than a coin",
+  "story": "the Magic 8 Ball on your desk: its die has 20 answers, 10 affirmative, 5 neutral (ask again) and 5 negative (Wikipedia, Mental Floss, Toytales, UCSD Math 180A), so if you ask again when it says to, it ends on yes two times in three (odds.py)",
+  "angle": "asking one more chart, video or group chat until one says yes, then trading: if each is no better than a coin flip, a search of up to five ends on a yes 31 times in 32 (about 97 in 100, odds.py): a yes you keep asking for says nothing about the trade",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "secret",
+   "text": "captions",
+   "picture": "place",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
