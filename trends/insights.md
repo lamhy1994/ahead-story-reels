@@ -99,25 +99,26 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 | 95 | The Busiest Square | turn | 46.7 | 125 | 9.5 | 20.3 | 39.5 | 29% | 0 | 0 | 1 | 159 |
 | 96 | Forty Facts | turn | 48.6 | 150 | 12.9 | 26.5 | 39.8 | 37% | 0 | 0 | 0 | 151 |
 | 97 | Neither Cup | turn | 47.5 | 168 | 9.9 | 20.9 | 44.4 | 29% | 1 | 0 | 0 | 143 |
-| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 151 |
-| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 143 |
-| 100 | One Jam | turn | 48.2 | 114 | 8.1 | 16.8 | 27.5 | 25% | 0 | 0 | 0 | 135 |
-| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 127 |
-| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 119 |
-| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.6 | 27.5 | 48% | 7 | 0 | 1 | 111 |
-| 104 | Half the Points | turn | 48.4 | 130 | 13.0 | 26.9 | 33.0 | 38% | 0 | 0 | 0 | 103 |
-| 105 | The Biggest Swing | turn | 48.3 | 378 | 15.3 | 31.6 | 36.0 | 42% | 6 | 0 | 0 | 95 |
-| 106 | Chips on Seven | turn | 47.3 | 436 | 16.4 | 34.6 | 31.5 | 46% | 2 | 0 | 1 | 87 |
-| 107 | Not Fifty-Fifty | turn | 47.1 | 162 | 9.7 | 20.5 | 27.3 | 30% | 0 | 0 | 0 | 79 |
-| 108 | Five Thousand to One | turn | 47.8 | 137 | 14.3 | 30.0 | 41.7 | 39% | 0 | 0 | 0 | 71 |
-| 109 | Still No Six | turn | 47.7 | 115 | 6.9 | 14.6 | 47.2 | 20% | 0 | 0 | 0 | 63 |
-| 110 | Seven Strikes | turn | 48.4 | 31 | 14.6 | 30.2 | 30.8 | 42% | 0 | 0 | 0 | 55 |
-| 111 | The Sneaker Wave | turn | 46.1 | 142 | 14.4 | 31.2 | 27.9 | 43% | 0 | 0 | 0 | 47 |
-| 112 | Chance of Rain | turn | 46.0 | 3 | 8.6 | 18.7 | 66.7 | 22% | 0 | 0 | 0 | 39 |
-| 113 | The Last Race | turn | 49.3 | 123 | 8.8 | 17.9 | 42.1 | 26% | 1 | 0 | 0 | 31 |
-| 114 | Rigged for You | turn | 47.0 | 225 | 14.7 | 31.3 | 31.6 | 43% | 1 | 0 | 0 | 23 (too new) |
-| 115 | Picked for Luck | turn | 48.5 | 122 | 9.9 | 20.4 | 39.8 | 30% | 0 | 0 | 1 | 15 (too new) |
-| 116 | Two Minutes In | turn | 47.9 | 122 | 9.1 | 19.0 | 49.1 | 26% | 2 | 0 | 0 | 7 (too new) |
+| 98 | The Highest Guess | turn | 46.7 | 631 | 10.9 | 23.4 | 33.5 | 33% | 2 | 0 | 2 | 159 |
+| 99 | Not the Ball | turn | 48.6 | 570 | 12.1 | 24.9 | 23.6 | 37% | 3 | 0 | 0 | 151 |
+| 100 | One Jam | turn | 48.2 | 114 | 8.1 | 16.8 | 27.5 | 25% | 0 | 0 | 0 | 143 |
+| 101 | Two Beeps in Three | turn | 43.8 | 139 | 13.5 | 30.9 | 25.4 | 42% | 0 | 0 | 0 | 135 |
+| 102 | Wind at Your Back | turn | 44.8 | 201 | 12.0 | 26.8 | 30.6 | 37% | 2 | 0 | 1 | 127 |
+| 103 | Batted Once | turn | 45.3 | 1184 | 16.6 | 36.6 | 27.5 | 48% | 7 | 0 | 1 | 119 |
+| 104 | Half the Points | turn | 48.4 | 130 | 13.0 | 26.9 | 33.0 | 38% | 0 | 0 | 0 | 111 |
+| 105 | The Biggest Swing | turn | 48.3 | 378 | 15.3 | 31.6 | 36.0 | 42% | 6 | 0 | 0 | 103 |
+| 106 | Chips on Seven | turn | 47.3 | 436 | 16.4 | 34.6 | 31.5 | 46% | 2 | 0 | 1 | 95 |
+| 107 | Not Fifty-Fifty | turn | 47.1 | 162 | 9.7 | 20.5 | 27.3 | 30% | 0 | 0 | 0 | 87 |
+| 108 | Five Thousand to One | turn | 47.8 | 137 | 14.3 | 30.0 | 41.7 | 39% | 0 | 0 | 0 | 79 |
+| 109 | Still No Six | turn | 47.7 | 115 | 6.9 | 14.6 | 47.2 | 20% | 0 | 0 | 0 | 71 |
+| 110 | Seven Strikes | turn | 48.4 | 31 | 14.6 | 30.2 | 30.8 | 42% | 0 | 0 | 0 | 63 |
+| 111 | The Sneaker Wave | turn | 46.1 | 142 | 14.4 | 31.2 | 27.9 | 43% | 0 | 0 | 0 | 55 |
+| 112 | Chance of Rain | turn | 46.0 | 3 | 8.6 | 18.7 | 66.7 | 22% | 0 | 0 | 0 | 47 |
+| 113 | The Last Race | turn | 49.3 | 123 | 8.8 | 17.9 | 42.1 | 26% | 1 | 0 | 0 | 39 |
+| 114 | Rigged for You | turn | 47.0 | 239 | 14.5 | 30.9 | 32.7 | 42% | 1 | 0 | 0 | 31 |
+| 115 | Picked for Luck | turn | 48.5 | 145 | 10.6 | 21.9 | 39.6 | 31% | 0 | 0 | 1 | 23 (too new) |
+| 116 | Two Minutes In | turn | 47.9 | 125 | 8.9 | 18.6 | 50.4 | 26% | 2 | 0 | 0 | 15 (too new) |
+| 117 | Five Thousandths | turn | 48.9 | 1123 | 18.5 | 37.8 | 21.8 | 52% | 5 | 0 | 0 | 7 (too new) |
 | 901 | W1 Claude just killed the trading app | wave | 47.7 | 112 | 5.3 | 11.2 | 64.4 | 14% | 2 | 0 | 0 | 155 |
 | 902 | W2 Claude just killed the bot builder | wave | 49.4 | 42 | 4.0 | 8.2 | 81.6 | 9% | 0 | 0 | 0 | 164 |
 | 903 | W3 Claude just killed the price alert | wave | 47.6 | 28 | 2.8 | 5.9 | 73.1 | 4% | 0 | 0 | 0 | 164 |
@@ -127,14 +128,14 @@ Format v1 = episodes 1-8 (60-90 s); v2 = from 22 Nov 2026 (hook card, 45-60 s, a
 
 | format | Reels counted | avg watch s | watched % | skip % | at 10 s | plays (median) | likes | comments | shares+saves |
 |---|---|---|---|---|---|---|---|---|---|
-| turn | 83 | 13.6 | 28.9 | 34.0 | 39% | 168 | 209 | 4 | 31 |
+| turn | 84 | 13.7 | 29.0 | 34.0 | 39% | 174 | 210 | 4 | 31 |
 | turn+news | 2 | 19.0 | 39.5 | 27.9 | 51% | 1220 | 20 | 0 | 2 |
 | v1 | 8 | 21.0 | 24.8 | 35.2 | 44% | 146 | 23 | 1 | 12 |
 | v2 | 17 | 14.9 | 26.3 | 40.6 | 38% | 133 | 12 | 0 | 1 |
 | wave | 4 | 4.2 | 8.8 | 66.5 | 9% | 42 | 2 | 0 | 0 |
 | wave-loops | 2 | 3.7 | 8.6 | 82.3 | 7% | 98 | 0 | 0 | 0 |
 
-As of 01 Jan 2027 21:52 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
+As of 02 Jan 2027 05:51 Malaysia time. Each Reel is shown to about 130 people at first, so one Reel's numbers swing by several points: read trends over 5+ Reels. Openings are compared in trends/hooklab.md.
 
 ## Where viewers leave (estimates)
 
@@ -142,15 +143,15 @@ Share of plays still watching at each point, read off the fitted curve (not meas
 
 | Reels | past 3 s | at 10 s | at 20 s | at 30 s | at the end | half gone by | leak a second |
 |---|---|---|---|---|---|---|---|
-| turn (average of 82) | 66% | 39% | 25% | 18% | 11% | 15 s | 5.9% |
+| turn (average of 83) | 66% | 39% | 25% | 18% | 11% | 15 s | 5.9% |
 | turn+news (average of 2) | 72% | 51% | 38% | 30% | 21% | 22 s | 3.7% |
 | v1 (average of 8) | 65% | 44% | 32% | 25% | 9% | 22 s | 4.2% |
 | v2 (average of 17) | 59% | 38% | 26% | 20% | 11% | 19 s | 4.9% |
 | wave (average of 1) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | wave-loops (average of 1) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
-| ep 113 The Last Race (turn, 49 s) | 58% | 26% | 13% | 8% | 3% | 9 s | 8.3% |
-| ep 114 Rigged for You (turn, 47 s) | 68% | 43% | 28% | 20% | 12% | 15 s | 5.1% |
-| ep 115 Picked for Luck (turn, 48 s) | 60% | 30% | 16% | 10% | 4% | 10 s | 7.5% |
-| ep 116 Two Minutes In (turn, 48 s) | 51% | 26% | 15% | 9% | 5% | 11 s | 6.9% |
+| ep 114 Rigged for You (turn, 47 s) | 67% | 42% | 28% | 20% | 12% | 16 s | 5.1% |
+| ep 115 Picked for Luck (turn, 48 s) | 60% | 31% | 18% | 11% | 5% | 11 s | 6.9% |
+| ep 116 Two Minutes In (turn, 48 s) | 50% | 26% | 15% | 9% | 4% | 11 s | 6.9% |
+| ep 117 Five Thousandths (turn, 49 s) | 78% | 52% | 36% | 27% | 17% | 18 s | 4.4% |
 | ep 901 W1 Claude just killed the trading app (wave, 48 s) | 36% | 14% | 6% | 3% | 1% | 8 s | 9.6% |
 | ep 906 W6 Your coins moved on their own? (wave-loops, 43 s) | 22% | 13% | 9% | 6% | 4% | 14 s | 5.4% |
