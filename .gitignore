@@ -56,3 +56,4 @@ tutorials/*/web/index.html
 tutorials/*/*.py
 tutorials/*/*.sh
 !tutorials/*/script.py
+tutorials/*/*.log
