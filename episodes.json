@@ -3734,7 +3734,7 @@
   "news": null,
   "keyword": null,
   "made": "2027-01-02",
-  "posted": null,
+  "posted": "2027-01-02",
   "format": "turn",
   "open": {
    "words": "secret",
@@ -3744,6 +3744,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhrA3RDBelM/",
+  "length_s": 49.3,
+  "wpm": 160,
+  "lesson": "Maybe / Nothing told you *yes*. You just kept asking. / Before you ask: what answer would make you skip it?",
+  "pointer": "card",
+  "sources": [
+   "Wikipedia, 'Magic 8 Ball' (copy of 14 Dec 2026): 'The possible answers consist of 10 affirmative answers, 5 neutral, and 5 negative'; the twenty answers listed; a 20-sided icosahedron die in alcohol dyed dark blue (https://en.wikipedia.org/wiki/Magic_8_ball)",
+   "Mental Floss, 'A Brief History of the Magic 8 Ball', 24 Aug 2015: '10 positive, five negative, and five indifferent' (https://www.mentalfloss.com/article/67702/brief-history-magic-8-ball)",
+   "Toytales, 'Magic 8-Ball from Alabe Crafts (1946)': '10 are affirmative, 5 are negative and 5 are non-committal' (https://toytales.ca/magic-8-ball-alabe-crafts/)",
+   "UCSD Math 180A, Winter 2023, lecture 10: 10 positive, 5 negative, 5 noncommittal; 'keep asking the Magic 8 ball your question until you get a positive answer' (https://mathweb.ucsd.edu/~gmckinley/180A_w23/Lec10_slide2.pdf)",
+   "odds.py: asked again when it says so, yes 10/15 = 2/3 (simulation 66.65%); up to five coin-flip sources stopping at the first yes, 1 - 1/2^5 = 31/32 = 96.9% (simulation 96.87%); the grid of 100 is one seeded sample with 97 yes"
+  ]
  }
 ]

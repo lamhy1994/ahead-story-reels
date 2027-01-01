@@ -1,0 +1,26 @@
+# Stay check
+
+Fill `picture` and `stay` for every row while looking at the keyframe sheet (two frames a row: the times are below).
+A row where nothing visibly changes, or where no question is open and nothing lands, is where a viewer swipes: rewrite, cut or move something until it has both.
+Every warning needs a fix or a reason in `note`. `python3 staycheck.py --check` must print OK before posting.
+
+| time | part | said | warning | picture: what visibly changes | stay: the question still open, or the payoff that lands | note: what you changed, or why the warning is fine |
+|---|---|---|---|---|---|---|
+| 0–3 s | hook | The Magic 8 Ball hides a secret in its twenty |  | Wide office from above in daylight: rows of desks, people typing, walkers with mugs; you (amber, ringed, tagged) shake the ball; ASK AGAIN LATER pops over you at 0.8 s; at 1.5 s six coworkers' balls answer at once (YES, MOST LIKELY, VERY DOUBTFUL ...); the camera pushes in | What secret does a toy hide? (answers pop all over the office: a hint) |  |
+| 3–6 s | hook | answers. You shake one every time you |  | Side close-up of you with the ball up: SIGNS POINT TO YES pops; the office's answers fade; the camera swings back wide as the turn starts | I shake one when I trade? How? |  |
+| 6–9 s | lock | trade. Here's how. Ten of them say yes, |  | Every screen in the office flips from spreadsheets to charts as the camera pulls back from you (the turn); on 'Here's how' it moves in to your desk, where the ball glows, and the die rises out of it in blue liquid; its first faces light green | How is a toy like my trades? What is inside? |  |
+| 9–12 s | body1 | and only five say no. The other five |  | The die floats over the desk, turning; ten faces light green with ticks, then five red; the board's rows fill: 10 YES, 5 NO | And the other five? |  |
+| 12–15 s | body1 | say ask again. So it ends on yes |  | Five faces light amber and the ASK AGAIN row fills; then the amber faces fade out of the count and the board's bottom line appears | So what happens when I ask again? |  |
+| 15–18 s | body1 | two times in three. Before a trade, |  | The pips land green, green, red (2 in 3); the die sinks back into the ball; the camera pulls back to your desk | So when do I shake one? |  |
+| 18–21 s | body1 | you ask a chart, a video, a group chat. |  | Your three sources light up one per word, each with a label: the chart on your monitor, a video on your phone, the group chat on your laptop | And what do they say? |  |
+| 21–24 s | body1 | One says no, so you ask the next. |  | The chart's screen and label stamp a red NO; you turn to the phone; the video stamps NO too | When do I stop asking? |  |
+| 24–27 s | body1 | You stop at the first yes, and it feels like proof. | dense (11 words) | The group chat stamps a green YES, the laptop glows and you hop; the amber chip 'it feels like proof'; the music stops and the camera pushes in | Is that yes really proof? (the rehook) | 11 words in 3.4 s is the rehook at the voice's normal pace (175 wpm while speaking, 160 overall); the picture gives one thing at a time (the YES stamp, then the chip), so it stays one sentence |
+| 27–30 s | rehook | But say none of them knows a thing. |  | All three screens turn to static and a gold coin spins in front of each; chip: each one · a coin flip | Then how often would I hear yes anyway? |  |
+| 30–33 s | body2 | Ask up to five, and you still hear |  | Crane up over the window wall to the tower across the street: its hundred windows start asking (amber blinks, red for no, green for yes); tag: 100 traders · same habit | How many of them end on yes? |  |
+| 33–36 s | body2 | yes ninety-seven times in a hundred. |  | The windows settle to 97 green and 3 red; the board lands: 97 in 100 hear YES | So what is my yes worth? |  |
+| 36–39 s | body2 | You wouldn't trust a ball you had to shake five times. | dense (11 words) | Back down at your desk in golden light: you shake the ball five times and the top row fills grey, red, grey, red, green | And the charts? | 11 words in 3.2 s at the normal pace: the first half of the hit; the five dots fill in time with the five shakes, so the eye has one thing to follow |
+| 39–42 s | lesson | But you trust the fifth chart. Maybe |  | Your monitor flips five charts, NO, NO, NO, NO, YES, and the second row fills; 'same odds: a yes 31 times in 32'; the light turns to sunset and the last card opens | Then what told me yes? |  |
+| 42–45 s | lesson | nothing told you yes. Maybe you just kept asking. |  | Dusk: coworkers leave, screens go dark one by one, you stay alone at your desk with the ball; the card's second line | Payoff: the hook's secret closes (nothing told you yes, you kept asking) |  |
+| 45–48 s | lesson | (no words) | quiet (0 words) | The last card: the check line at 45.9 s, then the amber pointer opens at 46.9 s; the camera keeps pulling back over the empty office | The check the viewer can use, then the pointer to run their own numbers | the hold on the last card (TAIL 3.6 s, SKILL.md §0): the check line and the pointer each get read once; nothing is said here on purpose |
+
+Keyframes for the sheet: `node render.mjs keys 0,0.5,1,1.6,2.3,3.2,4.5,6,7.5,9,10.5,12,13.5,15,16.5,18,19.5,21,22.5,24,25.5,27,28.5,30,31.5,33,34.5,36,37.5,39,40.5,42,43.5,45,46.5 frames/k`

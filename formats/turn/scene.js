@@ -304,6 +304,7 @@ const chunks = [];
   flush();
   chunks.forEach(c => { c.s = c.ws[0].s - 0.07; c.e = c.ws[c.ws.length - 1].e; });
   chunks[0].s = -1;                                              // the first words are on the cover frame
+  chunks.forEach(c => { const j = Math.round(c.s / 8) * 8; if (j > 0 && Math.abs(c.s - j) < 0.03) c.s = j - 0.1; });     // a caption that would change right on a 240-frame segment join moves 3 frames earlier (qa.py reads a change there as a join that jumps; episode 115)
   chunks.forEach((c, i) => { const nx = chunks[i + 1]; c.hide = nx ? Math.min(nx.s, c.e + 0.5) : c.e + 0.8; });
 }
 const capEl = document.getElementById('cap'); let capIdx = -2, capTop = -1;
