@@ -15,7 +15,10 @@ if abs(I + 14) > 1: bad.append(f"loudness {I} LUFS (want -14 ±1)")
 if PK > -1: bad.append(f"true peak {PK} dBFS (want <= -1)")
 w, h = 384, 216
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", F, "-vf", f"scale={w}:{h},format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
-fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w).astype(np.float32); d = np.abs(np.diff(fr, axis=0)).mean(axis=(1, 2))
+fr = np.frombuffer(raw, np.uint8).reshape(-1, h, w); del raw
+def mdiff(a, n=600):   # mean absolute change between neighbouring frames, in chunks (a 4-minute video as float32 ran out of memory on 2 Jan 2027)
+    return np.concatenate([np.abs(np.diff(a[i:i + n + 1].astype(np.float32), axis=0)).mean(axis=(1, 2)) for i in range(0, len(a) - 1, n)])
+d = mdiff(fr)
 # a tutorial is calm, but never still: the captions and the progress line move in every second. A picture that does not change
 # at all for 4 s means the page stopped drawing.
 run = 0; worst = 0
@@ -27,9 +30,9 @@ for sc in T["scenes"]:                                   # every scene has somet
     if f[30:180].std() < 8: bad.append(f"almost nothing on screen at {sc['t0'] + 1.0:.1f} s ({sc['kind']} scene)")
 cap = fr[:, 186:214, 40:344]                             # the caption band: words on screen while someone is speaking
 spoken = [int((s["s"] + s["e"]) / 2 * 30) for s in T["sentences"]]
-miss = [round(i / 30, 1) for i in spoken if i < len(cap) and (cap[i] > 150).mean() < 0.004]
+miss = [round(i / 30, 1) for i in spoken if i < len(cap) and (cap[i] > 90).mean() < 0.004]   # > 90, not > 150: words not yet spoken are grey, and a short caption with one lit word read as empty (2 Jan 2027)
 if miss: bad.append(f"no caption on screen at {miss[:8]} s")
-dj = np.abs(np.diff(fr[:, :180], axis=0)).mean(axis=(1, 2))   # joins between render segments, judged above the caption band (a caption may change on the very frame of a join; a keyframe alone shows as a small change in a calm picture)
+dj = mdiff(fr[:, :180])   # joins between render segments, judged above the caption band (a caption may change on the very frame of a join; a keyframe alone shows as a small change in a calm picture)
 for b in range(240, len(fr), 240):
     nb = np.r_[dj[b - 6:b - 1], dj[b:b + 5]]
     if dj[b - 1] > max(nb.max() * 1.6, nb.mean() + 0.7): bad.append(f"segment join at {b/30:.1f} s jumps ({dj[b-1]:.2f} vs {nb.max():.2f}); re-render the segments on both sides from the same code")

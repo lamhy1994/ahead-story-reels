@@ -1,0 +1,181 @@
+{
+ "start/verify-identity": {
+  "page": "start/verify-identity",
+  "url": "https://aheadlearn.app/start/verify-identity/",
+  "title": "How to verify your identity on Bybit (KYC)",
+  "checked": "Checked on 13 November 2026 against three Bybit help pages. See the sources . Ahead is a Bybit affiliate: how we make money .",
+  "qs_title": "Verify your identity in the app",
+  "qs_intro": "",
+  "qs_note": "Diagram, not a screenshot. App steps from Bybit’s identity verification guide on Bybit Learn (published 19 August 2025) and its Help Center guide, checked 17 November 2026. The profile icon at the top left is from our own screenshot of the app, 16 November 2026. Button positions are approximate.",
+  "tiles": [],
+  "rows": [
+   {
+    "pic": "start-verify-identity-1.svg",
+    "steps": [
+     {
+      "n": "1",
+      "html": "Tap your profile icon, top left."
+     }
+    ]
+   },
+   {
+    "pic": "start-verify-identity-2.svg",
+    "steps": [
+     {
+      "n": "2",
+      "html": "Tap <b>Identity Verification</b>."
+     }
+    ]
+   },
+   {
+    "pic": "start-verify-identity-3.svg",
+    "steps": [
+     {
+      "n": "3",
+      "html": "Choose your country or region of residence."
+     }
+    ]
+   },
+   {
+    "pic": "start-verify-identity-4.svg",
+    "steps": [
+     {
+      "n": "4",
+      "html": "Photograph your ID document."
+     },
+     {
+      "n": "5",
+      "html": "Do the face scan, then wait for the review."
+     }
+    ]
+   }
+  ],
+  "pics": [
+   {
+    "key": "start-verify-identity-1.svg",
+    "kind": "svg",
+    "w": 240.0,
+    "h": 480.0,
+    "marks": {
+     "1": [
+      0.2583,
+      0.1458
+     ]
+    },
+    "label": "Diagram of the Bybit app home screen with the profile icon marked at the top left."
+   },
+   {
+    "key": "start-verify-identity-2.svg",
+    "kind": "svg",
+    "w": 240.0,
+    "h": 480.0,
+    "marks": {
+     "2": [
+      0.8833,
+      0.3292
+     ]
+    },
+    "label": "Diagram of the profile screen with the Identity Verification row marked."
+   },
+   {
+    "key": "start-verify-identity-3.svg",
+    "kind": "svg",
+    "w": 240.0,
+    "h": 480.0,
+    "marks": {
+     "3": [
+      0.8833,
+      0.2042
+     ]
+    },
+    "label": "Diagram of the first identity check screen with the country or region of residence box marked."
+   },
+   {
+    "key": "start-verify-identity-4.svg",
+    "kind": "svg",
+    "w": 240.0,
+    "h": 480.0,
+    "marks": {
+     "4": [
+      0.8833,
+      0.1708
+     ],
+     "5": [
+      0.8833,
+      0.3458
+     ]
+    },
+    "label": "Diagram of the identity check screen with two parts marked: photographing the ID document and the face scan."
+   }
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "How to Complete Individual Identity Verification (KYC)",
+    "url": "https://www.bybit.com/en/help-center/article/How-to-Complete-Individual-KYC-Verification",
+    "line": "How to Complete Individual Identity Verification (KYC) Bybit Help Center. Last updated by Bybit on 6 July 2026."
+   },
+   {
+    "n": 2,
+    "title": "FAQ — Individual KYC",
+    "url": "https://www.bybit.com/en/help-center/article/Individual-KYC-FAQ",
+    "line": "FAQ — Individual KYC Bybit Help Center. Last updated by Bybit on 20 August 2026."
+   },
+   {
+    "n": 3,
+    "title": "FAQ — Rewards Hub",
+    "url": "https://www.bybit.com/en/help-center/article/FAQ-Rewards-Hub",
+    "line": "FAQ — Rewards Hub Bybit Help Center. Last updated by Bybit on 25 November 2025."
+   }
+  ],
+  "text": "Bybit for beginners Step 3 of 8 How to verify your identity on Bybit (KYC) Checked on 13 November 2026 against three Bybit help pages. See the sources . Ahead is a Bybit affiliate: how we make money . Verify your identity in the app Home Markets Trade TradFi Assets 1 1 Tap your profile icon, top left. Identity Verification › 2 2 Tap Identity Verification . ‹ Identity Verification Country or region of residence › 3 3 Choose your country or region of residence. ‹ Identity Verification ID document Face scan 4 5 4 Photograph your ID document. 5 Do the face scan, then wait for the review. Diagram, not a screenshot. App steps from Bybit’s identity verification guide on Bybit Learn (published 19 August 2025) and its Help Center guide 1 , checked 17 November 2026. The profile icon at the top left is from our own screenshot of the app, 16 November 2026. Button positions are approximate. Short answer Standard verification needs a photo of an original ID document and a face scan. Bybit says it usually takes about 15 minutes, and can take up to 48 hours. Do it before you deposit. Bybit says at least Standard verification is mandatory for all Bybit products and services , and rewards can’t be claimed without it. Not on Bybit yet? With our link you can get Bybit’s welcome tasks: up to 100 USDT in fee savers and a position airdrop for derivatives. It isn’t cash. The conditions . Verifying your identity is the first of the three. Signed up in the last 14 days without a code? You can still add 23956 . Bybit’s affiliate manager told us the standard welcome reward still applies. How to add it . Open Bybit sign-up On this page The levels, and what each one unlocks Before you start The steps at a glance Step by step, on the website How long it takes Why verification gets rejected What you can’t do without it Your documents Questions people ask Sources The levels, and what each one unlocks Level What you provide Crypto withdrawal limit Not verified Nothing 20,000 USDT a day, 100,000 USDT a month. No fiat services or Earn products Standard An ID document, a face scan, and an identity check that is usually automatic 1,000,000 USDT a day, no monthly limit Advanced Proof of address: a utility bill, bank statement or government residential proof from the last three months 2,000,000 USDT a day, no monthly limit Pro A questionnaire and proof of income Not stated in Bybit’s FAQ Levels from Bybit’s verification guide; 1 limits from its KYC FAQ, for accounts below VIP. 2 For a beginner, Standard is the level that matters. It’s the one Bybit calls mandatory, and its limits are far above what most new accounts move. Before you start Use the original document , not a screenshot or a scan. Bybit lists both among the reasons it rejects verification. 2 Light it well. No glare, nothing cut off. Unreadable photos are rejected. 2 Your full name and date of birth must be clear , and the document must not be altered in any way. 1 Choose the country you live in. Bybit says it affects your verification process. 1 18 or older, one verified account per person. 2 On a laptop without a camera? You can scan a QR code and do the face scan on your phone. 1 The steps at a glance Open Account Select Verify Now Choose your country Photograph your ID Scan your face Wait for the check Step by step, on the website Select the profile icon at the right of the top bar, then Account . 1 Under Account Info , select Verify Now in the Identity Verification column. Choose your current country of residence. Under Proof of Identity , select Verify . Choose the country that issued your ID and the document type, then photograph the document. Do the face scan with your laptop camera, or scan the QR code and do it on your phone. Wait for the identity check. It usually runs automatically; some people are asked to fill in a short questionnaire. 1 Bybit shows the app version of these steps as screenshots. The order is the same: country, ID, face scan, check. 1 How long it takes About 15 minutes, and up to 48 hours. 2 If it has taken longer than 48 hours, submit a case through Bybit’s support web form. Bybit says you’ll get an email with a case number and a reply within one working day. 2 Why verification gets rejected Bybit lists these reasons, and says the list isn’t complete: 2 The same ID is already verified on another account. The face scan failed. The ID photo couldn’t be read: too bright, glare, or part of it cut off. A screenshot or scan was sent instead of the original document. The document isn’t valid. The profile breaks Bybit’s terms, for example because the user is under 18. If the photo was the problem, submit again with the original document. 2 If you can’t reach the face scan after several tries, Bybit suggests waiting 30 minutes before trying again. 1 What you can’t do without it Bybit’s KYC FAQ says Standard verification is mandatory for all Bybit products and services. The same FAQ lists limits for accounts that aren’t verified: crypto withdrawals up to 20,000 USDT a day and 100,000 USDT a month, and no fiat services or Earn products. 2 Rewards are the other reason. Rewards in the Rewards Hub can’t be claimed until you’ve verified. 3 The FAQ doesn’t explain how “mandatory” fits with the limits for unverified accounts. Our reading: verify before you deposit, so nothing is stuck halfway. Your documents Bybit says the information is encrypted, used only to verify your identity, and “neither shared nor repurposed for any marketing”. 2 Upload photos of your ID only inside Bybit’s own website or app. Ahead never asks for them, and nobody who messages you should either. Questions people ask How long does Bybit KYC take? Usually about 15 minutes, and up to 48 hours, according to Bybit. 2 Can I use Bybit without verifying my identity? Bybit says Standard verification is mandatory for all its products and services. Its FAQ also lists limits for unverified accounts: crypto withdrawals up to 20,000 USDT a day and 100,000 a month, with no fiat services or Earn products. 2 What does Bybit need for Standard verification? A photo of an original ID document that clearly shows your full name and date of birth, a face scan, and an identity check that usually runs automatically. 1 Can I verify two Bybit accounts? No. Bybit allows one account per person to complete verification. 2 What we couldn’t confirm Which ID documents each country accepts. The form shows the list once you choose the issuing country. The withdrawal limit at Pro level. Bybit’s FAQ doesn’t give one. How Bybit squares “mandatory for all products” with the limits it lists for unverified accounts. Our Bybit link and code We’re a Bybit affiliate. Which of these is you? Not on Bybit yet. The button opens Bybit’s sign-up page with our code attached. With it you can get Bybit’s welcome tasks: up to 100 USDT in rewards for derivatives, not cash. What they are and what they take . Signed up in the last 14 days, with no code. You can still add ours from Account Info. Bybit’s affiliate manager told us in November 2026 that the standard welcome reward still applies. How the 14-day rule works . On Bybit for longer. A code can’t be added now. The guides work the same without one. 23956 Open Bybit sign-up with our link Bybit pays us a commission from the trading fees it collects. It adds nothing to yours. Bybit isn’t available in every country, and Bybit decides who can sign up. Crypto contracts can lose your entire margin. Not financial advice. Previous: step 2 Add a code you skipped Next: step 4 Secure your account and deposit Sources How to Complete Individual Identity Verification (KYC) Bybit Help Center. Last updated by Bybit on 6 July 2026. FAQ — Individual KYC Bybit Help Center. Last updated by Bybit on 20 August 2026. FAQ — Rewards Hub Bybit Help Center. Last updated by Bybit on 25 November 2025."
+ },
+ "guides/bybit-welcome-rewards": {
+  "page": "guides/bybit-welcome-rewards",
+  "url": "https://aheadlearn.app/guides/bybit-welcome-rewards/",
+  "title": "Bybit welcome rewards: what the 100 USDT is, and what each task takes",
+  "checked": "Checked on 15 November 2026 against Bybit’s campaign page for our link, the campaign’s terms and three Bybit help pages. See the sources . Ahead is a Bybit affiliate: how we make money .",
+  "tiles": [],
+  "rows": [],
+  "pics": [],
+  "sources": [
+   {
+    "n": 1,
+    "title": "100 USDT Welcome Gifts: the Rewards Hub page for our link",
+    "url": "https://www.bybit.com/en/task-center/rewards_hub/?affiliate_id=23956&group_id=84865",
+    "line": "100 USDT Welcome Gifts: the Rewards Hub page for our link Bybit.com. Read on 15 November 2026. Bybit says tasks can differ between users."
+   },
+   {
+    "n": 2,
+    "title": "Terms of Bybit affiliate campaign 84865, “$100 Welcome Rewards” Shown to us in Bybit’s aff",
+    "url": null,
+    "line": "Terms of Bybit affiliate campaign 84865, “$100 Welcome Rewards” Shown to us in Bybit’s affiliate portal, which isn’t a public page. Read on 15 November 2026."
+   },
+   {
+    "n": 3,
+    "title": "Differences Between Each Reward Type",
+    "url": "https://www.bybit.com/en/help-center/article/Differences-Between-Each-Reward-Type",
+    "line": "Differences Between Each Reward Type Bybit Help Center. Last updated by Bybit on 15 November 2026."
+   },
+   {
+    "n": 4,
+    "title": "FAQ — Rewards Hub",
+    "url": "https://www.bybit.com/en/help-center/article/FAQ-Rewards-Hub",
+    "line": "FAQ — Rewards Hub Bybit Help Center. Last updated by Bybit on 25 November 2025."
+   },
+   {
+    "n": 5,
+    "title": "Trading Fee Structure",
+    "url": "https://www.bybit.com/en/help-center/article/Trading-Fee-Structure",
+    "line": "Trading Fee Structure Bybit Help Center. Last updated by Bybit on 5 November 2026."
+   },
+   {
+    "n": 6,
+    "title": "Reply from Bybit’s affiliate manager to Ahead, November 2026 A private message, not a publ",
+    "url": null,
+    "line": "Reply from Bybit’s affiliate manager to Ahead, November 2026 A private message, not a public page. Bybit hasn’t published this rule."
+   }
+  ],
+  "text": "Bybit welcome rewards: what the 100 USDT is, and what each task takes Checked on 15 November 2026 against Bybit’s campaign page for our link, the campaign’s terms and three Bybit help pages. See the sources . Ahead is a Bybit affiliate: how we make money . Short answer It isn’t cash. For a new account opened with our link, Bybit lists three tasks worth up to 100 USDT : 20 USDT for verifying your identity, 30 USDT for a deposit of $10 or more, and 50 USDT for a trade of $10 or more. 1 The 20 and the 50 are fee savers. They offset trading fees, they expire, and they can’t be withdrawn. 3 4 The 30 is a position airdrop. All three are labelled for derivatives. 1 Signed up in the last 14 days without a code? Bybit’s affiliate manager told us in November 2026 that adding one still gets the standard welcome reward. 6 Not on Bybit yet? You can get these tasks with our sign-up link. We’re a Bybit affiliate: how we make money . Signed up in the last 14 days without a code? You can still add 23956 . Bybit’s affiliate manager told us the standard welcome reward still applies. How to add it . Open Bybit sign-up On this page The three tasks What a fee saver is What 70 USDT of fee savers is worth What the position airdrop is The conditions The trade task How to get them, in order Questions people ask Sources The three tasks Task What it takes Reward Reward type Verify Complete identity verification 20 USDT Fee saver, derivatives Deposit Deposit $10 or more 30 USDT “worth of position” Position airdrop, derivatives Trade Trade $10 or more 50 USDT Fee saver, derivatives As Bybit’s Rewards Hub page showed them for our link on 15 November 2026. 1 Bybit says tasks and rewards are limited and handed out first come, first served. It also says tasks can differ from one user to the next, depending on things like activity, region and random allocation. 1 So what you see after signing up may not match this table. Your own Rewards Hub is the one that counts. What a fee saver is A trading fee saver pays part of your trading fees. Bybit’s list of reward types says it “offsets a percentage or an amount of the trading fees incurred (based on the types of fee savers received)”. 3 It can’t be withdrawn. Bybit’s Rewards Hub FAQ: “All Fee Savers cannot be withdrawn.” 4 It expires. The same FAQ says all fee savers have an expiration date, and whatever is unused then is forfeited. 4 These two are for derivatives. That is how Bybit’s page labels them. 1 Our reading: expect them to offset fees on perpetual and futures trades, not on spot. What 70 USDT of fee savers is worth A fee saver is worth only the fees you would have paid anyway. A regular account pays 0.055% as a taker on perpetual contracts. 5 At that rate: Fee saver Covers the taker fees on about 20 USDT $36,000 of trades 50 USDT $91,000 of trades Both, 70 USDT $127,000 of trades Our arithmetic: the amount divided by 0.055%, rounded. It assumes the fee saver pays the whole fee. Bybit says some offset only a percentage. 3 For scale, a $500 position opened and closed with market orders costs about $0.55 in fees. Using up 70 USDT at that size takes about 127 round trips, all before the fee savers expire. For a small account, most of a fee saver will expire unused. It makes the trades you were going to place cheaper. It isn’t a reason to place more of them. What the position airdrop is Bybit’s page describes the deposit reward as “30 USDT Worth of Position” and labels it a position airdrop for derivatives. 1 That is not the same as an ordinary airdrop. On Bybit’s list of reward types, an airdrop lands in your balance “like any other assets” and can be withdrawn. 3 The list doesn’t mention position airdrops, and neither does the Rewards Hub FAQ. 3 4 Going by the name, read it as a derivatives position that Bybit funds, not as 30 USDT added to your balance. Before you use it, open the reward in Rewards Hub and read its own terms. What we couldn’t find out is in the box near the end of this page. The conditions A new account, opened through the link. The campaign terms say users must register via an affiliate’s link. 2 For an account that adds a code within 14 days of signing up, Bybit’s affiliate manager told us in November 2026 that the standard welcome reward still applies. 6 Identity verification. Bybit requires it before any reward can be received. 1 4 14 days. The deposit and trading requirements must be met within 14 days of the tasks appearing in your Rewards Hub. 2 Which deposits count. Crypto deposits, One-Click Buy and P2P purchases. Bybit counts the net amount: what you deposit minus what you withdraw during the period. 2 Which trades count. Derivatives only. The terms say spot trades and fiat deposits aren’t counted towards trading volume. 2 Claiming. Rewards reach your Rewards Hub after a three-day risk check, and you claim them yourself. 2 Claim before the task expires. 4 Don’t pull the deposit out early. Withdrawing any of it within three days after the 14-day period ends disqualifies you. 2 One person, one account. Bybit disqualifies people who register several accounts to collect rewards. 1 2 Not everywhere. Where derivatives trading isn’t allowed, derivatives rewards may not be available. Bybit’s page gives Brazil, the Netherlands and Hong Kong as examples. 1 The trade task, and why our course doesn’t cover it The first trade in our beginner course is on spot. It doesn’t count for the 50 USDT task, because that task counts derivatives trades only. 2 Derivatives use leverage, and a leveraged position can lose its entire margin. The task itself is small. At 1x leverage, a $10 position gains or loses about 10 cents for each 1% the price moves. That figure is our arithmetic. The risk comes from doing more than the task asks. Each task on Bybit’s page carries its own reward. 1 If you don’t plan to trade derivatives, leave the third one. If you do, read how the fees work and the order types first. How to get them, in order Sign up with our link . The campaign terms describe signing up through the link. 2 Step 1 walks through the form. Already signed up without a code? You have 14 days to add one: see step 2 . Verify your identity. This is the 20 USDT task, and nothing can be claimed without it. 1 Step 3 shows what Bybit asks for. Turn on 2FA, then deposit $10 or more. Step 4 covers networks and minimums. Claim in Rewards Hub. Step 5 shows where rewards are claimed. Only if you trade derivatives: the $10 trade. Questions people ask Is Bybit’s 100 USDT welcome reward cash? No. It is up to 100 USDT in rewards for derivatives trading: two fee savers and a position airdrop. 1 Fee savers can’t be withdrawn. 4 Can I withdraw the Bybit welcome rewards? Not the fee savers. Bybit says all fee savers cannot be withdrawn, and unused ones are forfeited when they expire. 4 The two help pages we read don’t say how a position airdrop is settled. 3 4 Do I have to trade futures to get the Bybit welcome rewards? Only for the 50 USDT task. The campaign terms count derivatives trades only, and spot trades don’t count. 2 Bybit’s page lists the verification and deposit tasks separately. 1 How long do I have to complete the Bybit welcome tasks? 14 days from when the tasks appear in your Rewards Hub, for the deposit and trading requirements. 2 Do I get the rewards if I type the code instead of using the link? We couldn’t confirm it. The campaign terms say users must register via an affiliate’s link, 2 so the button is the surer way. I signed up without a code. Can I still get the Bybit welcome rewards? If your account is less than 14 days old and has no code yet, you can add one from Account Info. Bybit’s affiliate manager told us in November 2026 that the standard welcome reward still applies. 6 Your Rewards Hub shows what it includes. Step 2 of our course shows how to add a code. Why are my Bybit tasks different from the ones on this page? Bybit says tasks can differ between users, depending on things like activity, region and random allocation. It also says tasks and rewards are limited and first come, first served. 1 What we couldn’t confirm How the position airdrop works: how the position is opened, what happens to the 30 USDT when it closes, and when it expires. Neither help page mentions it. 3 4 What the standard welcome reward for a code added later includes, and whether it matches the three tasks above. Bybit’s affiliate manager confirmed only that it applies. 6 Whether typing code 23956, instead of using the link, attaches these tasks. The campaign terms mention only the link. 2 Whether the 20 USDT for verification is paid without a deposit. Bybit’s page lists it on its own. 1 The campaign terms describe eligible users as those who signed up through an affiliate’s link and made a first deposit. 2 Whether each fee saver pays the whole fee or a percentage, and how long it lasts. Bybit says both depend on the fee saver. 3 4 Whether every country sees the same three tasks. Bybit says they vary by region. 1 Our Bybit link and code We’re a Bybit affiliate. Which of these is you? Not on Bybit yet. The button opens Bybit’s sign-up page with our code attached. With it you can get Bybit’s welcome tasks: up to 100 USDT in rewards for derivatives, not cash. What they are and what they take . Signed up in the last 14 days, with no code. You can still add ours from Account Info. Bybit’s affiliate manager told us in November 2026 that the standard welcome reward still applies. How the 14-day rule works . On Bybit for longer. A code can’t be added now. The guides work the same without one. 23956 Open Bybit sign-up with our link Bybit pays us a commission from the trading fees it collects. It adds nothing to yours. Bybit isn’t available in every country, and Bybit decides who can sign up. Crypto contracts can lose your entire margin. Not financial advice. Sources 100 USDT Welcome Gifts: the Rewards Hub page for our link Bybit.com. Read on 15 November 2026. Bybit says tasks can differ between users. Terms of Bybit affiliate campaign 84865, “$100 Welcome Rewards” Shown to us in Bybit’s affiliate portal, which isn’t a public page. Read on 15 November 2026. Differences Between Each Reward Type Bybit Help Center. Last updated by Bybit on 15 November 2026. FAQ — Rewards Hub Bybit Help Center. Last updated by Bybit on 25 November 2025. Trading Fee Structure Bybit Help Center. Last updated by Bybit on 5 November 2026. Reply from Bybit’s affiliate manager to Ahead, November 2026 A private message, not a public page. Bybit hasn’t published this rule."
+ }
+}

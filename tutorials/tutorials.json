@@ -25,5 +25,31 @@
   "paid": "declared 30 Dec 2026, 2:28am (YouTube Studio, through Keith's Chrome); no age or country restriction set",
   "note": "Waited about 50 minutes for Keith's YouTube authorization in vidIQ (he gave it on 30 Dec 2026, about 2:09am). The publish then finished on vidIQ's third attempt, about four minutes after the call: YouTube limited requests twice. Read back on YouTube: title, 12 tags and the description match upload/, length 2:46, the thumbnail is ours.",
   "next": "Verify your identity (KYC)"
+ },
+ {
+  "n": 2,
+  "slug": "002-verify-identity-kyc",
+  "title": "Bybit KYC Verification 2027: Step by Step in the App",
+  "key": "bybit kyc",
+  "pages": [
+   "start/verify-identity",
+   "guides/bybit-welcome-rewards"
+  ],
+  "made": "2027-01-02",
+  "made_at": "2027-01-02T06:20+08:00",
+  "posted": "2027-01-02",
+  "posted_at": "2027-01-02T07:02+08:00",
+  "url": "https://www.youtube.com/watch?v=1BRhYLMStr0",
+  "videoId": "1BRhYLMStr0",
+  "length_s": 230.4,
+  "wpm": 151,
+  "status": "posted",
+  "postId": "e357c58d-3ced-4073-bf30-0e47922d505d",
+  "revision": "6bb741e6",
+  "publicationId": "03184351-8c62-4491-94be-500b10957ae4",
+  "thumb": "set",
+  "paid": "not set",
+  "note": "Published on vidIQ's first attempt, about two minutes after the call. Bybit's KYC guide (10 Dec 2026) and KYC FAQ (31 Dec 2026) were newer than the site's copies and still matched it. qa_tut.py ran out of memory on a 3:50 video and read a grey one-word caption as empty: both fixed in formats/tutorial/qa_tut.py.",
+  "next": "Futures for beginners: the first trade, leverage, closing it"
  }
 ]

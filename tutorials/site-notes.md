@@ -13,3 +13,11 @@ is done.
   Until someone sees the page, every mention of the amounts carries the November date.
 - 30 Dec 2026 (tutorial 1). Bybit's "Differences Between Each Reward Type" was updated on 18 Nov 2026, three days after the site
   read it.
+- 2 Jan 2027 (tutorial 2). Bybit's "How to Complete Individual Identity Verification (KYC)" was updated on 10 Dec 2026 and "FAQ —
+  Individual KYC" on 31 Dec 2026 (start/verify-identity read them in July and August). Steps, times, limits and rejection reasons
+  still match. Two small points: the FAQ no longer says in words that unverified accounts get no fiat services or Earn products
+  (it says KYC users "can enjoy" them), and its terms reason now names service restricted countries beside being under 18.
+  Neither article's text uses "original"; the FAQ says it supports "physical documents" only, not e-copies or scans.
+- 2 Jan 2027 (tutorial 2). Bybit Learn's "How to do KYC on Bybit" (19 Aug 2025) says to verify "within 7 days of user registration"
+  to claim a 20 USDT spot or derivatives coupon. That is a general welcome offer, not our campaign page (14 days, derivatives fee
+  saver), but a reader may meet it: guides/bybit-welcome-rewards could say that other Bybit pages describe other offers.
