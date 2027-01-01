@@ -3689,5 +3689,28 @@
    "Opta Analyst, 26 Sep 2025: Premier League 2021-22 to 2024-25 each at least 2.82 goals a game; lowest 2.45 in 2006-07 (https://theanalyst.com/articles/premier-league-goals-low-stats)",
    "odds.py: equal teams 0.675 win at 2.7 goals a game (Haigh reproduced); 52 independent weeks with no edge: a winning first week ends in a winning year 0.5443 (exact), 0.535-0.545 across variants"
   ]
+ },
+ {
+  "n": 117,
+  "slug": "117-five-thousandths",
+  "title": "Five Thousandths",
+  "event": "The Paris 2024 Olympic 100 m final was won by five thousandths of a second (9.784 against 9.789, decided by the photo finish); the winner said he thought the runner-up had won, and before the Games the runner-up had run 9.77, 0.04 faster than the winner ever had",
+  "story": "a photo finish: the gold medal tells you who won that night, not who is faster (Paris 2024 men's 100 m final, 4 Aug 2024: 9.784 against 9.789, PBS/AP and Olympics.com; the runner-up's 9.77 at the Jamaican trials was 0.04 faster than the winner had ever run, Olympics.com)",
+  "angle": "switching to the strategy that won a month-long test between two near-equals: with 53 and 52 wins in 100 and 40 trades each, the worse one does as well or better about half the time (50.9%, exact), and the better one needs about 8,200 trades each to come out ahead nine times in ten (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-01",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "secret",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
