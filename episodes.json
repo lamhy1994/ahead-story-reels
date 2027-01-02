@@ -3794,5 +3794,28 @@
    "DL News (Aleks Gilbert, 12 Oct 2025, via Yahoo Finance): 'leveraged traders were forced to close out their positions, causing a cascade of liquidations' (https://finance.yahoo.com/news/record-19bn-crypto-crash-exposes-194741410.html); FTI Consulting (24 Dec 2025): 'a margin-driven liquidation spiral' (https://www.fticonsulting.com/uk/insights/articles/crypto-crash-october-2025-leverage-met-liquidity)",
    "odds.py: a long at leverage L loses its margin after a fall of 1/L (entry x (1 - 1/L)): 10x from 100 near 90, 3x near 66.7; 1,000 example traders who bought at 100-102 at 10x have their points between 90.0 and 91.8; fees left out, maintenance margin moves them a little earlier (90.5 and 67.2 at 0.5%)"
   ]
+ },
+ {
+  "n": 120,
+  "slug": "120-sitting-out",
+  "title": "Sitting Out",
+  "event": "blackjack in Las Vegas, where the house has the edge, and the MIT team that won anyway: a counter bet small and kept the count, and only when it turned good signalled a big player who came in with big bets -> trading every day with a setup that fits only some markets, so the good days are averaged with the bad",
+  "story": "At blackjack the house has the edge (about 0.5% against basic strategy), yet the MIT Blackjack Team (1979 to about 2000; Las Vegas almost every weekend at its 1990s peak) won: a counter bet small, kept the count and, once it turned positive, signalled a big player who swooped in with big bets; the shoe is not reshuffled after every hand, so the cards already dealt change the odds of the cards left, and the count is good enough to raise bets 10-35% of the time (Atlas Obscura, 20 Aug 2015; Wikipedia, 'MIT Blackjack Team' and 'Card counting'; Wakin & Rozell, Colorado School of Mines; odds.py: about one round in five in a six-deck shoe dealt to 75%)",
+  "angle": "trading every day with a setup that fits only some markets: if the market fits it one day in five, and it wins 60 trades in 100 on those days and 45 on the others, trading every day wins 48 in 100 (odds.py; an example, not a real strategy; runnable on /ig/, double or zero: 48% against 60%)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "names",
+   "text": "word",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
