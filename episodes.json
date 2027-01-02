@@ -3757,5 +3757,28 @@
    "UCSD Math 180A, Winter 2023, lecture 10: 10 positive, 5 negative, 5 noncommittal; 'keep asking the Magic 8 ball your question until you get a positive answer' (https://mathweb.ucsd.edu/~gmckinley/180A_w23/Lec10_slide2.pdf)",
    "odds.py: asked again when it says so, yes 10/15 = 2/3 (simulation 66.65%); up to five coin-flip sources stopping at the first yes, 1 - 1/2^5 = 31/32 = 96.9% (simulation 96.87%); the grid of 100 is one seeded sample with 97 yes"
   ]
+ },
+ {
+  "n": 119,
+  "slug": "119-dead-last",
+  "title": "Dead Last",
+  "event": "the 2002 Olympic 1000 m short-track final: Apolo Ohno the favourite, Steven Bradbury dead last; the four in front collided on the last corner and fell together, and Bradbury skated around the pile to win -> opening at the same high leverage as the crowd: everyone who bought near one price at 10x is wiped out near one price, and each forced sale pushes the price toward the next group",
+  "story": "Apolo Ohno was the favourite and Steven Bradbury was dead last in the men's 1000 m short-track final at Salt Lake City, 16 Feb 2002; on the last corner the four in front collided and all four went down ('the front four fell like dominoes'), and Bradbury, who had stayed back to keep out of any crash, skated around the pile to win Australia's first Winter Olympic gold (Olympedia; Olympics.com; Irish Times, 18 Feb 2002)",
+  "angle": "trading at the same high leverage as everyone else: at 10x a long bought at 100 is gone near 90, so everyone who bought there at 10x falls at one price, and each forced close is a sell that can drag the price toward the next group's point, a liquidation cascade (DL News, 12 Oct 2025; FTI Consulting, 24 Dec 2025; ForkLog, 13 Dec 2026: 'concentrated leverage and similar risk thresholds'); at 3x the point is near 67, behind the pile (odds.py)",
+  "window": "evergreen",
+  "news": null,
+  "keyword": null,
+  "made": "2027-01-02",
+  "posted": null,
+  "format": "turn",
+  "open": {
+   "words": "names",
+   "text": "captions",
+   "picture": "action",
+   "beat2": "event",
+   "lock": "turn"
+  },
+  "cta": "N",
+  "theme": "luck"
  }
 ]
