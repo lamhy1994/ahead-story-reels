@@ -3769,7 +3769,7 @@
   "news": null,
   "keyword": null,
   "made": "2027-01-02",
-  "posted": null,
+  "posted": "2027-01-02",
   "format": "turn",
   "open": {
    "words": "names",
@@ -3779,6 +3779,20 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhrzAzgTNNC/",
+  "length_s": 49.0,
+  "wpm": 162,
+  "lesson": "Maybe / You don't need to be *faster*. Just further back. / Before you open: would a 10% drop take you out too?",
+  "pointer": "card",
+  "sources": [
+   "Olympedia, results/739 (men's 1000 m short track, Salt Lake City, final 16 Feb 2002): 'In the very last curve, crowd favorite Apolo Anton Ohno and Li Jiajun of China collided, taking Mathieu Turcotte and An Hyeon-Su with them'; Bradbury 1:29.109, Ohno 1:30.160, Turcotte 1:30.563, Ahn 1:32.519, Li DQ (https://www.olympedia.org/results/739)",
+   "Irish Times (Tom Humphries, 18 Feb 2002): 'Apolo the raging favourite'; 'Steve Bradbury of Australia was dead last'; 'the front four fell like dominoes'; Bradbury: 'I'm not the fastest skater but those were my tactics. Luck was on my side.' (https://www.irishtimes.com/sport/pile-up-gifts-australia-its-first-gold-as-ohno-comes-up-short-1.1050852)",
+   "Olympics.com, 'Olympic Cinderellas: Steven Bradbury's unforgettable short track gold medal': 'local favourite Apolo Anton Ohno'; he 'decided to avoid the front group in the final to minimise the risk of crashing'; 'all four of the front-runners to fall'; Australia's first Winter Olympic gold (https://olympics.com/en/news/olympic-cinderellas-steven-bradbury-s-unforgettable-short-track-gold-medal); 'Steven Bradbury, Australia's last man standing' (https://olympics.com/en/news/steven-bradbury-australia-s-last-man-standing)",
+   "Wikipedia, the event page: 'all four other skaters in the final going down ahead of him' (https://en.wikipedia.org/wiki/Short-track_speed_skating_at_the_2002_Winter_Olympics_%E2%80%93_Men%27s_1000_metres)",
+   "ForkLog (13 Dec 2026), 'How a Bitcoin sell-off turns into a liquidation cascade': 'Closing a long position generally requires selling the relevant contract'; 'concentrated leverage and similar risk thresholds can then make the price move much larger' (https://forklog.com/hub/en/crypto/how-a-bitcoin-sell-off-turns-into-a-liquidation-cascade/)",
+   "DL News (Aleks Gilbert, 12 Oct 2025, via Yahoo Finance): 'leveraged traders were forced to close out their positions, causing a cascade of liquidations' (https://finance.yahoo.com/news/record-19bn-crypto-crash-exposes-194741410.html); FTI Consulting (24 Dec 2025): 'a margin-driven liquidation spiral' (https://www.fticonsulting.com/uk/insights/articles/crypto-crash-october-2025-leverage-met-liquidity)",
+   "odds.py: a long at leverage L loses its margin after a fall of 1/L (entry x (1 - 1/L)): 10x from 100 near 90, 3x near 66.7; 1,000 example traders who bought at 100-102 at 10x have their points between 90.0 and 91.8; fees left out, maintenance margin moves them a little earlier (90.5 and 67.2 at 0.5%)"
+  ]
  }
 ]

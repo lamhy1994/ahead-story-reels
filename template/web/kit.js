@@ -1327,3 +1327,25 @@ export function cageGeo(w = 1.15, h = 1.95, col = 0x3A3F4A) {
   const dm = d.mesh(); dm.position.set(0, 0, w / 2); const door = new THREE.Group(); door.position.set(hw, 0, -hw); door.add(dm); g.add(door); g.userData.door = door;
   return g;
 }
+
+// episode 119 (Dead Last, 2 Jan 2027): a short-track speed skater in the racing crouch. Faces +x, origin on the ice between the blades.
+// Generic low-poly figure in invented colours (no flags, no numbers, no likeness): suit, trim (waist stripe), helmet, skin.
+export function skater(o = {}) {
+  const b = new GB(), suit = o.suit ?? 0x2F6FD8, trim = o.trim ?? 0xFFFFFF, helm = o.helmet ?? 0xFFFFFF, skin = o.skin ?? 0xB07A4E;
+  for (const z of [-0.16, 0.16]) {
+    b.box(0.98, 0.035, 0.03, 0xC9D2DC, 0.08, 0.03, z);                 // blade
+    b.box(0.36, 0.17, 0.15, 0x1C1F26, 0.02, 0.13, z);                  // boot
+    b.box(0.17, 0.56, 0.17, suit, 0.15, 0.45, z, 0, 0, -0.38);         // shin, leaning forward
+    b.box(0.2, 0.56, 0.2, suit, 0.03, 0.85, z * 0.9, 0, 0, 0.98);      // thigh, back to the hip
+  }
+  b.box(0.38, 0.88, 0.38, suit, 0.18, 1.19, 0, 0, 0, -1.15);           // torso, nearly flat
+  b.box(0.39, 0.16, 0.39, trim, -0.1, 1.06, 0, 0, 0, -1.15);           // waist stripe
+  b.box(0.39, 0.1, 0.39, trim, 0.44, 1.31, 0, 0, 0, -1.15);            // shoulder stripe
+  b.box(0.13, 0.6, 0.13, suit, 0.12, 1.39, -0.05, 0, 0, -1.25);        // arm folded on the back
+  b.box(0.13, 0.58, 0.13, suit, 0.36, 1.0, 0.27, 0, 0, 0.3);           // swinging arm
+  b.ball(0.11, 0, 0x1C1F26, 0.28, 0.73, 0.3);                          // glove
+  b.ball(0.2, 1, helm, 0.64, 1.42, 0, 1.15, 0.9, 1);                   // helmet
+  b.box(0.08, 0.1, 0.26, 0x1C1F26, 0.83, 1.37, 0);                     // visor
+  b.ball(0.11, 0, skin, 0.72, 1.27, 0);                                // chin
+  return b.mesh();
+}
