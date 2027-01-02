@@ -38,7 +38,7 @@
   "made": "2027-01-02",
   "made_at": "2027-01-02T06:20+08:00",
   "posted": "2027-01-02",
-  "posted_at": "2027-01-02T07:02+08:00",
+  "posted_at": "2027-01-02T06:56+08:00",
   "url": "https://www.youtube.com/watch?v=1BRhYLMStr0",
   "videoId": "1BRhYLMStr0",
   "length_s": 230.4,
@@ -48,8 +48,8 @@
   "revision": "6bb741e6",
   "publicationId": "03184351-8c62-4491-94be-500b10957ae4",
   "thumb": "set",
-  "paid": "not set",
-  "note": "Published on vidIQ's first attempt, about two minutes after the call. Bybit's KYC guide (10 Dec 2026) and KYC FAQ (31 Dec 2026) were newer than the site's copies and still matched it. qa_tut.py ran out of memory on a 3:50 video and read a grey one-word caption as empty: both fixed in formats/tutorial/qa_tut.py.",
+  "paid": "declared 2 Jan 2027, 8:31am (YouTube Studio, through Keith's Chrome); no age or country restriction set",
+  "note": "Published on vidIQ's first attempt, about two minutes after the call. Bybit's KYC guide (10 Dec 2026) and KYC FAQ (31 Dec 2026) were newer than the site's copies and still matched it. qa_tut.py ran out of memory on a 3:50 video and read a grey one-word caption as empty: both fixed in formats/tutorial/qa_tut.py. Check-in of 2 Jan, 8:30am: YouTube gives the publish time as 06:56 (the run had written 07:02); read back after the Studio save, the title, the 12 tags and the description are what upload/ has, and the thumbnail is ours.",
   "next": "Futures for beginners: the first trade, leverage, closing it"
  }
 ]

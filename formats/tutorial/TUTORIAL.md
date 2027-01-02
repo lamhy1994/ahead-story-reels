@@ -139,7 +139,9 @@ On 30 Dec 2026, 1:40am, looking at the first draft's card with its Publish butto
 run never leaves a draft for him to press and never asks him to: it publishes. The only step that stays his is Google's own
 authorization when vidIQ answers that YouTube verification is required (below): no tool can do that for him.
 He gave that authorization the same night, at about 2:09am, and wrote "我授权了，以后你自己操作". The publish call after it went
-through and tutorial 1 was live at 2:13am. Whether vidIQ will one day ask again is not known: if it does, the rule below holds.
+through and tutorial 1 was live at 2:13am. The first unattended publish, tutorial 2 on 2 Jan 2027, went through on vidIQ's first
+attempt, about two minutes after the call, and was not asked for the authorization again. If vidIQ one day asks again, the rule
+below holds.
 1. Just before posting, pull main and make sure tutorials.json does not already show this task posted or waiting.
 2. `BRANCH=media-yt ./host_video.sh tutorials/NNN-slug/out/NAME.mp4 tutorials/NNN-slug/out/thumb.jpg` prints two addresses
    (the tutorial has its own hosting branch, so it can never overwrite the video a daily run is posting).
@@ -180,7 +182,8 @@ through and tutorial 1 was live at 2:13am. Whether vidIQ will one day ask again 
 ## The paid promotion declaration (YouTube Studio, through Keith's Chrome)
 Keith, 30 Dec 2026: "以后自己publish ，不要让我按" and "我授权了，以后你自己操作". So the box is not left for him. It was first set that
 night, at 2:28am, on tutorial 1, with the Claude in Chrome tools on his laptop's browser (it is often on all night). This is
-how the page was then. If a page does not look like this, change nothing, close the tab and write what you saw.
+how the page was then. If a page does not look like this, change nothing, close the tab and write what you saw. The second time,
+tutorial 2 on 2 Jan 2027 at 8:31am, the page was the same, button for button.
 1. Only for a video in tutorials.json whose `paid` is "not set". Load the chrome-browser skill, list the connected browsers:
    none connected means not today (say so; the next check-in tries again). Never ask Keith to open his laptop for this.
 2. In a new tab open `https://studio.youtube.com/video/<videoId>/edit`. The tab's title must be "Video details - YouTube
