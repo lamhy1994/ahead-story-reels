@@ -3806,7 +3806,7 @@
   "news": null,
   "keyword": null,
   "made": "2027-01-02",
-  "posted": null,
+  "posted": "2027-01-02",
   "format": "turn",
   "open": {
    "words": "names",
@@ -3816,6 +3816,18 @@
    "lock": "turn"
   },
   "cta": "N",
-  "theme": "luck"
+  "theme": "luck",
+  "permalink": "https://www.instagram.com/reel/DhsqNWXg-sf/",
+  "length_s": 49.2,
+  "wpm": 161,
+  "lesson": "Maybe / The edge isn't how you trade. It's *when* you don't. / Before you open: is this one of your setup's days?",
+  "pointer": "card",
+  "sources": [
+   "Atlas Obscura (Dan Nosowitz, 20 Aug 2015), 'The High-Stakes History of Card Counting (And Its Uncertain Future)': the counters 'would play extremely conservatively, betting very low'; 'If the count got high enough, they'd make a quiet signal to a \"Big Player,\" or BP, who would swoop in and make giant bets'; the team started in 1979; back-counting; high cards are good for the player (https://www.atlasobscura.com/articles/the-high-stakes-history-of-card-counting-and-its-uncertain-future)",
+   "Wikipedia, 'MIT Blackjack Team' (Wikiwand copy, 'needs additional citations'): 'Once the controller found a positive, he would signal to the big player. He would make a massive bet'; 1979 to the beginning of the 21st century; Las Vegas almost every weekend at the 1990s peak (https://wikiwand.com/en/MIT_Blackjack_Team); MIT MechE, 20 Oct 2025: active mostly in the '80s and '90s (https://meche.mit.edu/node/4291)",
+   "Wikipedia, 'Card counting' (Wikiwand copy): basic-strategy house edge 'less than 0.5%'; 'a positive enough count for the player to raise bets 10%-35% of the time' (https://www.wikiwand.com/en/Card_counting); Muñoz-García & Pérez-Marco, arXiv math/0006017: house edge 'of the order of 0.5%'",
+   "Wakin & Rozell, 'A Markov Chain Analysis of Blackjack Strategy' (Colorado School of Mines): the shoe is reshuffled only after about three quarters is dealt; with many high cards left the dealer is at a disadvantage; counting can give a long-term advantage (https://people.mines.edu/mwakin/wp-content/uploads/sites/262/2024/06/mcbj.pdf)",
+   "odds.py: six decks dealt to 75%, Hi-Lo true count above +1 in 27.4% of rounds, above +2 in 15.3% (about one hand in five); the trading example: one day in five at 60 wins in 100 and 45 otherwise gives 48 every day (simulated 47.97%); double before zero at 10% a trade 31.0% against 98.3%"
+  ]
  }
 ]

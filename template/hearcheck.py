@@ -50,6 +50,7 @@ for j, (raw, st) in enumerate(ws):
     if m: heard.append((norm(num2words(int(m.group(1)), to="ordinal")), st)); heard.append(("the", st))   # "November the twentieth" is written "November 20th"
     for a, b in HOMO:                                                         # same sound, other spelling ("too" heard as "2")
         if norm(raw) == a: heard.append((b, st))
+        if norm(raw) == b: heard.append((a, st))                             # both ways: a caption 'won' heard as 'one' (episode 120), 'one' heard as 'won' (episode 88)
 heard += [(norm(ws[j][0]) + norm(ws[j + 1][0]), ws[j][1]) for j in range(len(ws) - 1)]
 heard += [(norm(num2words(int(norm(ws[j][0])))) + norm(num2words(int(norm(ws[j + 1][0])))), ws[j][1]) for j in range(len(ws) - 1) if norm(ws[j][0]).isdigit() and norm(ws[j + 1][0]).isdigit()]   # "fifty-fifty" is written "50 50" (episode 37)
 w2 = lambda x: norm(num2words(int(norm(x)))) if norm(x).isdigit() else norm(x)
